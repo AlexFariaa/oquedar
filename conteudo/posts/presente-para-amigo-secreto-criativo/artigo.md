@@ -4,7 +4,7 @@ Encontrar um presente para amigo secreto criativo pode ser mais fácil do que pa
 
 Para ajudar na escolha, reunimos 21 sugestões unissex para diferentes gostos: tem itens para quem gosta de café, acessórios para o dia a dia, objetos para casa, opções de lazer e até alguns presentes mais inesperados.
 
-As ideias estão organizadas por faixa de preço, já que a maioria dos sorteios de amigo secreto combina um valor antes da troca. Assim, você pode ir direto ao grupo que faz sentido para o orçamento, seja uma lembrancinha simples ou um presente mais caprichado.
+As ideias estão organizadas por faixa de preço, já que a maioria dos sorteios de amigo secreto combina um valor antes da troca. Assim, você pode ir direto ao grupo que faz sentido para o orçamento, seja uma lembrancinha simples ou um presente mais caprichado. Se você tirou uma amiga, veja também as ideias de presente de Natal para amiga.
 
 ## Lembrancinhas unissex para amigo secreto até R$ 30
 

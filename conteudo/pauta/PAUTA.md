@@ -18,37 +18,37 @@ Regra de ouro: **um post por intenção**. Várias palavras do mesmo assunto ("d
 
 ## Cronograma (publicar de 3 a 6 semanas antes da data)
 **Aprovado pela A.G. em 22/11/2026: as semanas de 23/11 a 18/12. Janeiro em diante e as datas de 2027 ainda serão decididos juntos.**
-**Frequência: 5 posts por semana, de segunda a sexta, publicados às 7h (mudança pedida pela A.G. em 22/11/2026; antes era 9h).** Se um dia não der, o post passa para o dia seguinte e o resto da semana anda junto.
+**Frequência: 4 posts por semana (segunda, terça, quinta e sexta), publicados às 7h (mudança pedida pela A.G. em 29/11/2026; antes eram 5, de segunda a sexta).** Se um dia não der, o post passa para o próximo dia de publicação e o resto da semana anda junto.
 
 ### Semana 23 a 29/11: Natal e amigo secreto (urgente, o pico é na 1ª quinzena de dezembro)
 - **seg 23/11**: presentes para quem gosta de cerveja (590, kd 6): **pronto e agendado (23/11, 7h)**
 - **ter 24/11**: presente para amigo secreto criativo / dicas de presente amigo secreto (590, kd 7) + lembrancinha unissex (590): **pronto e agendado (24/11, 7h)**
 - **qua 25/11**: chocolate para presentear (sua) + chocolate para dar de presente (480) + amigo chocolate criativo (390): **pronto e agendado (25/11, 7h)**
 - **qui 26/11**: sugestão de presente de Natal / ideias presente natal (590, kd 8): **pronto e agendado (26/11, 7h)**; "dica de lembrancinha de Natal" (590, kd 9) ficou de fora, para outro post
-- **sex 27/11**: presente de Natal para amiga (590, kd 9) + presente para amiga secreta criativo (590)
+- sex 27/11: não saiu; o post da amiga passou para seg 30/11
 
-### Semana 30/11 a 6/12
-- **seg 30/11**: presente de formatura (990, kd 5): formaturas são em dezembro
-- **ter 1/12**: ideia de presente de Natal para namorado (590, kd 13)
-- **qua 2/12**: presente para chefe homem / sugestão de presente para chefe feminino (590 / 480): amigo secreto da firma
-- **qui 3/12**: presente para professor (610, kd 9): fim do ano letivo
-- **sex 4/12**: presentes tecnológicos para homens / presentes masculinos criativos (590, kd 7)
+### Semana 30/11 a 4/12
+- **seg 30/11**: presente de Natal para amiga (590, kd 9) + presente para amiga secreta criativo (590): **pronto e agendado (30/11, 7h)**
+- **ter 1/12**: presente de formatura (990, kd 5): formaturas são em dezembro
+- **qui 3/12**: ideia de presente de Natal para namorado (590, kd 13)
+- **sex 4/12**: presente para chefe homem / sugestão de presente para chefe feminino (590 / 480): amigo secreto da firma
 
-### Semana 7 a 13/12
-- **seg 7/12**: presente para casa (sua): Natal e casa nova
-- **ter 8/12**: presente para marido (740, kd 7)
-- **qua 9/12**: ideias de presente para esposa (590, kd 7)
-- **qui 10/12**: lembrança para médico (sua): fim de ano no consultório
-- **sex 11/12**: presente para mulheres / presentes até 100 reais feminino (910 / 590, kd 7)
+### Semana 7 a 11/12
+- **seg 7/12**: presente para professor (610, kd 9): fim do ano letivo
+- **ter 8/12**: presentes tecnológicos para homens / presentes masculinos criativos (590, kd 7)
+- **qui 10/12**: presente para marido (740, kd 7)
+- **sex 11/12**: ideias de presente para esposa (590, kd 7)
 
-### Semana 14 a 20/12 (última hora de Natal)
+### Semana 14 a 18/12 (última hora de Natal)
 - **seg 14/12**: presente barato (910, kd 9): compras de última hora
-- **ter 15/12**: presente para adolescentes (990, kd 8)
-- **qua 16/12**: o que dar de presente de 15 anos (sua) + presente para menino de 15 anos (590)
-- **qui 17/12**: presente de aniversário para menina de 10 anos (sua) + meninos de 10 anos (660)
+- **ter 15/12**: presente para mulheres / presentes até 100 reais feminino (910 / 590, kd 7)
+- **qui 17/12**: presente para casa (sua): Natal e casa nova
 - **sex 18/12**: o que dar de presente para homem (990, kd 8)
 
+Saíram de dezembro com a troca para 4 por semana (vão para janeiro): lembrança para médico (sua), presente para adolescentes (990), o que dar de presente de 15 anos (sua) + menino de 15 anos, presente de aniversário para menina de 10 anos (sua) + meninos de 10 anos.
+
 ### Janeiro e fevereiro (sem data forte: bons para os assuntos de sempre)
+- vindos de dezembro: lembrança para médico, presente para adolescentes, o que dar de presente de 15 anos, menina de 10 anos
 - presentes para namorado (760, kd 9): saiu de dezembro quando a cerveja entrou
 - presente criativo para bebê recém-nascido (sua), presente para pai de primeira viagem (590), presente para menino de 1 ano (590)
 - dicas de presente de casamento (590) e presente de casamento elegante (480): época de casamentos; o que dar para casal em bodas (590)

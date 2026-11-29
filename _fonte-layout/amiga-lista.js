@@ -1,0 +1,22 @@
+// n (ordem final do post da amiga, por preço) -> [asin, slug da foto, nome curto]
+module.exports={
+1:['B0DBRQGLP3','fran-by-franciny-ehlke-kit-glosslicious','Kit Glosslicious Fran by Franciny Ehlke'],
+2:['6556896624','planner-meu-plano-perfeito-sem-data','Planner Meu plano perfeito sem data'],
+3:['B0DH6PGW8R','maleta-porta-joias-elegance-veludo','Maleta porta-joias Elegance com veludo'],
+4:['B07ST327TG','via-aroma-kit-aromatizador-eletrico-essencias','Kit aromatizador elétrico Via Aroma'],
+5:['B08ZL4QMBF','jogo-6-tacas-gin-tonica-600ml-nadir','Jogo de 6 taças para gin tônica Nadir 600 ml'],
+6:['B0CZ16C5V8','oceane-necessaire-rose-puffer','Océane nécessaire Rosê Puffer'],
+7:['B07SSMCZ7Z','granado-colonia-terrapeutics-cardamomo-gengibre','Granado colônia Terrapeutics Cardamomo e Gengibre'],
+8:['0001832395','kit-livros-e-assim-que-acaba-e-assim-que-comeca','Kit É assim que acaba + É assim que começa'],
+9:['B0BN318ZY7','jogo-de-cartas-decisoes-de-merda-buro','Jogo de cartas Decisões de Merda'],
+10:['B08KGPWC1J','bolsa-transversal-couro-mariart-199','Bolsa transversal de couro Mariart 199'],
+11:['B08QV7JZTP','kit-ruby-skin-skincare-ruby-rose','Kit Ruby Skin Ruby Rose'],
+12:['B0BTHRMZV4','stanley-copo-quencher-887ml-rose-quartz','Stanley copo Quencher 887 ml'],
+13:['B0D1GLGR6S','gama-italy-escova-secadora-eleganza-plus','Escova secadora GA.MA Italy Eleganza Plus'],
+14:['B08ZL9RD9G','natura-presente-tododia-algodao','Presente Natura Tododia Algodão'],
+15:['B0G3XVV4SY','loccitane-creme-para-maos-karite-150ml',"Creme para as mãos L'Occitane Karité 150 ml"],
+16:['B09G9N3K78','familife-kit-manicure-11-em-1','Kit de manicure Familife 11 em 1'],
+17:['B09S6JKB52','skin1004-centella-kit-de-viagem','Kit de viagem SKIN1004 Centella'],
+18:['B0CX5D3MZ9','jbl-go-4-caixa-de-som-bluetooth','JBL Go 4'],
+19:['B07CLG64HS','body-earth-cesta-spa-lavanda-4-pecas','Cesta de spa Body & Earth lavanda'],
+20:['B004Z79JWE','kit-wella-cronograma-capilar-fios-perfeitos','Kit Wella cronograma capilar Fios Perfeitos']};

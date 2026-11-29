@@ -4,7 +4,7 @@ Encontrar uma sugestão de presente de Natal fica mais fácil quando você come�
 
 Para ajudar nessa decisão, reunimos 31 ideias de presente de Natal divididas em três faixas: até R$ 100, de R$ 100 a R$ 200 e de R$ 200 a R$ 400. São presentes úteis e criativos para diferentes gostos, de eletrônicos e acessórios para casa a cafés, itens de decoração e utensílios de bar e mesa.
 
-A seleção inclui opções para quem já está se organizando e também para quem deixou a compra para mais perto do Natal. Se a troca for no trabalho ou entre amigos, veja também nossas ideias de presente para amigo secreto criativo. Assim, você pode comparar as sugestões de acordo com o valor disponível e encontrar algo que combine com a ocasião.
+A seleção inclui opções para quem já está se organizando e também para quem deixou a compra para mais perto do Natal. Se a troca for no trabalho ou entre amigos, veja também nossas ideias de presente para amigo secreto criativo. Para presentear uma amiga, separamos ideias de presente de Natal para amiga. Assim, você pode comparar as sugestões de acordo com o valor disponível e encontrar algo que combine com a ocasião.
 
 ## Sugestões de presentes de Natal até R$ 100
 
