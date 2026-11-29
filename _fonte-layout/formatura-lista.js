@@ -1,0 +1,22 @@
+// n (ordem final do post de formatura, por preço) -> [asin, slug da foto, nome curto]
+module.exports={
+1:['B0B1VYLK3P','moldura-a4-com-vidro-para-diploma','Moldura A4 com vidro para diploma'],
+2:['8550807567','livro-habitos-atomicos-james-clear','Livro Hábitos Atômicos, de James Clear'],
+3:['8539004119','livro-o-poder-do-habito-charles-duhigg','Livro O poder do hábito, de Charles Duhigg'],
+4:['B09KNQZK76','mariart-carteira-feminina-couro-legitimo-612','Carteira feminina de couro Mariart 612'],
+5:['B093WW7ZKC','couro50-carteira-masculina-couro-rfid-620','Carteira masculina de couro Couro50 620 com RFID'],
+6:['B07S2NFB17','parker-jotter-originals-caneta-esferografica','Caneta Parker Jotter Originals'],
+7:['B0BM3JK5DY','brasile-carteira-porta-passaporte','Carteira porta-passaporte Brasile'],
+8:['B07NDRXVHT','lennas-pasta-carteiro-transversal-notebook','Pasta carteiro para notebook Lenna\'s L022'],
+9:['B00FKL81I2','timberland-carteira-masculina-couro-blix','Carteira de couro Timberland Blix'],
+10:['B0G41LBXK1','moleskine-agenda-semanal-classica-2027','Agenda semanal Moleskine 2027'],
+11:['B0CS6WZJHJ','dell-mochila-ecoloop-notebook-16','Mochila Dell EcoLoop para notebook'],
+12:['B0D7X89KKH','swiss-move-mala-de-bordo-10kg-tokio','Mala de bordo Swiss Move Tokio 10 kg'],
+13:['B0GM1LSHQF','jbl-tune-530bt-fone-bluetooth','Fone JBL Tune 530BT'],
+14:['B0DB1753RZ','soundcore-select-4-go-caixa-de-som','Caixa de som soundcore Select 4 Go'],
+15:['B000GAYQJ0','casio-a158wa-relogio-digital-vintage','Relógio Casio Vintage A158WA'],
+16:['B0C2J3D4MP','mondaine-relogio-feminino-quadrado-dourado','Relógio feminino Mondaine quadrado dourado'],
+17:['B0CZ9M6X8Q','anker-power-bank-10000mah-30w','Power bank Anker 10.000 mAh'],
+18:['B004VR9HP2','timex-weekender-38mm-relogio-unissex','Relógio Timex Weekender 38 mm'],
+19:['B00006IECI','cross-century-classica-caneta-esferografica','Caneta Cross Century Classic'],
+20:['B09B8VGCR8','echo-dot-alexa','Echo Dot com Alexa']};

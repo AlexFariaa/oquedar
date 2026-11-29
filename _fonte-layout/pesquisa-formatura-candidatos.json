@@ -1,0 +1,354 @@
+{
+ "data": "2026-11-29",
+ "formato": "[n, asin, nome, preço, nota, avaliações, imagem]",
+ "grupos": [
+  [
+   "Até R$ 100",
+   [
+    [
+     1,
+     "6588523343",
+     "Livro Seja egoísta com sua carreira",
+     34.2,
+     4.8,
+     5900,
+     "71h-J1U0aqL"
+    ],
+    [
+     2,
+     "B0B1VYLK3P",
+     "Moldura A4 com vidro para diploma",
+     34.9,
+     4.6,
+     555,
+     "61E6RHtXB4L"
+    ],
+    [
+     3,
+     "8550807567",
+     "Livro Hábitos Atômicos, James Clear",
+     35.68,
+     4.8,
+     29600,
+     "81eT2pjx4jL"
+    ],
+    [
+     4,
+     "8543102146",
+     "Livro Essencialismo, Greg McKeown",
+     40.04,
+     4.8,
+     36100,
+     "71HuZRl-XeL"
+    ],
+    [
+     5,
+     "8539004119",
+     "Livro O poder do hábito, Charles Duhigg",
+     47.4,
+     4.7,
+     42500,
+     "815iPX0SgkL"
+    ],
+    [
+     6,
+     "B09KNQZK76",
+     "Mariart carteira feminina couro legítimo 612",
+     49.11,
+     4.6,
+     794,
+     "71-kyJCxxvL"
+    ],
+    [
+     7,
+     "B093WW7ZKC",
+     "Couro50 carteira masculina couro legítimo RFID",
+     55.47,
+     4.8,
+     4200,
+     "71p9lRcf+hS"
+    ],
+    [
+     8,
+     "B0F89VV1YS",
+     "MODUS garrafa térmica de inox",
+     59.56,
+     4.8,
+     2300,
+     "61XlEtHpMzL"
+    ],
+    [
+     9,
+     "B0D5BZ3JQ3",
+     "Luminária articulada de mesa com garra",
+     61.27,
+     4.7,
+     594,
+     "51X0Zzr3AOL"
+    ],
+    [
+     10,
+     "B075Y72PHZ",
+     "Mochila Lenovo B210 para notebook",
+     61.62,
+     4.8,
+     37600,
+     "6157zAcYYVL"
+    ],
+    [
+     11,
+     "B07S2NFB17",
+     "Parker Jotter Originals caneta esferográfica",
+     64.79,
+     4.6,
+     12200,
+     "51yQrjjPTaL"
+    ],
+    [
+     12,
+     "B0CJ3BDN7T",
+     "Logitech Pebble 2 M350s mouse sem fio",
+     71.91,
+     4.8,
+     7300,
+     "51pIShw4V8L"
+    ],
+    [
+     13,
+     "B0BM3JK5DY",
+     "BRASILE carteira porta-passaporte",
+     74.99,
+     4.9,
+     185,
+     "61NmeGS0uYL"
+    ],
+    [
+     14,
+     "B0DVMQVVDY",
+     "Philips fone sem fio TWS TAT1109",
+     89,
+     4.6,
+     10800,
+     "519bjoeFBTL"
+    ],
+    [
+     15,
+     "B07NDRXVHT",
+     "Lenna's pasta carteiro transversal para notebook",
+     89.1,
+     4.7,
+     3600,
+     "715gUdAVV-L"
+    ]
+   ]
+  ],
+  [
+   "R$ 100 a 200",
+   [
+    [
+     16,
+     "B002SG6ZA8",
+     "Casio F-91W relógio digital vintage unissex",
+     104.5,
+     4.8,
+     1000,
+     "61j9gAryDhL"
+    ],
+    [
+     17,
+     "B0FJMHMCBZ",
+     "Philips headphone bluetooth TAH2300",
+     105,
+     4.5,
+     3100,
+     "51BmQ8K9sML"
+    ],
+    [
+     18,
+     "B00FKL81I2",
+     "Timberland carteira masculina de couro Blix",
+     110.9,
+     4.6,
+     34900,
+     "81PKM4LzGYL"
+    ],
+    [
+     19,
+     "B09GCTBDGX",
+     "Gillette Labs aparelho de barbear com barra esfoliante",
+     119.12,
+     4.4,
+     3200,
+     "713vsbao6bL"
+    ],
+    [
+     20,
+     "B0HF1LQFDD",
+     "Stanley garrafa térmica Quick Flip",
+     132.19,
+     4.8,
+     14300,
+     "51pimE-7XRL"
+    ],
+    [
+     21,
+     "B0G41LBXK1",
+     "Moleskine agenda semanal clássica 12 meses",
+     136.35,
+     4.8,
+     28,
+     "81J4vSncG+L"
+    ],
+    [
+     22,
+     "B0CXG4XZCS",
+     "Maleta executiva feminina para notebook",
+     138.69,
+     4.8,
+     333,
+     "81Z7SeBb3lL"
+    ],
+    [
+     23,
+     "B0CS6WZJHJ",
+     "Mochila Dell EcoLoop para notebook",
+     148.5,
+     4.8,
+     1600,
+     "61gqF9jP0ZL"
+    ],
+    [
+     24,
+     "B0D7X89KKH",
+     "Swiss Move mala de bordo 10 kg Tokio",
+     149.89,
+     4.7,
+     218,
+     "61KHJmBapDL"
+    ],
+    [
+     25,
+     "B0GM1LSHQF",
+     "JBL Tune 530BT fone bluetooth over-ear",
+     158.64,
+     4.8,
+     1000,
+     "61TNh5cVcsL"
+    ],
+    [
+     26,
+     "B0DB1753RZ",
+     "soundcore Select 4 Go caixa de som bluetooth",
+     158.65,
+     4.8,
+     14900,
+     "61oddMi2Y6L"
+    ],
+    [
+     27,
+     "B0DRSXHVQL",
+     "Mondaine kit relógio feminino com semijoias",
+     162.43,
+     4.8,
+     159,
+     "61ak7VZYLTL"
+    ],
+    [
+     28,
+     "B000GAYQJ0",
+     "Casio A158WA relógio digital vintage unissex",
+     170.99,
+     4.8,
+     60100,
+     "719bhXz4vvL"
+    ],
+    [
+     29,
+     "B0CVCLGV1W",
+     "Samsung Galaxy Fit3 pulseira inteligente",
+     185.25,
+     4.8,
+     14300,
+     "61o3-pf41tL"
+    ],
+    [
+     30,
+     "B0C2J3D4MP",
+     "Mondaine relógio feminino quadrado dourado",
+     196.31,
+     4.8,
+     284,
+     "51ZqbCXMfPL"
+    ]
+   ]
+  ],
+  [
+   "R$ 200 a 300",
+   [
+    [
+     31,
+     "B0CZ9M6X8Q",
+     "Anker power bank 10.000 mAh 30 W",
+     208.05,
+     4.6,
+     15700,
+     "51L-bHMWmKL"
+    ],
+    [
+     32,
+     "B0DHL93XCN",
+     "JBL Wave fone de ouvido sem fio",
+     243.78,
+     4.6,
+     10400,
+     "61DFgTmj9xL"
+    ],
+    [
+     33,
+     "B004VR9HP2",
+     "Timex Weekender 38 mm relógio unissex",
+     261.52,
+     4.8,
+     8400,
+     "71Qj0SstDiL"
+    ],
+    [
+     34,
+     "B00006IECI",
+     "Cross Century clássica caneta esferográfica",
+     272.07,
+     4.6,
+     4200,
+     "61xpHFrZuIL"
+    ],
+    [
+     35,
+     "B0BS1RT9S2",
+     "Sony WH-CH520 headphone bluetooth",
+     272.9,
+     4.4,
+     9800,
+     "41JACWT-wWL"
+    ],
+    [
+     36,
+     "B0977QVRJS",
+     "Timex Easy Reader relógio com pulseira de couro",
+     278.72,
+     4.5,
+     13800,
+     "711O4QX-pIL"
+    ],
+    [
+     37,
+     "B09B8VGCR8",
+     "Echo Dot com Alexa",
+     289,
+     4.8,
+     97800,
+     "71xoR4A6q-L"
+    ]
+   ]
+  ]
+ ]
+}

@@ -1,0 +1,713 @@
+{
+  "slug": "presente-de-formatura",
+  "status": "agendado",
+  "data": "2026-12-01",
+  "publicar": "2026-12-01T07:00:00-03:00",
+  "titulo": "Presente de formatura: 20 ideias para celebrar a conquista",
+  "titleTagCompleto": "Presente de formatura: 20 ideias até R$ 300",
+  "desc": "Presente de formatura: 20 ideias de livros, relógios, carteiras e tecnologia até R$ 300 para quem se forma no ensino médio ou na faculdade.",
+  "palavraChave": "presente de formatura",
+  "categorias": [
+    "ocasiao",
+    "preco"
+  ],
+  "cat": "Ocasião",
+  "trilha": "ocasiao",
+  "trilhaAtual": "Formatura",
+  "cor": "lavanda",
+  "pre": "fo-",
+  "capa": {
+    "src": "imagens/capa-presente-de-formatura.webp",
+    "alt": "Formanda de beca preta e vermelha, de costas, erguendo o diploma e o capelo para comemorar a formatura",
+    "largura": 1400,
+    "altura": 933,
+    "credito": "Magnific",
+    "autor": "Magnific"
+  },
+  "cartao": {
+    "src": "imagens/capa-presente-de-formatura.webp",
+    "alt": "Formanda de beca preta e vermelha, de costas, erguendo o diploma e o capelo para comemorar a formatura",
+    "largura": 1400,
+    "altura": 933,
+    "credito": "Magnific",
+    "autor": "Magnific"
+  },
+  "fatos": [
+    [
+      "20 ideias",
+      "de presente de formatura"
+    ],
+    [
+      "3 faixas de preço",
+      "até R$ 100, até R$ 200 e até R$ 300"
+    ],
+    [
+      "3 lojas comparadas",
+      "Amazon, Mercado Livre e Shopee"
+    ]
+  ],
+  "pouco": [
+    [
+      10,
+      "Melhor no geral",
+      "Para levar o notebook ao estágio, ao trabalho e às aulas."
+    ],
+    [
+      1,
+      "Melhor custo",
+      "Best-seller sobre hábitos para começar a nova fase."
+    ],
+    [
+      19,
+      "Mais criativo",
+      "Tecnologia e praticidade para uma rotina mais independente."
+    ]
+  ],
+  "posNemTodo": null,
+  "marcas": [
+    "A formatura representa o encerramento de uma etapa e o começo de muitas possibilidades",
+    "O mais importante é escolher algo que tenha significado para a pessoa e que faça sentido na fase que ela está vivendo"
+  ],
+  "links": [
+    [
+      "sugestão de presente de Natal",
+      "sugestao-de-presente-de-natal.html"
+    ],
+    [
+      "presentes por ocasião",
+      "categoria-ocasiao.html"
+    ]
+  ],
+  "produtos": [
+    {
+      "nome": "Moldura A4 com vidro para diploma",
+      "img": "imagens/posts/presente-de-formatura/moldura-a4-com-vidro-para-diploma.webp",
+      "alt": "Moldura A4 preta com vidro para diploma, apoiada sobre um móvel de madeira, presente de formatura",
+      "cheia": false,
+      "cor": "pessego",
+      "perfil": [
+        "Lembrança",
+        "Decoração"
+      ],
+      "pros": [
+        "Tamanho A4 (21 x 30 cm)",
+        "Serve para diploma ou certificado"
+      ],
+      "contras": [
+        "Só no formato A4"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0B1VYLK3P?tag=oquedar09-20",
+          "nota": 4.6,
+          "avaliacoes": 555,
+          "preco": 34.9,
+          "verificado": "2026-11-29"
+        },
+        "ml": {
+          "url": "https://meli.la/2swb74m",
+          "preco": 34.85,
+          "verificado": "2026-11-29"
+        }
+      }
+    },
+    {
+      "nome": "Livro Hábitos Atômicos, de James Clear",
+      "img": "imagens/posts/presente-de-formatura/livro-habitos-atomicos-james-clear.webp",
+      "alt": "Capa do livro Hábitos Atômicos, de James Clear",
+      "cheia": false,
+      "cor": "lavanda",
+      "perfil": [
+        "Leitura",
+        "Hábitos"
+      ],
+      "pros": [
+        "Best-seller do New York Times",
+        "Método para criar bons hábitos"
+      ],
+      "contras": [
+        "Livro de não ficção"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/8550807567?tag=oquedar09-20",
+          "nota": 4.8,
+          "avaliacoes": 29640,
+          "preco": 35.68,
+          "verificado": "2026-11-29"
+        },
+        "ml": {
+          "url": "https://meli.la/1pzy5Ec",
+          "preco": 35.68,
+          "verificado": "2026-11-29"
+        },
+        "shopee": {
+          "url": "https://s.shopee.com.br/60TYgdkBWO",
+          "preco": 57.9,
+          "verificado": "2026-11-29"
+        }
+      }
+    },
+    {
+      "nome": "Livro O poder do hábito, de Charles Duhigg",
+      "img": "imagens/posts/presente-de-formatura/livro-o-poder-do-habito-charles-duhigg.webp",
+      "alt": "Capa amarela do livro O poder do hábito, de Charles Duhigg",
+      "cheia": false,
+      "cor": "rosa",
+      "perfil": [
+        "Leitura",
+        "Comportamento"
+      ],
+      "pros": [
+        "Hábitos na vida e nos negócios",
+        "Escrito por um repórter"
+      ],
+      "contras": [
+        "Para quem gosta de não ficção"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/8539004119?tag=oquedar09-20",
+          "nota": 4.7,
+          "avaliacoes": 42540,
+          "preco": 47.4,
+          "verificado": "2026-11-29"
+        },
+        "ml": {
+          "url": "https://meli.la/2ncDVZ1",
+          "preco": 52.69,
+          "verificado": "2026-11-29"
+        }
+      }
+    },
+    {
+      "nome": "Carteira feminina de couro Mariart 612",
+      "img": "imagens/posts/presente-de-formatura/mariart-carteira-feminina-couro-legitimo-612.webp",
+      "alt": "Carteira feminina Mariart 612 de couro legítimo caramelo, compacta, com fecho de botão",
+      "cheia": false,
+      "cor": "pessego",
+      "perfil": [
+        "Acessórios",
+        "Couro"
+      ],
+      "pros": [
+        "Couro legítimo",
+        "Formato compacto"
+      ],
+      "contras": [
+        "Cabe só documentos e cartões"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B09KNQZK76?tag=oquedar09-20",
+          "nota": 4.6,
+          "avaliacoes": 794,
+          "preco": 49.11,
+          "verificado": "2026-11-29"
+        },
+        "ml": {
+          "url": "https://meli.la/1YGA1WB",
+          "preco": 36.85,
+          "verificado": "2026-11-29"
+        },
+        "shopee": {
+          "url": "https://s.shopee.com.br/6AmyswjYBR",
+          "preco": 78.9,
+          "verificado": "2026-11-29"
+        }
+      }
+    },
+    {
+      "nome": "Carteira masculina de couro Couro50 620 com RFID",
+      "img": "imagens/posts/presente-de-formatura/couro50-carteira-masculina-couro-rfid-620.webp",
+      "alt": "Carteira masculina Couro50 620 de couro legítimo preto com proteção RFID, na mão",
+      "cheia": false,
+      "cor": "lavanda",
+      "perfil": [
+        "Acessórios",
+        "Couro"
+      ],
+      "pros": [
+        "Couro legítimo",
+        "Proteção RFID"
+      ],
+      "contras": [
+        "Visual tradicional"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B093WW7ZKC?tag=oquedar09-20",
+          "nota": 4.8,
+          "avaliacoes": 4212,
+          "preco": 55.47,
+          "verificado": "2026-11-29"
+        },
+        "ml": {
+          "url": "https://meli.la/2Jk6bZ3",
+          "preco": 94.9,
+          "verificado": "2026-11-29"
+        },
+        "shopee": {
+          "url": "https://s.shopee.com.br/6L6P5FiuqU",
+          "preco": 94.9,
+          "verificado": "2026-11-29"
+        }
+      }
+    },
+    {
+      "nome": "Caneta Parker Jotter Originals",
+      "img": "imagens/posts/presente-de-formatura/parker-jotter-originals-caneta-esferografica.webp",
+      "alt": "Caneta esferográfica Parker Jotter Originals vermelha com clipe de aço",
+      "cheia": false,
+      "cor": "rosa",
+      "perfil": [
+        "Papelaria",
+        "Escrita"
+      ],
+      "pros": [
+        "Mecanismo retrátil com clique",
+        "Corpo resistente a arranhões"
+      ],
+      "contras": [
+        "Para quem ainda escreve à mão"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B07S2NFB17?tag=oquedar09-20",
+          "nota": 4.6,
+          "avaliacoes": 12253,
+          "preco": 64.79,
+          "verificado": "2026-11-29"
+        },
+        "shopee": {
+          "url": "https://s.shopee.com.br/6VPpHYiHVX",
+          "preco": 47.79,
+          "verificado": "2026-11-29"
+        }
+      }
+    },
+    {
+      "nome": "Carteira porta-passaporte Brasile",
+      "img": "imagens/posts/presente-de-formatura/brasile-carteira-porta-passaporte.webp",
+      "alt": "Carteira porta-passaporte Brasile de couro azul-marinho aberta, com passaporte e cartões",
+      "cheia": false,
+      "cor": "pessego",
+      "perfil": [
+        "Viagem",
+        "Couro"
+      ],
+      "pros": [
+        "Couro legítimo feito no Brasil",
+        "Cabem dois passaportes"
+      ],
+      "contras": [
+        "Uso só em viagens"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0BM3JK5DY?tag=oquedar09-20",
+          "nota": 4.9,
+          "avaliacoes": 185,
+          "preco": 74.99,
+          "verificado": "2026-11-29"
+        }
+      }
+    },
+    {
+      "nome": "Pasta carteiro para notebook Lenna's L022",
+      "img": "imagens/posts/presente-de-formatura/lennas-pasta-carteiro-transversal-notebook.webp",
+      "alt": "Pasta carteiro Lenna's L022 preta para notebook, com alça transversal",
+      "cheia": false,
+      "cor": "lavanda",
+      "perfil": [
+        "Trabalho",
+        "Notebook"
+      ],
+      "pros": [
+        "Alça transversal",
+        "Comporta notebook"
+      ],
+      "contras": [
+        "Tamanho máximo do notebook não informado"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B07NDRXVHT?tag=oquedar09-20",
+          "nota": 4.7,
+          "avaliacoes": 3613,
+          "preco": 89.1,
+          "verificado": "2026-11-29"
+        }
+      }
+    },
+    {
+      "nome": "Carteira de couro Timberland Blix",
+      "img": "imagens/posts/presente-de-formatura/timberland-carteira-masculina-couro-blix.webp",
+      "alt": "Carteira masculina Timberland Blix de couro marrom em três dobras, com logo em relevo",
+      "cheia": false,
+      "cor": "rosa",
+      "perfil": [
+        "Acessórios",
+        "Couro"
+      ],
+      "pros": [
+        "Couro italiano legítimo",
+        "Dois bolsos para notas"
+      ],
+      "contras": [
+        "Três dobras deixam mais volume"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B00FKL81I2?tag=oquedar09-20",
+          "nota": 4.6,
+          "avaliacoes": 34966,
+          "preco": 110.9,
+          "verificado": "2026-11-29"
+        }
+      }
+    },
+    {
+      "nome": "Agenda semanal Moleskine 2027",
+      "img": "imagens/posts/presente-de-formatura/moleskine-agenda-semanal-classica-2027.webp",
+      "alt": "Agenda semanal Moleskine 2027 preta com fecho elástico e marcador de fita",
+      "cheia": false,
+      "cor": "pessego",
+      "perfil": [
+        "Organização",
+        "Papelaria"
+      ],
+      "pros": [
+        "Páginas de objetivos e viagem",
+        "Bolso interno e fecho elástico"
+      ],
+      "contras": [
+        "Só vale para 2027"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0G41LBXK1?tag=oquedar09-20",
+          "nota": 4.8,
+          "avaliacoes": 28,
+          "preco": 136.35,
+          "verificado": "2026-11-29"
+        }
+      }
+    },
+    {
+      "nome": "Mochila Dell EcoLoop para notebook",
+      "img": "imagens/posts/presente-de-formatura/dell-mochila-ecoloop-notebook-16.webp",
+      "alt": "Mochila Dell EcoLoop preta para notebook de até 16 polegadas, presente para formando",
+      "cheia": false,
+      "cor": "lavanda",
+      "perfil": [
+        "Trabalho",
+        "Estudos"
+      ],
+      "pros": [
+        "Notebook de até 16 polegadas",
+        "Tecido reciclado resistente à água"
+      ],
+      "contras": [
+        "Não cabe notebook maior que 16 polegadas"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0CS6WZJHJ?tag=oquedar09-20",
+          "nota": 4.8,
+          "avaliacoes": 1637,
+          "preco": 148.5,
+          "verificado": "2026-11-29"
+        },
+        "ml": {
+          "url": "https://meli.la/2UAr2Aq",
+          "preco": 148.5,
+          "verificado": "2026-11-29"
+        }
+      }
+    },
+    {
+      "nome": "Mala de bordo Swiss Move Tokio 10 kg",
+      "img": "imagens/posts/presente-de-formatura/swiss-move-mala-de-bordo-10kg-tokio.webp",
+      "alt": "Mala de bordo Swiss Move Tokio preta de 10 kg, com rodas 360° e alça retrátil",
+      "cheia": false,
+      "cor": "rosa",
+      "perfil": [
+        "Viagem",
+        "Bagagem"
+      ],
+      "pros": [
+        "Rodas 360° removíveis",
+        "Cadeado com senha"
+      ],
+      "contras": [
+        "Só para bagagem de mão"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0D7X89KKH?tag=oquedar09-20",
+          "nota": 4.7,
+          "avaliacoes": 218,
+          "preco": 149.89,
+          "verificado": "2026-11-29"
+        }
+      }
+    },
+    {
+      "nome": "Fone JBL Tune 530BT",
+      "img": "imagens/posts/presente-de-formatura/jbl-tune-530bt-fone-bluetooth.webp",
+      "alt": "Fone de ouvido Bluetooth JBL Tune 530BT preto, dobrável",
+      "cheia": false,
+      "cor": "pessego",
+      "perfil": [
+        "Tecnologia",
+        "Música"
+      ],
+      "pros": [
+        "Até 76 horas de bateria",
+        "Conecta em dois aparelhos"
+      ],
+      "contras": [
+        "Sem proteção contra água informada"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0GM1LSHQF?tag=oquedar09-20",
+          "nota": 4.8,
+          "avaliacoes": 1001,
+          "preco": 158.64,
+          "verificado": "2026-11-29"
+        },
+        "ml": {
+          "url": "https://meli.la/2nty2sY",
+          "preco": 198,
+          "verificado": "2026-11-29"
+        },
+        "shopee": {
+          "url": "https://s.shopee.com.br/6fjFTrheAa",
+          "preco": 208.9,
+          "verificado": "2026-11-29"
+        }
+      }
+    },
+    {
+      "nome": "Caixa de som soundcore Select 4 Go",
+      "img": "imagens/posts/presente-de-formatura/soundcore-select-4-go-caixa-de-som.webp",
+      "alt": "Caixa de som Bluetooth soundcore Select 4 Go preta com alça",
+      "cheia": false,
+      "cor": "lavanda",
+      "perfil": [
+        "Tecnologia",
+        "Música"
+      ],
+      "pros": [
+        "Até 20 horas de bateria",
+        "IP67 e flutua na água"
+      ],
+      "contras": [
+        "Som de 5 W, para ambientes pequenos"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0DB1753RZ?tag=oquedar09-20",
+          "nota": 4.8,
+          "avaliacoes": 14936,
+          "preco": 158.65,
+          "verificado": "2026-11-29"
+        },
+        "ml": {
+          "url": "https://meli.la/2rqK6yg",
+          "preco": 167,
+          "verificado": "2026-11-29"
+        },
+        "shopee": {
+          "url": "https://s.shopee.com.br/50b1UqZiY0",
+          "preco": 184.9,
+          "verificado": "2026-11-29"
+        }
+      }
+    },
+    {
+      "nome": "Relógio Casio Vintage A158WA",
+      "img": "imagens/posts/presente-de-formatura/casio-a158wa-relogio-digital-vintage.webp",
+      "alt": "Relógio digital Casio Vintage A158WA prateado com pulseira de metal",
+      "cheia": false,
+      "cor": "rosa",
+      "perfil": [
+        "Relógio",
+        "Acessórios"
+      ],
+      "pros": [
+        "Cronômetro",
+        "Alarme diário"
+      ],
+      "contras": [
+        "Visor digital não agrada a todos"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B000GAYQJ0?tag=oquedar09-20",
+          "nota": 4.8,
+          "avaliacoes": 60198,
+          "preco": 170.99,
+          "verificado": "2026-11-29"
+        },
+        "ml": {
+          "url": "https://meli.la/2UCEv8y",
+          "preco": 139,
+          "verificado": "2026-11-29"
+        },
+        "shopee": {
+          "url": "https://s.shopee.com.br/5AuRh9Z5D3",
+          "preco": 199.99,
+          "verificado": "2026-11-29"
+        }
+      }
+    },
+    {
+      "nome": "Relógio feminino Mondaine quadrado dourado",
+      "img": "imagens/posts/presente-de-formatura/mondaine-relogio-feminino-quadrado-dourado.webp",
+      "alt": "Relógio feminino Mondaine dourado com caixa quadrada e pulseira de metal",
+      "cheia": false,
+      "cor": "pessego",
+      "perfil": [
+        "Relógio",
+        "Acessórios"
+      ],
+      "pros": [
+        "Analógico",
+        "Caixa quadrada"
+      ],
+      "contras": [
+        "Só na cor dourada"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0C2J3D4MP?tag=oquedar09-20",
+          "nota": 4.8,
+          "avaliacoes": 284,
+          "preco": 196.31,
+          "verificado": "2026-11-29"
+        },
+        "ml": {
+          "url": "https://meli.la/2Rdox5g",
+          "preco": 218.96,
+          "verificado": "2026-11-29"
+        }
+      }
+    },
+    {
+      "nome": "Power bank Anker 10.000 mAh",
+      "img": "imagens/posts/presente-de-formatura/anker-power-bank-10000mah-30w.webp",
+      "alt": "Power bank Anker de 10.000 mAh e 30 W com cabo USB-C embutido",
+      "cheia": false,
+      "cor": "lavanda",
+      "perfil": [
+        "Tecnologia",
+        "Celular"
+      ],
+      "pros": [
+        "Cabo USB-C embutido",
+        "Potência de 30 W"
+      ],
+      "contras": [
+        "Cerca de duas cargas de celular"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0CZ9M6X8Q?tag=oquedar09-20",
+          "nota": 4.6,
+          "avaliacoes": 15738,
+          "preco": 208.05,
+          "verificado": "2026-11-29"
+        }
+      }
+    },
+    {
+      "nome": "Relógio Timex Weekender 38 mm",
+      "img": "imagens/posts/presente-de-formatura/timex-weekender-38mm-relogio-unissex.webp",
+      "alt": "Relógio Timex Weekender 38 mm com mostrador claro e pulseira de nylon verde",
+      "cheia": false,
+      "cor": "rosa",
+      "perfil": [
+        "Relógio",
+        "Unissex"
+      ],
+      "pros": [
+        "Luz Indiglo",
+        "Pulseira de nylon"
+      ],
+      "contras": [
+        "Visual mais informal"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B004VR9HP2?tag=oquedar09-20",
+          "nota": 4.8,
+          "avaliacoes": 8435,
+          "preco": 261.52,
+          "verificado": "2026-11-29"
+        }
+      }
+    },
+    {
+      "nome": "Caneta Cross Century Classic",
+      "img": "imagens/posts/presente-de-formatura/cross-century-classica-caneta-esferografica.webp",
+      "alt": "Caneta esferográfica Cross Century Classic cromada, presente de formatura",
+      "cheia": false,
+      "cor": "pessego",
+      "perfil": [
+        "Papelaria",
+        "Escrita"
+      ],
+      "pros": [
+        "Vem em caixa de presente",
+        "Garantia mecânica vitalícia"
+      ],
+      "contras": [
+        "Para quem aprecia canetas clássicas"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B00006IECI?tag=oquedar09-20",
+          "nota": 4.6,
+          "avaliacoes": 4264,
+          "preco": 272.07,
+          "verificado": "2026-11-29"
+        },
+        "shopee": {
+          "url": "https://s.shopee.com.br/4fyB6EazDy",
+          "preco": 223,
+          "verificado": "2026-11-29"
+        }
+      }
+    },
+    {
+      "nome": "Echo Dot com Alexa",
+      "img": "imagens/posts/presente-de-formatura/echo-dot-alexa.webp",
+      "alt": "Caixa de som inteligente Echo Dot com Alexa, preta, com luz azul na base",
+      "cheia": false,
+      "cor": "lavanda",
+      "perfil": [
+        "Tecnologia",
+        "Casa conectada"
+      ],
+      "pros": [
+        "Música e timers por voz",
+        "Previsão do tempo"
+      ],
+      "contras": [
+        "Casa conectada exige aparelhos compatíveis"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B09B8VGCR8?tag=oquedar09-20",
+          "nota": 4.8,
+          "avaliacoes": 97811,
+          "preco": 289,
+          "verificado": "2026-11-29"
+        }
+      }
+    }
+  ]
+}
