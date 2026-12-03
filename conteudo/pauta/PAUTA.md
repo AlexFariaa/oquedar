@@ -30,7 +30,7 @@ Regra de ouro: **um post por intenção**. Várias palavras do mesmo assunto ("d
 ### Semana 30/11 a 4/12
 - **seg 30/11**: presente de Natal para amiga (590, kd 9) + presente para amiga secreta criativo (590): **pronto e agendado (30/11, 7h)**
 - **ter 1/12**: presente de formatura (990, kd 5) + presente de formatura ensino médio (480): **pronto e agendado (1/12, 7h)**; commit local, vai ao GitHub quando a A.G. pedir a publicação
-- **qui 3/12**: ideia de presente de Natal para namorado (590, kd 13)
+- **qui 3/12**: ideia de presente de Natal para namorado (590, kd 13): **pronto e publicado (3/12)**
 - **sex 4/12**: presente para chefe homem / sugestão de presente para chefe feminino (590 / 480): amigo secreto da firma
 
 ### Semana 7 a 11/12

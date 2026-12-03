@@ -1,0 +1,22 @@
+// n (ordem final do post de namorado, por preço) -> [asin, slug da foto, nome curto]
+module.exports={
+1:['B0BVBRKVPS','puma-kit-9-pares-meias-invisiveis','Kit de 9 pares de meias invisíveis Puma'],
+2:['B07WQQ92XH','tramontina-plenus-kit-churrasco-3-pecas','Kit para churrasco Tramontina Plenus, 3 peças'],
+3:['B075Y72PHZ','lenovo-mochila-b210-notebook-156','Mochila Lenovo Casual B210 para notebook 15,6"'],
+4:['B0CXF6JYP5','qod-barber-shop-kit-triple-pack','Kit QOD Barber Shop Triple Pack'],
+5:['B085YDLGFR','i2go-caixa-de-som-essential-sound-go','Caixa de som i2GO Essential Sound Go'],
+6:['B079Y8XFNN','stanley-copo-de-cerveja-isolado','Copo de cerveja isolado Stanley'],
+7:['B07DP2S4PC','mondial-super-groom-10-aparador','Aparador de pelos Mondial Super Groom 10'],
+8:['B000P22TIY','nautica-voyage-perfume-masculino-100ml','Perfume Nautica Voyage 100 ml'],
+9:['B000GAWSDG','casio-f91w-relogio-digital','Relógio Casio F-91W'],
+10:['B0BTYCRJSS','soundcore-p20i-fone-bluetooth','Fone soundcore P20i da Anker'],
+11:['B0C2J8DQC1','philips-oneblade-barbeador-aparador','Barbeador e aparador Philips OneBlade'],
+12:['B07K8Q5W7D','casio-mw240-relogio-masculino','Relógio Casio MW240'],
+13:['B000W9I8Q2','versace-blue-jeans-perfume-masculino-75ml','Perfume Versace Blue Jeans 75 ml'],
+14:['B09MGCFHDK','lacoste-toalha-banho-heritage','Toalha de banho Lacoste Heritage'],
+15:['B08JD6FLQ4','don-alcides-kit-guarda-barba','Kit Guarda Don Alcides para barba'],
+16:['B0DWFQCY3V','huawei-band-10-smartwatch','Smartwatch Huawei Band 10'],
+17:['B0B8TQ7YRW','lattafa-asad-eau-de-parfum-100ml','Perfume Lattafa Asad 100 ml'],
+18:['B0DFZPR9Z4','redmi-watch-5-active','Relógio Redmi Watch 5 Active'],
+19:['B00M3IFUMK','armaf-club-de-nuit-intense-masculino','Perfume Armaf Club de Nuit Intense'],
+20:['B0C3HCD34R','soundcore-q20i-headphone-anc','Headphone soundcore Q20i da Anker']};

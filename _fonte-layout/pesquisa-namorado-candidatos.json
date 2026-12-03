@@ -1,0 +1,300 @@
+{
+ "data": "2026-11-29",
+ "formato": "[n, asin, nome, preço, nota, avaliações, imagem]",
+ "grupos": [
+  [
+   "Até R$ 100",
+   [
+    [
+     1,
+     "B000YKMIVK",
+     "Havaianas Brasil chinelo de dedo masculino",
+     36.74,
+     4.8,
+     28500,
+     "61C29XgjRKL"
+    ],
+    [
+     2,
+     "B0BVBRKVPS",
+     "Puma kit 9 pares de meias invisíveis",
+     50.3,
+     4.7,
+     1400,
+     "71WXWRwhE4L"
+    ],
+    [
+     3,
+     "B0F89VV1YS",
+     "MODUS garrafa térmica de inox",
+     59.56,
+     4.8,
+     2300,
+     "61XlEtHpMzL"
+    ],
+    [
+     4,
+     "B07WQQ92XH",
+     "Tramontina kit para churrasco",
+     59.99,
+     4.8,
+     875,
+     "71VMZEHChGL"
+    ],
+    [
+     5,
+     "B075Y72PHZ",
+     "Mochila Lenovo B210 para notebook",
+     61.62,
+     4.8,
+     37600,
+     "6157zAcYYVL"
+    ],
+    [
+     6,
+     "B0CXF6JYP5",
+     "QOD Barber Shop kit Triple Pack (pomada e barba)",
+     61.65,
+     4.6,
+     523,
+     "51eqZ8P4VkL"
+    ],
+    [
+     7,
+     "B0BM3F11JX",
+     "Cinto masculino dupla face em couro legítimo",
+     76.08,
+     4.8,
+     179,
+     "61k7-7C2cJL"
+    ],
+    [
+     8,
+     "B085YDLGFR",
+     "I2GO caixa de som Bluetooth Essential Sound Go",
+     79.9,
+     4.5,
+     11700,
+     "71OoV05kdyL"
+    ],
+    [
+     9,
+     "B079Y8XFNN",
+     "Stanley copo de cerveja isolado",
+     84.99,
+     4.8,
+     40800,
+     "418Jl3VqBPL"
+    ],
+    [
+     10,
+     "B07DP2S4PC",
+     "Mondial Super Groom aparador de pelos",
+     89.01,
+     4.7,
+     50000,
+     "61H70XOtzkL"
+    ],
+    [
+     11,
+     "B0F2N7L7HQ",
+     "Romantic Crown mochila masculina",
+     94.2,
+     4.8,
+     2700,
+     "613o1RrqyAL"
+    ],
+    [
+     12,
+     "B000P22TIY",
+     "Nautica Voyage perfume masculino 100 ml",
+     98,
+     4.6,
+     143800,
+     "71uVZjjGYrL"
+    ]
+   ]
+  ],
+  [
+   "R$ 100 a 200",
+   [
+    [
+     13,
+     "B000GAWSDG",
+     "Casio F-91W relógio digital",
+     108.3,
+     4.8,
+     38800,
+     "51mu4w1lJwL"
+    ],
+    [
+     14,
+     "B0BTYCRJSS",
+     "soundcore P20i (Anker) fone Bluetooth",
+     114,
+     4.6,
+     119400,
+     "51Ze-SzYKFL"
+    ],
+    [
+     15,
+     "B0CGR37DNX",
+     "Stanley copo térmico Pilsner",
+     115,
+     4.9,
+     2400,
+     "41BNPGsoZvL"
+    ],
+    [
+     16,
+     "B0C2J8DQC1",
+     "Philips OneBlade barbeador e aparador",
+     120.6,
+     4.7,
+     14000,
+     "71QS7WTTChL"
+    ],
+    [
+     17,
+     "B0FN5DD149",
+     "Philips aparador e barbeador elétrico",
+     129,
+     4.7,
+     2100,
+     "71oDl7NmgaL"
+    ],
+    [
+     18,
+     "B07K8Q5W7D",
+     "Casio MW240 relógio masculino",
+     139.06,
+     4.6,
+     1300,
+     "61Q90GIiqLL"
+    ],
+    [
+     19,
+     "B000W9I8Q2",
+     "Versace Blue Jeans perfume masculino 75 ml",
+     141.66,
+     4.5,
+     5400,
+     "71pg86KZ7AL"
+    ],
+    [
+     20,
+     "B089ZNL73B",
+     "Massageador manual de alta performance",
+     148.75,
+     4.6,
+     1100,
+     "51YxXbwbjpL"
+    ],
+    [
+     21,
+     "B09MGCFHDK",
+     "Lacoste toalha de banho Heritage em algodão",
+     149.98,
+     4.6,
+     2000,
+     "81GKCzvDBmL"
+    ],
+    [
+     22,
+     "B08JD6FLQ4",
+     "Don Alcides kit guarda de barba",
+     160.66,
+     4.7,
+     210,
+     "6130u-lwhrL"
+    ],
+    [
+     23,
+     "B0CRTYZG5C",
+     "soundcore P30i (Anker) fone Bluetooth com ANC",
+     179.55,
+     4.7,
+     47400,
+     "51sd+DRfpXL"
+    ],
+    [
+     24,
+     "B0DWFQCY3V",
+     "Huawei Band 10 smartwatch",
+     179.55,
+     4.8,
+     6100,
+     "619yH8oZ2EL"
+    ],
+    [
+     25,
+     "B0CVCLGV1W",
+     "Samsung Galaxy Fit3 pulseira inteligente",
+     185.25,
+     4.8,
+     14300,
+     "61o3-pf41tL"
+    ]
+   ]
+  ],
+  [
+   "R$ 200 a 300",
+   [
+    [
+     26,
+     "B0B8TQ7YRW",
+     "Lattafa Asad Eau de Parfum 100 ml",
+     199.5,
+     4.6,
+     30500,
+     "61gxV0Gl6hL"
+    ],
+    [
+     27,
+     "B0DFZPR9Z4",
+     "Redmi Watch 5 Active smartwatch",
+     215.1,
+     4.7,
+     17900,
+     "61iOQG77hxL"
+    ],
+    [
+     28,
+     "B00M3IFUMK",
+     "Armaf Club de Nuit Intense masculino",
+     238,
+     4.6,
+     76400,
+     "51soMCNMKIL"
+    ],
+    [
+     29,
+     "B0B2KVCKK1",
+     "Stanley caneca térmica de cerveja",
+     239.9,
+     4.9,
+     13200,
+     "51spAci6SQL"
+    ],
+    [
+     30,
+     "B0C3HCD34R",
+     "soundcore Q20i (Anker) headphone com ANC",
+     265.05,
+     4.8,
+     80500,
+     "61jqXNOLCbL"
+    ],
+    [
+     31,
+     "B09FKWS793",
+     "MIFA A90 caixa de som Bluetooth",
+     266.44,
+     4.7,
+     7400,
+     "61+pHP685TL"
+    ]
+   ]
+  ]
+ ]
+}

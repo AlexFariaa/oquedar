@@ -29,3 +29,4 @@ Fotos do Magnific baixadas com a conta da A.G. em 19/11/2026 (licença gratuita:
 | capa-sugestao-de-presente-de-natal.webp | Lummi (Patrick Venegas), uso livre | https://www.lummi.ai/photo/festive-holiday-scene-sveag |
 | capa-presente-de-natal-para-amiga.webp | magnific (stockking), licença gratuita com crédito | https://www.magnific.com/br/fotos-gratis/agradaveis-garotas-com-oculos-de-rena-e-chapeu-de-papai-noel-segurando-uma-caixa-de-presente-de-natal-sentadas-em-poltronas-e-curtindo-o-natal-em-casa_11779626.htm |
 | capa-presente-de-formatura.webp | magnific (Magnific), licença gratuita com crédito | https://www.magnific.com/br/fotos-gratis/vista-frontal-graduada-menina-com-costas_7871524.htm |
+| capa-presente-de-natal-para-namorado.webp | magnific (Magnific, imagem gerada com IA), licença gratuita com crédito | https://www.magnific.com/br/imagem-ia-gratis/momentos-de-natal-em-casa_396968146.htm |
