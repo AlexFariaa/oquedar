@@ -1,0 +1,282 @@
+{
+ "data": "2026-11-30",
+ "formato": "[n, asin, nome, preço, nota, avaliações, imagem]",
+ "grupos": [
+  [
+   "Até R$ 100",
+   [
+    [
+     1,
+     "B08J8JZSZZ",
+     "Acrimet organizador de mesa 6 divisórias",
+     33.9,
+     4.8,
+     800,
+     "71m1kWCCLQL"
+    ],
+    [
+     2,
+     "B0F9B4TQVP",
+     "Suporte para notebook com cooler duplo",
+     37.98,
+     4.8,
+     819,
+     "61sWhcvub6L"
+    ],
+    [
+     3,
+     "B0FHY18V35",
+     "Desk pad 90x40 cm em couro ecológico com porta-copos",
+     43.34,
+     4.7,
+     472,
+     "41J-Sg60zqL"
+    ],
+    [
+     4,
+     "B0HBF87VGW",
+     "Agenda 2027 planner executiva semanal",
+     48.5,
+     4.8,
+     396,
+     "51TxBeGRp0L"
+    ],
+    [
+     5,
+     "B08BJ7ZTZM",
+     "Carteira slim de couro legítimo (Couro50)",
+     48.86,
+     4.7,
+     887,
+     "81IJB4Ea5GL"
+    ],
+    [
+     6,
+     "B07GYZFKKG",
+     "Souza & Cia apoio ergonômico para pés",
+     56.76,
+     4.6,
+     892,
+     "51TXZbIEofL"
+    ],
+    [
+     7,
+     "B0FVYC6672",
+     "Jogo de xadrez 3 em 1 magnético (xadrez, damas e gamão)",
+     59.3,
+     4.6,
+     507,
+     "81oD4uUN0zL"
+    ],
+    [
+     8,
+     "B0GWJFCKKD",
+     "i2GO power bank 10000 mAh 4 em 1",
+     69.9,
+     4.7,
+     547,
+     "713k3YnJWSL"
+    ],
+    [
+     9,
+     "B004XX1WWU",
+     "Azeite Herdade do Esporão Selecção 500 ml",
+     71.77,
+     4.7,
+     538,
+     "61RCqB9YbbL"
+    ],
+    [
+     10,
+     "B08KNDXNNK",
+     "Mimo Style moedor de café manual retrô de madeira",
+     74.95,
+     4.6,
+     324,
+     "51uobEiPXXL"
+    ],
+    [
+     11,
+     "B0GC94RH4S",
+     "Stanley copo térmico Stacking 2.0 473 ml",
+     84.5,
+     4.8,
+     251,
+     "51jcbhOD7JL"
+    ],
+    [
+     12,
+     "B09ZPMMFGV",
+     "Copag baralho Class Elite estojo duplo preto e dourado",
+     89.4,
+     4.8,
+     486,
+     "81OplLjqp3L"
+    ],
+    [
+     13,
+     "B0F93DYN9D",
+     "QBuen luminária de mesa LED 5 cores",
+     94.99,
+     4.7,
+     342,
+     "71RBxNQTJOL"
+    ],
+    [
+     14,
+     "B0BW3VHCD5",
+     "UGREEN Revodok hub USB-C 5 em 1 com HDMI 4K",
+     97.85,
+     4.6,
+     602,
+     "61ZqgC0Dt2L"
+    ],
+    [
+     15,
+     "8578607783",
+     "Livro: As 21 irrefutáveis leis da liderança",
+     26.19,
+     4.8,
+     942,
+     "51MMcp1xQ8L"
+    ]
+   ]
+  ],
+  [
+   "R$ 100 a 200",
+   [
+    [
+     16,
+     "B0DP3HKGHM",
+     "Oster chaleira elétrica inox 2 L",
+     107.9,
+     4.6,
+     531,
+     "51Sz536y4QL"
+    ],
+    [
+     17,
+     "B0C5PG37S3",
+     "Coffee Mais kit com 4 cafés especiais em grãos",
+     108.3,
+     4.8,
+     728,
+     "71ytsXKU-kL"
+    ],
+    [
+     18,
+     "B0F62GR5MM",
+     "Stanley garrafa térmica AeroLight Transit",
+     119.5,
+     4.7,
+     582,
+     "41tm5QvgFsL"
+    ],
+    [
+     19,
+     "B07YQ6LY2S",
+     "Hario V60 Craft kit para passar café",
+     125.82,
+     4.8,
+     4524,
+     "616snCXSKeL"
+    ],
+    [
+     20,
+     "B08LF29R63",
+     "Almofada lombar viscoelástica",
+     132.99,
+     4.6,
+     157,
+     "71x3E6CNFOL"
+    ],
+    [
+     21,
+     "B0DBJFFC9Q",
+     "Electrolux cafeteira elétrica inox com filtro permanente",
+     135.37,
+     4.6,
+     278,
+     "51ChKt-RIeL"
+    ],
+    [
+     22,
+     "B0GKPLFQSN",
+     "WAP Air Flow umidificador de ar digital 3 em 1",
+     170.9,
+     4.6,
+     168,
+     "61DeszJ6VFL"
+    ],
+    [
+     23,
+     "B0D364W7YK",
+     "Philco Extreme caixa de som Bluetooth 40 W",
+     179,
+     4.6,
+     666,
+     "61b1bqoBKPL"
+    ]
+   ]
+  ],
+  [
+   "R$ 200 a 300",
+   [
+    [
+     24,
+     "B0GJ759ZRD",
+     "Dell Pro EcoLoop mochila para notebook 14-16 pol, 23 L",
+     218.55,
+     4.9,
+     223,
+     "718kF0oAgkL"
+    ],
+    [
+     25,
+     "B0DJ1QD7SL",
+     "Logitech Trackball ERGO M575S mouse sem fio",
+     231.21,
+     4.6,
+     484,
+     "51ncb3XF4ML"
+    ],
+    [
+     26,
+     "B0B2SFNWR3",
+     "Parker caneta esferográfica IM (acabamento champanhe)",
+     231.81,
+     4.7,
+     874,
+     "71UKTv9rTQL"
+    ],
+    [
+     27,
+     "B0GR11L1VP",
+     "JBL Tune 730BT fone Bluetooth over-ear",
+     246.86,
+     4.8,
+     698,
+     "61dRLHx9tpL"
+    ],
+    [
+     28,
+     "B07BMLBQ5R",
+     "Bialetti cafeteira italiana Moka 6 xícaras",
+     279.58,
+     4.9,
+     140,
+     "51GAhfueGeL"
+    ],
+    [
+     29,
+     "B0DZXW5XJ3",
+     "Intelbras webcam Full HD 60 fps",
+     208.9,
+     4.7,
+     179,
+     "61F+GF0eAVL"
+    ]
+   ]
+  ]
+ ]
+}

@@ -238,6 +238,6 @@ Os dois tipos podem funcionar. Um presente útil costuma entrar na rotina, como 
 
 ## Qual sugestão de presente de Natal escolher?
 
-Com tantas possibilidades, escolher um presente de Natal não precisa ser uma tarefa complicada. Definir o quanto pretende gastar e considerar os interesses de quem vai receber já ajuda a reduzir as opções e encontrar algo adequado para a ocasião. Para ver outras sugestões, explore os presentes por faixa de preço ou as ideias de presente por ocasião.
+Com tantas possibilidades, escolher um presente de Natal não precisa ser uma tarefa complicada. Definir o quanto pretende gastar e considerar os interesses de quem vai receber já ajuda a reduzir as opções e encontrar algo adequado para a ocasião. Para ver outras sugestões, explore os presentes por faixa de preço ou as ideias de presente por ocasião. Se o presente for para quem manda no trabalho, veja o presente para chefe.
 
 Seja um acessório tecnológico, um item para a casa, um kit de café ou uma peça de decoração, o presente pode ser útil e, ao mesmo tempo, demonstrar cuidado na escolha. O mais importante é encontrar uma opção que combine com a pessoa e caiba no seu planejamento para as festas.
