@@ -32,3 +32,4 @@ Fotos do Magnific baixadas com a conta da A.G. em 19/11/2026 (licença gratuita:
 | capa-presente-de-natal-para-namorado.webp | magnific (Magnific, imagem gerada com IA), licença gratuita com crédito | https://www.magnific.com/br/imagem-ia-gratis/momentos-de-natal-em-casa_396968146.htm |
 | capa-presente-para-chefe.webp | magnific (Magnific), licença gratuita com crédito | https://www.magnific.com/br/fotos-gratis/feche-os-colegas-comemorando-com-presentes_23183217.htm |
 | capa-presente-para-professor.webp | magnific (stockking), licença gratuita com crédito | https://www.magnific.com/br/fotos-gratis/sorridente-jovem-professora-segurando-flores-com-presente-sentado-na-mesa-com-ferramentas-escolares-em-sala-de-aula_28148208.htm |
+| capa-presentes-tecnologicos-para-homens.webp | magnific, licença gratuita com crédito | https://www.magnific.com/br/fotos-gratis/pessoa-em-um-encontro-virtual_23370259.htm |

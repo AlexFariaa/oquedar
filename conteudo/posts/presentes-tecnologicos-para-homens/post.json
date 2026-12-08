@@ -1,0 +1,737 @@
+{
+  "slug": "presentes-tecnologicos-para-homens",
+  "status": "publicado",
+  "data": "2026-12-08",
+  "titulo": "Presentes tecnológicos para homens: 20 ideias que ele vai usar de verdade",
+  "titleTagCompleto": "Presentes tecnológicos para homens: 20 ideias criativas",
+  "desc": "Presentes tecnológicos para homens: 20 ideias úteis e criativas por faixa de preço, com dicas de compatibilidade e preços comparados em lojas.",
+  "palavraChave": "presentes tecnológicos para homens",
+  "categorias": [
+    "genero",
+    "interesse",
+    "preco"
+  ],
+  "cat": "Interesse",
+  "trilha": "interesse",
+  "trilhaAtual": "Tecnologia",
+  "cor": "lavanda",
+  "pre": "tec-",
+  "capa": {
+    "src": "imagens/capa-presentes-tecnologicos-para-homens.webp",
+    "alt": "Homem sorrindo com fones de ouvido e presente nas mãos, ideia de presentes tecnológicos para homens",
+    "largura": 1400,
+    "altura": 933,
+    "credito": "Magnific",
+    "autor": "Magnific"
+  },
+  "cartao": {
+    "src": "imagens/capa-presentes-tecnologicos-para-homens.webp",
+    "alt": "Homem sorrindo com fones de ouvido e presente nas mãos, ideia de presentes tecnológicos para homens",
+    "largura": 1400,
+    "altura": 933,
+    "credito": "Magnific",
+    "autor": "Magnific"
+  },
+  "fatos": [
+    [
+      "20 ideias",
+      "de presentes tecnológicos e criativos para homens"
+    ],
+    [
+      "3 faixas de preço",
+      "até R$ 150, até R$ 300 e acima"
+    ],
+    [
+      "3 lojas comparadas",
+      "Amazon, Mercado Livre e Shopee"
+    ]
+  ],
+  "pouco": [
+    [
+      4,
+      "Melhor no geral",
+      "Serve para Android e iPhone, todos os dias."
+    ],
+    [
+      0,
+      "Melhor custo",
+      "Resolve o pneu murcho sem procurar posto."
+    ],
+    [
+      12,
+      "Mais criativo",
+      "Para o churrasqueiro acertar o ponto da carne."
+    ]
+  ],
+  "posNemTodo": null,
+  "marcas": [
+    "qual celular ele usa, porque alguns itens só funcionam bem com iPhone ou com Android",
+    "Um presente que resolve a reclamação mostra que você estava prestando atenção"
+  ],
+  "links": [
+    [
+      "presentes para homens de 30 anos",
+      "presentes-para-homens-30-anos.html"
+    ],
+    [
+      "presente de Natal para namorado",
+      "presente-de-natal-para-namorado.html"
+    ],
+    [
+      "sugestão de presente de Natal por faixa de preço",
+      "sugestao-de-presente-de-natal.html"
+    ]
+  ],
+  "produtos": [
+    {
+      "nome": "Mini compressor de ar digital portátil",
+      "img": "imagens/posts/presentes-tecnologicos-para-homens/mini-compressor-de-ar-digital-portatil.webp",
+      "alt": "Mini compressor de ar digital portátil com tela e lanterna, presente tecnológico para homem",
+      "cheia": false,
+      "cor": "pessego",
+      "perfil": [
+        "Carro",
+        "Viagem"
+      ],
+      "pros": [
+        "Bateria recarregável",
+        "Mede a pressão na tela"
+      ],
+      "contras": [
+        "Precisa ser carregado antes do uso"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0FP9FF295?tag=oquedar09-20",
+          "nota": 4.6,
+          "avaliacoes": 1923,
+          "preco": 56.89,
+          "verificado": "2026-12-08"
+        }
+      }
+    },
+    {
+      "nome": "Kit com 2 rastreadores para iPhone",
+      "img": "imagens/posts/presentes-tecnologicos-para-homens/kit-2-rastreadores-para-iphone.webp",
+      "alt": "Kit com 2 rastreadores para iPhone, para chaves e mala",
+      "cheia": false,
+      "cor": "lavanda",
+      "perfil": [
+        "Rastreador",
+        "Viagem"
+      ],
+      "pros": [
+        "Duas unidades",
+        "Alerta sonoro"
+      ],
+      "contras": [
+        "Voltado a quem usa iPhone"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0HF1J4CMB?tag=oquedar09-20",
+          "nota": 4.5,
+          "avaliacoes": 102,
+          "preco": 59.89,
+          "verificado": "2026-12-08"
+        }
+      }
+    },
+    {
+      "nome": "Abridor de vinho elétrico com 5 peças",
+      "img": "imagens/posts/presentes-tecnologicos-para-homens/abridor-de-vinho-eletrico-5-em-1.webp",
+      "alt": "Abridor de vinho elétrico com acessórios em caixa de presente",
+      "cheia": false,
+      "cor": "rosa",
+      "perfil": [
+        "Vinho",
+        "Casa"
+      ],
+      "pros": [
+        "Abre com um botão",
+        "Vem em caixa de presente"
+      ],
+      "contras": [
+        "Funciona a pilha"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0DGK4KN3D?tag=oquedar09-20",
+          "nota": 4.6,
+          "avaliacoes": 102,
+          "preco": 69.7,
+          "verificado": "2026-12-08"
+        }
+      }
+    },
+    {
+      "nome": "Lanterna tática LED recarregável",
+      "img": "imagens/posts/presentes-tecnologicos-para-homens/lanterna-tatica-led-recarregavel.webp",
+      "alt": "Lanterna tática LED recarregável com estojo",
+      "cheia": false,
+      "cor": "pessego",
+      "perfil": [
+        "Camping",
+        "Carro"
+      ],
+      "pros": [
+        "Recarga USB",
+        "Proteção IP67"
+      ],
+      "contras": [
+        "Facho forte demais para uso delicado"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0DKWV28CZ?tag=oquedar09-20",
+          "nota": 4.8,
+          "avaliacoes": 5695,
+          "preco": 107.7,
+          "verificado": "2026-12-08"
+        }
+      }
+    },
+    {
+      "nome": "Power bank Basike 20000 mAh com cabos embutidos",
+      "img": "imagens/posts/presentes-tecnologicos-para-homens/power-bank-basike-20000mah.webp",
+      "alt": "Power bank Basike 20000 mAh com cabos embutidos, presente tecnológico masculino",
+      "cheia": false,
+      "cor": "lavanda",
+      "perfil": [
+        "Celular",
+        "Viagem"
+      ],
+      "pros": [
+        "Cabos embutidos",
+        "Recarga de 22,5 W"
+      ],
+      "contras": [
+        "Pesa mais que um modelo de 10000 mAh"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0DP1VVFLP?tag=oquedar09-20",
+          "nota": 4.5,
+          "avaliacoes": 1997,
+          "preco": 132.89,
+          "verificado": "2026-12-08"
+        },
+        "ml": {
+          "url": "https://meli.la/2MLfKht",
+          "preco": 144,
+          "verificado": "2026-12-08"
+        },
+        "shopee": {
+          "url": "https://s.shopee.com.br/5qAMHdzRyk",
+          "preco": 114,
+          "verificado": "2026-12-08"
+        }
+      }
+    },
+    {
+      "nome": "Carregador sem fio Basike 3 em 1",
+      "img": "imagens/posts/presentes-tecnologicos-para-homens/carregador-sem-fio-3-em-1-basike.webp",
+      "alt": "Carregador sem fio Basike 3 em 1 magnético dobrável",
+      "cheia": false,
+      "cor": "rosa",
+      "perfil": [
+        "iPhone",
+        "Mesa"
+      ],
+      "pros": [
+        "Carrega três aparelhos",
+        "Dobrável"
+      ],
+      "contras": [
+        "Pensado para aparelhos Apple"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0DZNXQ45X?tag=oquedar09-20",
+          "nota": 4.4,
+          "avaliacoes": 1348,
+          "preco": 151.05,
+          "verificado": "2026-12-08"
+        },
+        "ml": {
+          "url": "https://meli.la/2fLmZPY",
+          "preco": 159,
+          "verificado": "2026-12-08"
+        },
+        "shopee": {
+          "url": "https://s.shopee.com.br/5LE5gj1Lzd",
+          "preco": 159,
+          "verificado": "2026-12-08"
+        }
+      }
+    },
+    {
+      "nome": "Rastreador Samsung Galaxy SmartTag2",
+      "img": "imagens/posts/presentes-tecnologicos-para-homens/samsung-galaxy-smarttag2.webp",
+      "alt": "Rastreador Samsung Galaxy SmartTag2 preto",
+      "cheia": false,
+      "cor": "pessego",
+      "perfil": [
+        "Rastreador",
+        "Samsung"
+      ],
+      "pros": [
+        "Bateria de cerca de 500 dias",
+        "Modo perdido"
+      ],
+      "contras": [
+        "Só para celulares Galaxy"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0156Q085O?tag=oquedar09-20",
+          "nota": 4.7,
+          "avaliacoes": 724,
+          "preco": 161.5,
+          "verificado": "2026-12-08"
+        },
+        "ml": {
+          "url": "https://meli.la/1wodxcA",
+          "preco": 146,
+          "verificado": "2026-12-08"
+        },
+        "shopee": {
+          "url": "https://s.shopee.com.br/5VXVt20iee",
+          "preco": 199,
+          "verificado": "2026-12-08"
+        }
+      }
+    },
+    {
+      "nome": "Barra de luz para monitor Quntis RGB",
+      "img": "imagens/posts/presentes-tecnologicos-para-homens/barra-de-luz-monitor-quntis-rgb.webp",
+      "alt": "Barra de luz Quntis RGB para monitor",
+      "cheia": false,
+      "cor": "lavanda",
+      "perfil": [
+        "Home office",
+        "Games"
+      ],
+      "pros": [
+        "Não ocupa a mesa",
+        "Luz traseira RGB"
+      ],
+      "contras": [
+        "Confira o formato do monitor"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0C5JMWZC9?tag=oquedar09-20",
+          "nota": 4.8,
+          "avaliacoes": 1251,
+          "preco": 176.7,
+          "verificado": "2026-12-08"
+        }
+      }
+    },
+    {
+      "nome": "Smartband Samsung Galaxy Fit3",
+      "img": "imagens/posts/presentes-tecnologicos-para-homens/smartband-samsung-galaxy-fit3.webp",
+      "alt": "Smartband Samsung Galaxy Fit3 grafite",
+      "cheia": false,
+      "cor": "rosa",
+      "perfil": [
+        "Treino",
+        "Saúde"
+      ],
+      "pros": [
+        "Tela de 1,6 polegada",
+        "Marca conhecida"
+      ],
+      "contras": [
+        "Não funciona com iPhone"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0CVCLGV1W?tag=oquedar09-20",
+          "nota": 4.8,
+          "avaliacoes": 14740,
+          "preco": 189.05,
+          "verificado": "2026-12-08"
+        }
+      }
+    },
+    {
+      "nome": "Aspirador portátil Black+Decker APB3600",
+      "img": "imagens/posts/presentes-tecnologicos-para-homens/aspirador-portatil-black-decker-apb3600.webp",
+      "alt": "Aspirador portátil Black+Decker APB3600 vermelho",
+      "cheia": false,
+      "cor": "pessego",
+      "perfil": [
+        "Carro",
+        "Casa"
+      ],
+      "pros": [
+        "Aspira pó e líquidos",
+        "Filtro lavável"
+      ],
+      "contras": [
+        "Recarga demorada"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B07QBR4BTN?tag=oquedar09-20",
+          "nota": 4.3,
+          "avaliacoes": 5354,
+          "preco": 189.9,
+          "verificado": "2026-12-08"
+        },
+        "ml": {
+          "url": "https://meli.la/2H7ts4m",
+          "preco": 184,
+          "verificado": "2026-12-08"
+        },
+        "shopee": {
+          "url": "https://s.shopee.com.br/9zzvFHAJV1",
+          "preco": 249,
+          "verificado": "2026-12-08"
+        }
+      }
+    },
+    {
+      "nome": "Fone Bluetooth JBL Tune 530BT",
+      "img": "imagens/posts/presentes-tecnologicos-para-homens/fone-jbl-tune-530bt.webp",
+      "alt": "Fone Bluetooth JBL Tune 530BT preto, presente de Natal para homem",
+      "cheia": false,
+      "cor": "lavanda",
+      "perfil": [
+        "Música",
+        "Trabalho"
+      ],
+      "pros": [
+        "Até 76 horas de bateria",
+        "Dobrável"
+      ],
+      "contras": [
+        "Cobre as orelhas e pode esquentar"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0GM1LSHQF?tag=oquedar09-20",
+          "nota": 4.8,
+          "avaliacoes": 1162,
+          "preco": 193.44,
+          "verificado": "2026-12-08"
+        },
+        "ml": {
+          "url": "https://meli.la/2tCrWbP",
+          "preco": 199,
+          "verificado": "2026-12-08"
+        },
+        "shopee": {
+          "url": "https://s.shopee.com.br/AKcldt92p3",
+          "preco": 209,
+          "verificado": "2026-12-08"
+        }
+      }
+    },
+    {
+      "nome": "Controle sem fio 8BitDo Ultimate 2C",
+      "img": "imagens/posts/presentes-tecnologicos-para-homens/controle-8bitdo-ultimate-2c.webp",
+      "alt": "Controle sem fio 8BitDo Ultimate 2C para PC e Android",
+      "cheia": false,
+      "cor": "rosa",
+      "perfil": [
+        "Games",
+        "PC"
+      ],
+      "pros": [
+        "Botões extras",
+        "Duas formas de conexão"
+      ],
+      "contras": [
+        "Não serve para consoles PlayStation e Xbox"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0D739FJLG?tag=oquedar09-20",
+          "nota": 4.8,
+          "avaliacoes": 6047,
+          "preco": 209,
+          "verificado": "2026-12-08"
+        },
+        "ml": {
+          "url": "https://meli.la/1TmsCTL",
+          "preco": 218,
+          "verificado": "2026-12-08"
+        },
+        "shopee": {
+          "url": "https://s.shopee.com.br/AAJLRa9gA2",
+          "preco": 205,
+          "verificado": "2026-12-08"
+        }
+      }
+    },
+    {
+      "nome": "Termômetro de churrasco ThermoPro TP17H com 4 sondas",
+      "img": "imagens/posts/presentes-tecnologicos-para-homens/termometro-thermopro-tp17h-4-sondas.webp",
+      "alt": "Termômetro de churrasco ThermoPro TP17H com 4 sondas coloridas",
+      "cheia": false,
+      "cor": "pessego",
+      "perfil": [
+        "Churrasco",
+        "Cozinha"
+      ],
+      "pros": [
+        "Quatro sondas",
+        "Alarme de temperatura"
+      ],
+      "contras": [
+        "Sondas com fio"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B085NSXPG4?tag=oquedar09-20",
+          "nota": 4.5,
+          "avaliacoes": 25495,
+          "preco": 242.39,
+          "verificado": "2026-12-08"
+        },
+        "ml": {
+          "url": "https://meli.la/2REBCJp",
+          "preco": 333,
+          "verificado": "2026-12-08"
+        }
+      }
+    },
+    {
+      "nome": "Teclado mecânico sem fio Redragon Kumara Pro",
+      "img": "imagens/posts/presentes-tecnologicos-para-homens/teclado-mecanico-redragon-kumara-pro.webp",
+      "alt": "Teclado mecânico sem fio Redragon Kumara Pro RGB",
+      "cheia": false,
+      "cor": "lavanda",
+      "perfil": [
+        "Games",
+        "Trabalho"
+      ],
+      "pros": [
+        "Layout ABNT2",
+        "Três tipos de conexão"
+      ],
+      "contras": [
+        "Sem teclado numérico"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0C1QFVYQJ?tag=oquedar09-20",
+          "nota": 4.6,
+          "avaliacoes": 507,
+          "preco": 244.81,
+          "verificado": "2026-12-08"
+        },
+        "ml": {
+          "url": "https://meli.la/1zKdtek",
+          "preco": 296,
+          "verificado": "2026-12-08"
+        }
+      }
+    },
+    {
+      "nome": "LEGO Technic Hipercarro Koenigsegg Jesko Absolut",
+      "img": "imagens/posts/presentes-tecnologicos-para-homens/lego-technic-koenigsegg-jesko-absolut.webp",
+      "alt": "LEGO Technic Koenigsegg Jesko Absolut, presente masculino criativo",
+      "cheia": false,
+      "cor": "rosa",
+      "perfil": [
+        "Montar",
+        "Carros"
+      ],
+      "pros": [
+        "Mecanismos que se movem",
+        "Vira peça de estante"
+      ],
+      "contras": [
+        "Precisa de tempo para montar"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0CV2FLSXB?tag=oquedar09-20",
+          "nota": 4.8,
+          "avaliacoes": 2287,
+          "preco": 273.59,
+          "verificado": "2026-12-08"
+        },
+        "ml": {
+          "url": "https://meli.la/2gh7R6Y",
+          "preco": 257,
+          "verificado": "2026-12-08"
+        }
+      }
+    },
+    {
+      "nome": "Caixa de som JBL Go 5",
+      "img": "imagens/posts/presentes-tecnologicos-para-homens/jbl-go-5.webp",
+      "alt": "Caixa de som JBL Go 5 preta à prova d’água",
+      "cheia": false,
+      "cor": "pessego",
+      "perfil": [
+        "Música",
+        "Viagem"
+      ],
+      "pros": [
+        "Proteção IP68",
+        "Cabe no bolso"
+      ],
+      "contras": [
+        "Volume de caixa compacta"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0H1F1VKJT?tag=oquedar09-20",
+          "nota": 4.9,
+          "avaliacoes": 391,
+          "preco": 297,
+          "verificado": "2026-12-08"
+        },
+        "ml": {
+          "url": "https://meli.la/12V56RY",
+          "preco": 308,
+          "verificado": "2026-12-08"
+        },
+        "shopee": {
+          "url": "https://s.shopee.com.br/9KkES3Cqqp",
+          "preco": 369,
+          "verificado": "2026-12-08"
+        }
+      }
+    },
+    {
+      "nome": "Echo Dot com Alexa",
+      "img": "imagens/posts/presentes-tecnologicos-para-homens/echo-dot-alexa.webp",
+      "alt": "Echo Dot smart speaker com Alexa",
+      "cheia": false,
+      "cor": "lavanda",
+      "perfil": [
+        "Casa",
+        "Música"
+      ],
+      "pros": [
+        "Comandos de voz",
+        "Botão para desligar o microfone"
+      ],
+      "contras": [
+        "Precisa de Wi-Fi e tomada"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B09B8VGCR8?tag=oquedar09-20",
+          "nota": 4.8,
+          "avaliacoes": 98863,
+          "preco": 389,
+          "verificado": "2026-12-08"
+        },
+        "ml": {
+          "url": "https://meli.la/2dSsKBM",
+          "preco": 391,
+          "verificado": "2026-12-08"
+        }
+      }
+    },
+    {
+      "nome": "Vitrola Raveo Sonetto Chrome com Bluetooth",
+      "img": "imagens/posts/presentes-tecnologicos-para-homens/vitrola-raveo-sonetto-chrome.webp",
+      "alt": "Vitrola Raveo Sonetto Chrome preta com Bluetooth, presente criativo para homem",
+      "cheia": false,
+      "cor": "rosa",
+      "perfil": [
+        "Vinil",
+        "Decoração"
+      ],
+      "pros": [
+        "Três rotações",
+        "Rádio e USB"
+      ],
+      "contras": [
+        "Ocupa um móvel"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B081Z6FQSW?tag=oquedar09-20",
+          "nota": 4.7,
+          "avaliacoes": 4428,
+          "preco": 499.9,
+          "verificado": "2026-12-08"
+        },
+        "ml": {
+          "url": "https://meli.la/1vfW7dD",
+          "preco": 451,
+          "verificado": "2026-12-08"
+        },
+        "shopee": {
+          "url": "https://s.shopee.com.br/AUwBqC8PU4",
+          "preco": 530,
+          "verificado": "2026-12-08"
+        }
+      }
+    },
+    {
+      "nome": "Mouse sem fio Logitech MX Master 3S",
+      "img": "imagens/posts/presentes-tecnologicos-para-homens/mouse-logitech-mx-master-3s.webp",
+      "alt": "Mouse sem fio Logitech MX Master 3S grafite",
+      "cheia": false,
+      "cor": "pessego",
+      "perfil": [
+        "Trabalho",
+        "Home office"
+      ],
+      "pros": [
+        "Cliques silenciosos",
+        "Funciona em vidro"
+      ],
+      "contras": [
+        "Formato para destros"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0FNV6GP6K?tag=oquedar09-20",
+          "nota": 4.6,
+          "avaliacoes": 676,
+          "preco": 574.75,
+          "verificado": "2026-12-08"
+        },
+        "ml": {
+          "url": "https://meli.la/13dtbQ2",
+          "preco": 436,
+          "verificado": "2026-12-08"
+        },
+        "shopee": {
+          "url": "https://s.shopee.com.br/5fqw5L05Jj",
+          "preco": 612,
+          "verificado": "2026-12-08"
+        }
+      }
+    },
+    {
+      "nome": "Kindle 16 GB",
+      "img": "imagens/posts/presentes-tecnologicos-para-homens/kindle-16gb.webp",
+      "alt": "Kindle 16 GB, leitor digital para presentear homem",
+      "cheia": false,
+      "cor": "lavanda",
+      "perfil": [
+        "Leitura",
+        "Viagem"
+      ],
+      "pros": [
+        "Bateria de até seis semanas",
+        "Tela antirreflexo"
+      ],
+      "contras": [
+        "É o item mais caro da lista"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0G4SL3W21?tag=oquedar09-20",
+          "nota": 4.8,
+          "avaliacoes": 905,
+          "preco": 899,
+          "verificado": "2026-12-08"
+        }
+      }
+    }
+  ]
+}

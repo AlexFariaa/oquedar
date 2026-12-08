@@ -1,0 +1,371 @@
+{
+ "data": "2026-12-08",
+ "loja": "Amazon",
+ "grupos": [
+  [
+   "Até R$ 150",
+   [
+    {
+     "num": 1,
+     "asin": "B0FP9FF295",
+     "n": "Mini compressor de ar digital portátil",
+     "p": 56,
+     "r": "4,6",
+     "v": 1923,
+     "u": "https://www.amazon.com.br/dp/B0FP9FF295",
+     "i": "https://m.media-amazon.com/images/I/51RHJAuAPmL._AC_UL320_.jpg"
+    },
+    {
+     "num": 2,
+     "asin": "B0HF1J4CMB",
+     "n": "Kit 2 rastreadores para iPhone (chaves e mala)",
+     "p": 59,
+     "r": "4,5",
+     "v": 102,
+     "u": "https://www.amazon.com.br/dp/B0HF1J4CMB",
+     "i": "https://m.media-amazon.com/images/I/51ShwRArGAL._AC_UL320_.jpg"
+    },
+    {
+     "num": 3,
+     "asin": "B00V8IMTBG",
+     "n": "Alicate multiferramentas Stanley 16 em 1",
+     "p": 68,
+     "r": "4,6",
+     "v": 618,
+     "u": "https://www.amazon.com.br/dp/B00V8IMTBG",
+     "i": "https://m.media-amazon.com/images/I/61+-px8xrQL._AC_UL320_.jpg"
+    },
+    {
+     "num": 4,
+     "asin": "B0DGK4KN3D",
+     "n": "Abridor de vinho elétrico, kit 5 em 1",
+     "p": 69,
+     "r": "4,6",
+     "v": 102,
+     "u": "https://www.amazon.com.br/dp/B0DGK4KN3D",
+     "i": "https://m.media-amazon.com/images/I/61-jAXGdrLL._AC_UL320_.jpg"
+    },
+    {
+     "num": 5,
+     "asin": "B0DKWV28CZ",
+     "n": "Lanterna tática recarregável",
+     "p": 107,
+     "r": "4,8",
+     "v": 5695,
+     "u": "https://www.amazon.com.br/dp/B0DKWV28CZ",
+     "i": "https://m.media-amazon.com/images/I/81QGQppyVCL._AC_UL320_.jpg"
+    },
+    {
+     "num": 6,
+     "asin": "B0CS3B7MD8",
+     "n": "Compressor calibrador de pneus AstroAI",
+     "p": 129,
+     "r": "4,4",
+     "v": 20486,
+     "u": "https://www.amazon.com.br/dp/B0CS3B7MD8",
+     "i": "https://m.media-amazon.com/images/I/71omUniDS7L._AC_UL320_.jpg"
+    },
+    {
+     "num": 7,
+     "asin": "B0DP1VVFLP",
+     "n": "Power bank Basike 20000 mAh",
+     "p": 132,
+     "r": "4,5",
+     "v": 1997,
+     "u": "https://www.amazon.com.br/dp/B0DP1VVFLP",
+     "i": "https://m.media-amazon.com/images/I/71StMhT8OtL._AC_UL320_.jpg"
+    },
+    {
+     "num": 8,
+     "asin": "B0H5BQH1ZG",
+     "n": "Mini parafusadeira elétrica de precisão",
+     "p": 132,
+     "r": "4,8",
+     "v": 7,
+     "u": "https://www.amazon.com.br/dp/B0H5BQH1ZG",
+     "i": "https://m.media-amazon.com/images/I/71Jq5cuWHnL._AC_UL320_.jpg"
+    }
+   ]
+  ],
+  [
+   "R$ 150 a 300",
+   [
+    {
+     "num": 9,
+     "asin": "B0DZNXQ45X",
+     "n": "Carregador sem fio 3 em 1 Basike dobrável",
+     "p": 151,
+     "r": "4,4",
+     "v": 1348,
+     "u": "https://www.amazon.com.br/dp/B0DZNXQ45X",
+     "i": "https://m.media-amazon.com/images/I/61moBxHWMsL._AC_UL320_.jpg"
+    },
+    {
+     "num": 10,
+     "asin": "B0156Q085O",
+     "n": "Samsung Galaxy SmartTag2",
+     "p": 163,
+     "r": "4,7",
+     "v": 724,
+     "u": "https://www.amazon.com.br/dp/B0156Q085O",
+     "i": "https://m.media-amazon.com/images/I/41YWoh4H3bL._AC_UL320_.jpg"
+    },
+    {
+     "num": 11,
+     "asin": "B0C5JMWZC9",
+     "n": "Barra de luz para monitor Quntis RGB",
+     "p": 176,
+     "r": "4,8",
+     "v": 1251,
+     "u": "https://www.amazon.com.br/dp/B0C5JMWZC9",
+     "i": "https://m.media-amazon.com/images/I/611608vSWyL._AC_UL320_.jpg"
+    },
+    {
+     "num": 12,
+     "asin": "B0GM1LSHQF",
+     "n": "Fone JBL Tune 530BT",
+     "p": 185,
+     "r": "4,8",
+     "v": 1162,
+     "u": "https://www.amazon.com.br/dp/B0GM1LSHQF",
+     "i": "https://m.media-amazon.com/images/I/61TNh5cVcsL._AC_UL320_.jpg"
+    },
+    {
+     "num": 13,
+     "asin": "B07QBR4BTN",
+     "n": "Aspirador portátil Black+Decker",
+     "p": 189,
+     "r": "4,3",
+     "v": 5354,
+     "u": "https://www.amazon.com.br/dp/B07QBR4BTN",
+     "i": "https://m.media-amazon.com/images/I/615dNPBRzjL._AC_UL320_.jpg"
+    },
+    {
+     "num": 14,
+     "asin": "B0FPNXM7TF",
+     "n": "Caixa de som JBL Go Essential 2",
+     "p": 194,
+     "r": "4,8",
+     "v": 935,
+     "u": "https://www.amazon.com.br/dp/B0FPNXM7TF",
+     "i": "https://m.media-amazon.com/images/I/71cWjfs8G3L._AC_UL320_.jpg"
+    },
+    {
+     "num": 15,
+     "asin": "B0CVCLGV1W",
+     "n": "Smartwatch Samsung Galaxy Fit3",
+     "p": 197,
+     "r": "4,8",
+     "v": 14738,
+     "u": "https://www.amazon.com.br/dp/B0CVCLGV1W",
+     "i": "https://m.media-amazon.com/images/I/61o3-pf41tL._AC_UL320_.jpg"
+    },
+    {
+     "num": 16,
+     "asin": "B094YR4SLJ",
+     "n": "Power bank I2GO 20000 mAh ultra rápido",
+     "p": 199,
+     "r": "4,7",
+     "v": 12116,
+     "u": "https://www.amazon.com.br/dp/B094YR4SLJ",
+     "i": "https://m.media-amazon.com/images/I/51sXTXpIA1S._AC_UL320_.jpg"
+    },
+    {
+     "num": 17,
+     "asin": "B07FN1MZBH",
+     "n": "Controle PlayStation DualShock 4",
+     "p": 199,
+     "r": "4,8",
+     "v": 28073,
+     "u": "https://www.amazon.com.br/dp/B07FN1MZBH",
+     "i": "https://m.media-amazon.com/images/I/61kwdPH8+xL._AC_UL320_.jpg"
+    },
+    {
+     "num": 18,
+     "asin": "B0D739FJLG",
+     "n": "Controle sem fio 8BitDo Ultimate 2C",
+     "p": 209,
+     "r": "4,8",
+     "v": 6047,
+     "u": "https://www.amazon.com.br/dp/B0D739FJLG",
+     "i": "https://m.media-amazon.com/images/I/51DTcaDKELL._AC_UL320_.jpg"
+    },
+    {
+     "num": 19,
+     "asin": "B085NSXPG4",
+     "n": "Termômetro de churrasco ThermoPro 4 sondas",
+     "p": 242,
+     "r": "4,5",
+     "v": 25495,
+     "u": "https://www.amazon.com.br/dp/B085NSXPG4",
+     "i": "https://m.media-amazon.com/images/I/816UjQMqf9L._AC_UL320_.jpg"
+    },
+    {
+     "num": 20,
+     "asin": "B09TBBXC2Z",
+     "n": "Compressor automotivo Vonder",
+     "p": 246,
+     "r": "4,8",
+     "v": 1988,
+     "u": "https://www.amazon.com.br/dp/B09TBBXC2Z",
+     "i": "https://m.media-amazon.com/images/I/71glZSa-slL._AC_UL320_.jpg"
+    },
+    {
+     "num": 21,
+     "asin": "B0DHL93XCN",
+     "n": "Fone JBL Wave Beam 2",
+     "p": 249,
+     "r": "4,6",
+     "v": 10794,
+     "u": "https://www.amazon.com.br/dp/B0DHL93XCN",
+     "i": "https://m.media-amazon.com/images/I/61DFgTmj9xL._AC_UL320_.jpg"
+    },
+    {
+     "num": 22,
+     "asin": "B0DFZPR9Z4",
+     "n": "Smartwatch Redmi Watch 5 Active",
+     "p": 249,
+     "r": "4,7",
+     "v": 18160,
+     "u": "https://www.amazon.com.br/dp/B0DFZPR9Z4",
+     "i": "https://m.media-amazon.com/images/I/61iOQG77hxL._AC_UL320_.jpg"
+    },
+    {
+     "num": 23,
+     "asin": "B09J1TB35S",
+     "n": "Mouse vertical Logitech Lift",
+     "p": 251,
+     "r": "4,8",
+     "v": 14167,
+     "u": "https://www.amazon.com.br/dp/B09J1TB35S",
+     "i": "https://m.media-amazon.com/images/I/61OkuiCWbDL._AC_UL320_.jpg"
+    },
+    {
+     "num": 24,
+     "asin": "B0C1QFVYQJ",
+     "n": "Teclado mecânico sem fio Redragon Kumara Pro",
+     "p": 269,
+     "r": "4,6",
+     "v": 507,
+     "u": "https://www.amazon.com.br/dp/B0C1QFVYQJ",
+     "i": "https://m.media-amazon.com/images/I/71bAF1RKMdL._AC_UL320_.jpg"
+    },
+    {
+     "num": 25,
+     "asin": "B0CV2FLSXB",
+     "n": "LEGO Technic Koenigsegg Jesko",
+     "p": 273,
+     "r": "4,8",
+     "v": 2287,
+     "u": "https://www.amazon.com.br/dp/B0CV2FLSXB",
+     "i": "https://m.media-amazon.com/images/I/81pWNcUBpGL._AC_UL320_.jpg"
+    },
+    {
+     "num": 26,
+     "asin": "B0B6P9J3J5",
+     "n": "Barra de luz Quntis Pro+ com controle",
+     "p": 293,
+     "r": "4,7",
+     "v": 2486,
+     "u": "https://www.amazon.com.br/dp/B0B6P9J3J5",
+     "i": "https://m.media-amazon.com/images/I/61rp+9wgQLL._AC_UL320_.jpg"
+    },
+    {
+     "num": 27,
+     "asin": "B0H1F1VKJT",
+     "n": "Caixa de som JBL Go 5",
+     "p": 297,
+     "r": "4,9",
+     "v": 391,
+     "u": "https://www.amazon.com.br/dp/B0H1F1VKJT",
+     "i": "https://m.media-amazon.com/images/I/71iEBIqbzkL._AC_UL320_.jpg"
+    }
+   ]
+  ],
+  [
+   "Acima de R$ 300",
+   [
+    {
+     "num": 28,
+     "asin": "B0C6K2DH73",
+     "n": "Mouse Logitech MX Anywhere 3S",
+     "p": 365,
+     "r": "4,8",
+     "v": 1247,
+     "u": "https://www.amazon.com.br/dp/B0C6K2DH73",
+     "i": "https://m.media-amazon.com/images/I/61dYSaNVRaL._AC_UL320_.jpg"
+    },
+    {
+     "num": 29,
+     "asin": "B0FMS7HMNN",
+     "n": "LEGO Technic Ford GT40 para adultos",
+     "p": 385,
+     "r": "4,9",
+     "v": 449,
+     "u": "https://www.amazon.com.br/dp/B0FMS7HMNN",
+     "i": "https://m.media-amazon.com/images/I/81DrgJZjcNL._AC_UL320_.jpg"
+    },
+    {
+     "num": 30,
+     "asin": "B09B8VGCR8",
+     "n": "Echo Dot com Alexa",
+     "p": 389,
+     "r": "4,8",
+     "v": 98856,
+     "u": "https://www.amazon.com.br/dp/B09B8VGCR8",
+     "i": "https://m.media-amazon.com/images/I/71xoR4A6q-L._AC_UL320_.jpg"
+    },
+    {
+     "num": 31,
+     "asin": "B081Z6FQSW",
+     "n": "Vitrola Chrome com Bluetooth",
+     "p": 499,
+     "r": "4,7",
+     "v": 4428,
+     "u": "https://www.amazon.com.br/dp/B081Z6FQSW",
+     "i": "https://m.media-amazon.com/images/I/51wiTLTzDpL._AC_UL320_.jpg"
+    },
+    {
+     "num": 32,
+     "asin": "B0FNV6GP6K",
+     "n": "Mouse Logitech MX Master 3S",
+     "p": 574,
+     "r": "4,6",
+     "v": 676,
+     "u": "https://www.amazon.com.br/dp/B0FNV6GP6K",
+     "i": "https://m.media-amazon.com/images/I/615c1OkxYwL._AC_UL320_.jpg"
+    },
+    {
+     "num": 33,
+     "asin": "B0F7T2Y46Y",
+     "n": "Caixa de som JBL Flip 7",
+     "p": 589,
+     "r": "4,8",
+     "v": 848,
+     "u": "https://www.amazon.com.br/dp/B0F7T2Y46Y",
+     "i": "https://m.media-amazon.com/images/I/61S6CABfB7L._AC_UL320_.jpg"
+    },
+    {
+     "num": 34,
+     "asin": "B0G4SL3W21",
+     "n": "Kindle 16 GB",
+     "p": 899,
+     "r": "4,8",
+     "v": 901,
+     "u": "https://www.amazon.com.br/dp/B0G4SL3W21",
+     "i": "https://m.media-amazon.com/images/I/61g3fIAr0PL._AC_UL320_.jpg"
+    },
+    {
+     "num": 35,
+     "asin": "B07N3XJ66N",
+     "n": "Toca-discos Audio-Technica AT-LP60X",
+     "p": 1228,
+     "r": "4,7",
+     "v": 7564,
+     "u": "https://www.amazon.com.br/dp/B07N3XJ66N",
+     "i": "https://m.media-amazon.com/images/I/71DflzPLBCL._AC_UL320_.jpg"
+    }
+   ]
+  ]
+ ]
+}
