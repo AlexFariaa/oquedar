@@ -1,0 +1,22 @@
+// n (ordem do post de presente para professor) -> [asin, slug da foto, nome]
+module.exports={
+1:["B0F8KD3YGQ","phebo-caixa-8-sabonetes","Caixa com 8 sabonetes Phebo"],
+2:["857753409X","livro-pedagogia-da-autonomia-paulo-freire","Livro Pedagogia da autonomia, de Paulo Freire"],
+3:["6555354585","livro-ao-professor-com-carinho-rubem-alves","Livro Ao professor, com carinho, de Rubem Alves"],
+4:["B0FDWKH5DR","marcadores-de-pagina-van-gogh-ler-e-ser","Kit de 4 marcadores de página Van Gogh Ler & Ser"],
+5:["B0HC3HXVKS","agenda-2027-entrepontos-floral-lilas","Agenda 2027 Entrepontos floral lilás"],
+6:["B0FJ4NNNRJ","caderno-cicero-jardim-10-materias","Caderno Cícero Jardim 10 matérias"],
+7:["B0FQ6VY7S2","coffee-mais-kit-3-cafes-especiais-graos","Kit com 3 cafés especiais em grãos Coffee Mais"],
+8:["B0C34RHJ4M","caneta-crown-king-couro","Caneta Crown King em couro com capa de veludo"],
+9:["B0BRYMMNZ2","via-aroma-kit-aromatizador-3-essencias","Kit aromatizador elétrico Via Aroma com 3 essências"],
+10:["B09T3S1KBT","caderno-argolado-cicero-office-duo-a5","Caderno argolado Cícero Office Duo A5"],
+11:["B00RIZHZEE","granado-pink-kit-spa-pes","Kit spa para os pés Granado Pink"],
+12:["B0CS9GDX7P","teacher-planner-2027-agenda-de-aula","Teacher Planner 2027, agenda de aula"],
+13:["B0FP6HG5W6","caneta-crown-treasure-personalizada","Caneta Crown Treasure personalizada com nome"],
+14:["B07Y3R3M84","suporte-livro-tablet-marca-facil","Suporte para livro e tablet Marca Fácil"],
+15:["B0F2TPQGFD","gocase-bolsa-tote-mini","Bolsa tote mini Gocase"],
+16:["B0CXG4XZCS","maleta-executiva-feminina-notebook","Maleta executiva feminina Barbara&Ba para notebook"],
+17:["B0DCWT7ZZM","stanley-quick-flip-710ml","Garrafa térmica Stanley Quick Flip 710 ml"],
+18:["B0D2PKTMPH","baggio-kit-cafe-prensa-francesa","Kit café Baggio com prensa francesa"],
+19:["B0FKM4PGSQ","apoio-livros-giratorio-360","Apoio para livros giratório 360°"],
+20:["B0G4SL3W21","kindle-16gb","Kindle 16 GB"]};

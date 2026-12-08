@@ -498,3 +498,9 @@ Decisões da A.G.: fotos da Amazon podem ter o fundo retirado; preços atualizad
 - Mercado Livre em 27 dos 29 (`pesquisa-chefe-ml.js`, links meli.la pelo gerador em lote; busca lida 1 por vez com a página aberta, sem verificação). Sem ML: Acrimet e QBuen (só outras marcas). Parecidos anotados no arquivo (suporte Coolcold, desk pad, carteira Couro50 187, xadrez 29x29, Stacking Beer Pint, AeroLight 591 ml, almofada lombar). Preços do ML ficaram bem acima da Amazon na maioria (ex.: JBL R$ 347 contra R$ 247).
 - Shopee em 17 dos 29 (`pesquisa-chefe-shopee.js`, API do portal com 5 s entre buscas, sem verificação de tráfego; links pelo "Link personalizado", 5 por vez). Só entraram anúncios com vendas. Sem Shopee: Acrimet, desk pad, moedor, Stanley (2), QBuen, UGREEN, almofada, Dell, Logitech (só anúncio de Portugal), Parker e Bialetti.
 - Remontado com `node _fonte-layout/monta-chefe.js`: 3 lojas no post (Amazon 29, ML 27, Shopee 17). Conferido de novo com `OQD_AGORA`: nenhuma foto quebrada, sem rolagem lateral.
+
+## Post "Presente para professor" (pesquisa em 7/12, montagem e publicação em 8/12/2026)
+- Palavra principal: presente para professor (610, kd 9). Title "Presente para professor: 20 ideias de fim de ano", H1 "Presente para professor: o que dar para quem ensinou o ano todo", meta escolhida pela A.G.
+- Amazon buscada e conferida com o Playwright (pedido da A.G.), sem login. Mercado Livre em 13 dos 20 e Shopee em 9, pelo Chrome com as contas dela; parecidos anotados em `pesquisa-professor-ml.js` e `-shopee.js`.
+- Categorias: Profissão, Ocasião e Preço; trilha Profissão > Professor; prefixo "prof-". Links internos: amigo secreto, sugestão de Natal e categoria Profissão; link de volta no post de chefe.
+- Capa: Magnific (stockking), 1400 x 933. Kindle com a foto sem texto de propaganda.

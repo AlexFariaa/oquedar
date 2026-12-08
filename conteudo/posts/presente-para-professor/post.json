@@ -1,0 +1,738 @@
+{
+  "slug": "presente-para-professor",
+  "status": "agendado",
+  "data": "2026-12-08",
+  "publicar": "2026-12-08T07:00:00-03:00",
+  "titulo": "Presente para professor: o que dar para quem ensinou o ano todo",
+  "titleTagCompleto": "Presente para professor: 20 ideias de fim de ano",
+  "desc": "Presente para professor: veja o que dar no fim do ano, quanto gastar e 20 ideias úteis para agradecer a quem fez parte do aprendizado da turma.",
+  "palavraChave": "presente para professor",
+  "categorias": [
+    "profissao",
+    "ocasiao",
+    "preco"
+  ],
+  "cat": "Profissão",
+  "trilha": "profissao",
+  "trilhaAtual": "Professor",
+  "cor": "pessego",
+  "pre": "prof-",
+  "capa": {
+    "src": "imagens/capa-presente-para-professor.webp",
+    "alt": "Professora sorrindo na sala de aula com flores e presente, ideia de presente para professor",
+    "largura": 1400,
+    "altura": 933,
+    "credito": "Magnific",
+    "autor": "stockking"
+  },
+  "cartao": {
+    "src": "imagens/capa-presente-para-professor.webp",
+    "alt": "Professora sorrindo na sala de aula com flores e presente, ideia de presente para professor",
+    "largura": 1400,
+    "altura": 933,
+    "credito": "Magnific",
+    "autor": "stockking"
+  },
+  "fatos": [
+    [
+      "20 ideias",
+      "de presente para professor e professora"
+    ],
+    [
+      "3 faixas de preço",
+      "até R$ 100, até R$ 200 e para a turma dividir"
+    ],
+    [
+      "3 lojas comparadas",
+      "Amazon, Mercado Livre e Shopee"
+    ]
+  ],
+  "pouco": [
+    [
+      11,
+      "Melhor no geral",
+      "Ligado diretamente à rotina de quem ensina."
+    ],
+    [
+      5,
+      "Melhor custo",
+      "Útil para anotações, planejamentos e organização."
+    ],
+    [
+      3,
+      "Mais criativo",
+      "Lembrança delicada para quem gosta de ler."
+    ]
+  ],
+  "posNemTodo": null,
+  "marcas": [
+    "Um bilhete assinado pela turma também deixa o gesto ainda mais significativo",
+    "é o carinho por trás do gesto que faz essa lembrança permanecer"
+  ],
+  "links": [
+    [
+      "amigo secreto da escola",
+      "presente-para-amigo-secreto-criativo.html"
+    ],
+    [
+      "sugestão de presente de Natal por faixa de preço",
+      "sugestao-de-presente-de-natal.html"
+    ],
+    [
+      "presentes por profissão",
+      "categoria-profissao.html"
+    ]
+  ],
+  "produtos": [
+    {
+      "nome": "Caixa com 8 sabonetes Phebo",
+      "img": "imagens/posts/presente-para-professor/phebo-caixa-8-sabonetes.webp",
+      "alt": "Caixa Phebo com 8 sabonetes coloridos, lembrança para professor",
+      "cheia": false,
+      "cor": "pessego",
+      "perfil": [
+        "Autocuidado",
+        "Lembrança"
+      ],
+      "pros": [
+        "Oito unidades",
+        "Fragrâncias variadas"
+      ],
+      "contras": [
+        "Fragrância é gosto pessoal"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0F8KD3YGQ?tag=oquedar09-20",
+          "nota": 4.9,
+          "avaliacoes": 2471,
+          "preco": 31.33,
+          "verificado": "2026-12-07"
+        },
+        "ml": {
+          "url": "https://meli.la/2PdrtfF",
+          "preco": 44,
+          "verificado": "2026-12-08"
+        },
+        "shopee": {
+          "url": "https://s.shopee.com.br/2BH3jATorp",
+          "preco": 56,
+          "verificado": "2026-12-08"
+        }
+      }
+    },
+    {
+      "nome": "Livro Pedagogia da autonomia, de Paulo Freire",
+      "img": "imagens/posts/presente-para-professor/livro-pedagogia-da-autonomia-paulo-freire.webp",
+      "alt": "Livro Pedagogia da autonomia, de Paulo Freire, capa com retrato do autor",
+      "cheia": false,
+      "cor": "lavanda",
+      "perfil": [
+        "Livro",
+        "Educação"
+      ],
+      "pros": [
+        "Autor reconhecido",
+        "Tema ligado à prática educativa"
+      ],
+      "contras": [
+        "Pode já estar na estante de quem ensina"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/857753409X?tag=oquedar09-20",
+          "nota": 4.9,
+          "avaliacoes": 5620,
+          "preco": 36.48,
+          "verificado": "2026-12-07"
+        },
+        "ml": {
+          "url": "https://meli.la/2g9u4hD",
+          "preco": 36,
+          "verificado": "2026-12-08"
+        },
+        "shopee": {
+          "url": "https://s.shopee.com.br/2LaTvTTBWs",
+          "preco": 48,
+          "verificado": "2026-12-08"
+        }
+      }
+    },
+    {
+      "nome": "Livro Ao professor, com carinho, de Rubem Alves",
+      "img": "imagens/posts/presente-para-professor/livro-ao-professor-com-carinho-rubem-alves.webp",
+      "alt": "Livro Ao professor, com carinho, de Rubem Alves, capa azul com pássaro amarelo",
+      "cheia": false,
+      "cor": "rosa",
+      "perfil": [
+        "Livro",
+        "Educação"
+      ],
+      "pros": [
+        "Edição revisada e ampliada",
+        "Fala do pensar e do afeto"
+      ],
+      "contras": [
+        "Depende do gosto por leitura"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/6555354585?tag=oquedar09-20",
+          "nota": 4.8,
+          "avaliacoes": 834,
+          "preco": 39.33,
+          "verificado": "2026-12-07"
+        },
+        "ml": {
+          "url": "https://meli.la/1D3TYBi",
+          "preco": 48,
+          "verificado": "2026-12-08"
+        }
+      }
+    },
+    {
+      "nome": "Kit de 4 marcadores de página Van Gogh Ler & Ser",
+      "img": "imagens/posts/presente-para-professor/marcadores-de-pagina-van-gogh-ler-e-ser.webp",
+      "alt": "Kit Ler & Ser com 4 marcadores de página A Noite Estrelada, de Van Gogh, com tassel dourado",
+      "cheia": true,
+      "cor": "pessego",
+      "perfil": [
+        "Leitura",
+        "Papelaria"
+      ],
+      "pros": [
+        "Quatro marcadores",
+        "Arte de A Noite Estrelada"
+      ],
+      "contras": [
+        "Uso específico para leitores"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0FDWKH5DR?tag=oquedar09-20",
+          "nota": 4.9,
+          "avaliacoes": 71,
+          "preco": 39.9,
+          "verificado": "2026-12-07"
+        }
+      }
+    },
+    {
+      "nome": "Agenda 2027 Entrepontos floral lilás",
+      "img": "imagens/posts/presente-para-professor/agenda-2027-entrepontos-floral-lilas.webp",
+      "alt": "Agenda 2027 Entrepontos floral lilás, capa dura com wire-o",
+      "cheia": false,
+      "cor": "lavanda",
+      "perfil": [
+        "Agenda",
+        "Organização"
+      ],
+      "pros": [
+        "352 páginas",
+        "Capa dura"
+      ],
+      "contras": [
+        "Vale só para 2027"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0HC3HXVKS?tag=oquedar09-20",
+          "nota": 4.7,
+          "avaliacoes": 111,
+          "preco": 43.6,
+          "verificado": "2026-12-07"
+        },
+        "ml": {
+          "url": "https://meli.la/2hBLtjh",
+          "preco": 55,
+          "verificado": "2026-12-08"
+        },
+        "shopee": {
+          "url": "https://s.shopee.com.br/2Vtu7mSYBv",
+          "preco": 47,
+          "verificado": "2026-12-08"
+        }
+      }
+    },
+    {
+      "nome": "Caderno Cícero Jardim 10 matérias",
+      "img": "imagens/posts/presente-para-professor/caderno-cicero-jardim-10-materias.webp",
+      "alt": "Caderno Cícero Jardim de 10 matérias com estampa floral",
+      "cheia": false,
+      "cor": "rosa",
+      "perfil": [
+        "Caderno",
+        "Papelaria"
+      ],
+      "pros": [
+        "Dez matérias",
+        "160 folhas"
+      ],
+      "contras": [
+        "Volume maior para carregar"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0FJ4NNNRJ?tag=oquedar09-20",
+          "nota": 5,
+          "avaliacoes": 107,
+          "preco": 55.99,
+          "verificado": "2026-12-07"
+        }
+      }
+    },
+    {
+      "nome": "Kit com 3 cafés especiais em grãos Coffee Mais",
+      "img": "imagens/posts/presente-para-professor/coffee-mais-kit-3-cafes-especiais-graos.webp",
+      "alt": "Kit Coffee Mais com 3 pacotes de café especial em grãos",
+      "cheia": false,
+      "cor": "pessego",
+      "perfil": [
+        "Café",
+        "Gastronomia"
+      ],
+      "pros": [
+        "Três variedades",
+        "100% arábica"
+      ],
+      "contras": [
+        "Em grãos: precisa de moedor"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0FQ6VY7S2?tag=oquedar09-20",
+          "nota": 4.9,
+          "avaliacoes": 110,
+          "preco": 68.11,
+          "verificado": "2026-12-07"
+        },
+        "ml": {
+          "url": "https://meli.la/2mkCBkT",
+          "preco": 167,
+          "verificado": "2026-12-08"
+        },
+        "shopee": {
+          "url": "https://s.shopee.com.br/1LhwjdWzYi",
+          "preco": 75,
+          "verificado": "2026-12-08"
+        }
+      }
+    },
+    {
+      "nome": "Caneta Crown King em couro com capa de veludo",
+      "img": "imagens/posts/presente-para-professor/caneta-crown-king-couro.webp",
+      "alt": "Caneta esferográfica Crown King em couro azul e metal",
+      "cheia": false,
+      "cor": "lavanda",
+      "perfil": [
+        "Caneta",
+        "Escritório"
+      ],
+      "pros": [
+        "Corpo em couro azul",
+        "Acompanha capa de veludo"
+      ],
+      "contras": [
+        "Escolha mais tradicional"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0C34RHJ4M?tag=oquedar09-20",
+          "nota": 4.5,
+          "avaliacoes": 110,
+          "preco": 73.05,
+          "verificado": "2026-12-07"
+        },
+        "ml": {
+          "url": "https://meli.la/1EHaypE",
+          "preco": 77,
+          "verificado": "2026-12-08"
+        },
+        "shopee": {
+          "url": "https://s.shopee.com.br/1W1MvwWMDl",
+          "preco": 80,
+          "verificado": "2026-12-08"
+        }
+      }
+    },
+    {
+      "nome": "Kit aromatizador elétrico Via Aroma com 3 essências",
+      "img": "imagens/posts/presente-para-professor/via-aroma-kit-aromatizador-3-essencias.webp",
+      "alt": "Kit aromatizador elétrico Via Aroma de porcelana com 3 essências",
+      "cheia": false,
+      "cor": "rosa",
+      "perfil": [
+        "Casa",
+        "Aromatizador"
+      ],
+      "pros": [
+        "Difusor bivolt",
+        "Três essências"
+      ],
+      "contras": [
+        "Fragrância é gosto pessoal"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0BRYMMNZ2?tag=oquedar09-20",
+          "nota": 4.7,
+          "avaliacoes": 1287,
+          "preco": 75.04,
+          "verificado": "2026-12-07"
+        },
+        "ml": {
+          "url": "https://meli.la/2NDCrcG",
+          "preco": 65,
+          "verificado": "2026-12-08"
+        }
+      }
+    },
+    {
+      "nome": "Caderno argolado Cícero Office Duo A5",
+      "img": "imagens/posts/presente-para-professor/caderno-argolado-cicero-office-duo-a5.webp",
+      "alt": "Caderno argolado Cícero Office Duo A5 marrom",
+      "cheia": false,
+      "cor": "pessego",
+      "perfil": [
+        "Caderno",
+        "Organização"
+      ],
+      "pros": [
+        "Folhas pautadas e pontilhadas",
+        "Quatro divisórias"
+      ],
+      "contras": [
+        "Menor que um caderno universitário"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B09T3S1KBT?tag=oquedar09-20",
+          "nota": 4.7,
+          "avaliacoes": 1122,
+          "preco": 79.99,
+          "verificado": "2026-12-07"
+        },
+        "ml": {
+          "url": "https://meli.la/2AdjZ2v",
+          "preco": 159,
+          "verificado": "2026-12-08"
+        },
+        "shopee": {
+          "url": "https://s.shopee.com.br/LpPXsLzao",
+          "preco": 134,
+          "verificado": "2026-12-08"
+        }
+      }
+    },
+    {
+      "nome": "Kit spa para os pés Granado Pink",
+      "img": "imagens/posts/presente-para-professor/granado-pink-kit-spa-pes.webp",
+      "alt": "Kit spa para os pés Granado Pink com manteiga emoliente, esfoliante e sachê",
+      "cheia": false,
+      "cor": "lavanda",
+      "perfil": [
+        "Autocuidado",
+        "Relaxamento"
+      ],
+      "pros": [
+        "Três itens",
+        "Inclui escalda-pés"
+      ],
+      "contras": [
+        "Presente mais pessoal"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B00RIZHZEE?tag=oquedar09-20",
+          "nota": 4.9,
+          "avaliacoes": 502,
+          "preco": 82.9,
+          "verificado": "2026-12-07"
+        }
+      }
+    },
+    {
+      "nome": "Teacher Planner 2027, agenda de aula",
+      "img": "imagens/posts/presente-para-professor/teacher-planner-2027-agenda-de-aula.webp",
+      "alt": "Teacher Planner 2027, agenda de professor com capa listrada e maçã",
+      "cheia": false,
+      "cor": "rosa",
+      "perfil": [
+        "Professor",
+        "Planejamento"
+      ],
+      "pros": [
+        "Páginas mensais e semanais",
+        "Feito para planejar aulas"
+      ],
+      "contras": [
+        "Capa e título em inglês"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0CS9GDX7P?tag=oquedar09-20",
+          "nota": 4.7,
+          "avaliacoes": 434,
+          "preco": 89.99,
+          "verificado": "2026-12-07"
+        },
+        "ml": {
+          "url": "https://meli.la/266xjmU",
+          "preco": 151,
+          "verificado": "2026-12-08"
+        }
+      }
+    },
+    {
+      "nome": "Caneta Crown Treasure personalizada com nome",
+      "img": "imagens/posts/presente-para-professor/caneta-crown-treasure-personalizada.webp",
+      "alt": "Caneta Crown Treasure personalizada com nome, preta e dourada, com estojo, presente para professor",
+      "cheia": false,
+      "cor": "pessego",
+      "perfil": [
+        "Caneta",
+        "Personalizado"
+      ],
+      "pros": [
+        "Gravação de nome",
+        "Acompanha estojo"
+      ],
+      "contras": [
+        "Confira o nome antes de pedir"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0FP6HG5W6?tag=oquedar09-20",
+          "nota": 4.7,
+          "avaliacoes": 67,
+          "preco": 94.9,
+          "verificado": "2026-12-07"
+        },
+        "ml": {
+          "url": "https://meli.la/1XAX1ga",
+          "preco": 91,
+          "verificado": "2026-12-08"
+        },
+        "shopee": {
+          "url": "https://s.shopee.com.br/W8pkBLMFr",
+          "preco": 117,
+          "verificado": "2026-12-08"
+        }
+      }
+    },
+    {
+      "nome": "Suporte para livro e tablet Marca Fácil",
+      "img": "imagens/posts/presente-para-professor/suporte-livro-tablet-marca-facil.webp",
+      "alt": "Suporte para livro e tablet Marca Fácil em MDF escuro",
+      "cheia": false,
+      "cor": "lavanda",
+      "perfil": [
+        "Leitura",
+        "Acessórios"
+      ],
+      "pros": [
+        "Inclinação ajustável",
+        "Prendedores em aço inox"
+      ],
+      "contras": [
+        "Ocupa espaço na mesa"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B07Y3R3M84?tag=oquedar09-20",
+          "nota": 4.6,
+          "avaliacoes": 1029,
+          "preco": 105.44,
+          "verificado": "2026-12-07"
+        },
+        "ml": {
+          "url": "https://meli.la/2fJdBZb",
+          "preco": 119,
+          "verificado": "2026-12-08"
+        }
+      }
+    },
+    {
+      "nome": "Bolsa tote mini Gocase",
+      "img": "imagens/posts/presente-para-professor/gocase-bolsa-tote-mini.webp",
+      "alt": "Bolsa tote mini Gocase preta com alça transversal",
+      "cheia": false,
+      "cor": "rosa",
+      "perfil": [
+        "Bolsa",
+        "Trabalho"
+      ],
+      "pros": [
+        "Compartimento para laptop",
+        "Alça transversal"
+      ],
+      "contras": [
+        "Modelo mini: confira o tamanho"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0F2TPQGFD?tag=oquedar09-20",
+          "nota": 4.8,
+          "avaliacoes": 368,
+          "preco": 135.23,
+          "verificado": "2026-12-07"
+        },
+        "ml": {
+          "url": "https://meli.la/2AAS4gt",
+          "preco": 169,
+          "verificado": "2026-12-08"
+        },
+        "shopee": {
+          "url": "https://s.shopee.com.br/20xdWwFeDA",
+          "preco": 180,
+          "verificado": "2026-12-08"
+        }
+      }
+    },
+    {
+      "nome": "Maleta executiva feminina Barbara&Ba para notebook",
+      "img": "imagens/posts/presente-para-professor/maleta-executiva-feminina-notebook.webp",
+      "alt": "Maleta executiva feminina Barbara&Ba para notebook, marrom",
+      "cheia": false,
+      "cor": "pessego",
+      "perfil": [
+        "Notebook",
+        "Bolsa"
+      ],
+      "pros": [
+        "Alça de ombro e transversal",
+        "Vários tamanhos"
+      ],
+      "contras": [
+        "É preciso escolher o tamanho certo"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0CXG4XZCS?tag=oquedar09-20",
+          "nota": 4.8,
+          "avaliacoes": 336,
+          "preco": 138.69,
+          "verificado": "2026-12-07"
+        },
+        "shopee": {
+          "url": "https://s.shopee.com.br/2BH3jFF0sD",
+          "preco": 139,
+          "verificado": "2026-12-08"
+        }
+      }
+    },
+    {
+      "nome": "Garrafa térmica Stanley Quick Flip 710 ml",
+      "img": "imagens/posts/presente-para-professor/stanley-quick-flip-710ml.webp",
+      "alt": "Garrafa térmica Stanley Quick Flip 710 ml rosa claro",
+      "cheia": false,
+      "cor": "lavanda",
+      "perfil": [
+        "Garrafa térmica",
+        "Rotina"
+      ],
+      "pros": [
+        "Capacidade de 710 ml",
+        "Abre com uma mão"
+      ],
+      "contras": [
+        "Grande para bolsas pequenas"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0DCWT7ZZM?tag=oquedar09-20",
+          "nota": 4.8,
+          "avaliacoes": 14459,
+          "preco": 139.9,
+          "verificado": "2026-12-07"
+        },
+        "ml": {
+          "url": "https://meli.la/22jkZ4C",
+          "preco": 139,
+          "verificado": "2026-12-08"
+        }
+      }
+    },
+    {
+      "nome": "Kit café Baggio com prensa francesa",
+      "img": "imagens/posts/presente-para-professor/baggio-kit-cafe-prensa-francesa.webp",
+      "alt": "Kit café Baggio com 3 pacotes e prensa francesa",
+      "cheia": false,
+      "cor": "rosa",
+      "perfil": [
+        "Café",
+        "Gastronomia"
+      ],
+      "pros": [
+        "Café e prensa juntos",
+        "Prensa de 300 ml"
+      ],
+      "contras": [
+        "Prensa pequena, para poucas xícaras"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0D2PKTMPH?tag=oquedar09-20",
+          "nota": 4.6,
+          "avaliacoes": 103,
+          "preco": 188.09,
+          "verificado": "2026-12-07"
+        }
+      }
+    },
+    {
+      "nome": "Apoio para livros giratório 360°",
+      "img": "imagens/posts/presente-para-professor/apoio-livros-giratorio-360.webp",
+      "alt": "Apoio para livros giratório 360 graus com altura ajustável",
+      "cheia": false,
+      "cor": "pessego",
+      "perfil": [
+        "Leitura",
+        "Organização"
+      ],
+      "pros": [
+        "Altura e inclinação ajustáveis",
+        "Base giratória"
+      ],
+      "contras": [
+        "Ocupa espaço na mesa"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0FKM4PGSQ?tag=oquedar09-20",
+          "nota": 4.7,
+          "avaliacoes": 971,
+          "preco": 277.83,
+          "verificado": "2026-12-07"
+        }
+      }
+    },
+    {
+      "nome": "Kindle 16 GB",
+      "img": "imagens/posts/presente-para-professor/kindle-16gb.webp",
+      "alt": "Kindle 16 GB grafite, leitor digital, presente para professor dado pela turma",
+      "cheia": false,
+      "cor": "lavanda",
+      "perfil": [
+        "Tecnologia",
+        "Leitura"
+      ],
+      "pros": [
+        "Tela antirreflexo",
+        "Bateria de até seis semanas"
+      ],
+      "contras": [
+        "É o item mais caro da lista"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0G4SL3W21?tag=oquedar09-20",
+          "nota": 4.8,
+          "avaliacoes": 867,
+          "preco": 899,
+          "verificado": "2026-12-07"
+        }
+      }
+    }
+  ]
+}

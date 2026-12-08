@@ -1,0 +1,22 @@
+// Amazon lida nas páginas dos produtos em 07/12/2026 (Playwright): asin -> [preço, nota, avaliações, imagem]. Ordem final do post de professor.
+module.exports={data:"2026-12-07",a:{
+"B0F8KD3YGQ":[31.33,4.9,2471,"71OYMuip-bL"],
+"857753409X":[36.48,4.9,5620,"81VmxoSoHDL"],
+"6555354585":[39.33,4.8,834,"81imiPHoNLL"],
+"B0FDWKH5DR":[39.9,4.9,71,"71Aw1Wm60bL"],
+"B0HC3HXVKS":[43.6,4.7,111,"71E--3J5pPL"],
+"B0FJ4NNNRJ":[55.99,5,107,"71YUefgZ1qL"],
+"B0FQ6VY7S2":[68.11,4.9,110,"71brkCnX6dL"],
+"B0C34RHJ4M":[73.05,4.5,110,"41ZNYo0LmaL"],
+"B0BRYMMNZ2":[75.04,4.7,1287,"51YC9j9+NSL"],
+"B09T3S1KBT":[79.99,4.7,1122,"615N5qfoICL"],
+"B00RIZHZEE":[82.9,4.9,502,"71eoUDsHmEL"],
+"B0CS9GDX7P":[89.99,4.7,434,"71l04AJ8vvL"],
+"B0FP6HG5W6":[94.9,4.7,67,"61r+0MrJMvL"],
+"B07Y3R3M84":[105.44,4.6,1029,"51uq+unn9AL"],
+"B0F2TPQGFD":[135.23,4.8,368,"51VP9DcknhL"],
+"B0CXG4XZCS":[138.69,4.8,336,"81Z7SeBb3lL"],
+"B0DCWT7ZZM":[139.9,4.8,14459,"51mc588giML"],
+"B0D2PKTMPH":[188.09,4.6,103,"51ovDiRHbGL"],
+"B0FKM4PGSQ":[277.83,4.7,971,"71uWjOGf-hL"],
+"B0G4SL3W21":[899,4.8,867,"71yJzKW8x7L"]}};
