@@ -42,7 +42,7 @@ Regra de ouro: **um post por intenção**. Várias palavras do mesmo assunto ("d
 ### Semana 14 a 18/12 (última hora de Natal)
 - **seg 14/12**: presente barato (910, kd 9): compras de última hora: **34 ideias, pronto e agendado (14/12, 7h)**; texto escrito pelo Claude
 - **ter 15/12**: presente para mulheres / presentes até 100 reais feminino (910 / 590, kd 7): **39 ideias, pronto e agendado (15/12, 7h)**; texto escrito pelo Claude
-- **qui 17/12**: presente para casa (sua): Natal e casa nova
+- **qui 17/12**: presente para casa (sua): Natal e casa nova: **40 ideias, pronto e agendado (17/12, 7h)**; texto escrito pelo Claude; capa Lummi
 - **sex 18/12**: o que dar de presente para homem (990, kd 8)
 
 Saíram de dezembro com a troca para 4 por semana (vão para janeiro): lembrança para médico (sua), presente para adolescentes (990), o que dar de presente de 15 anos (sua) + menino de 15 anos, presente de aniversário para menina de 10 anos (sua) + meninos de 10 anos.
