@@ -4,7 +4,7 @@ const fs = require('fs'), path = require('path');
 const SLUG = 'presente-barato', HOJE = '2026-12-09', raiz = path.join(__dirname, '..');
 const F = require('./pesquisa-barato-fichas.json');
 // asin|foto|nome|tags|prós|contra|alt|texto (parágrafos separados por ¶)
-const T = `B00CTH0A1Q|uno-classico-mattel|Jogo de cartas UNO Clássico|Jogo,Família|108 cartas;Todo mundo conhece|Pede pelo menos duas pessoas|Jogo de cartas Mattel UNO Clássico com 108 cartas|Quem nunca perdeu a paciência em uma rodada de UNO? É o presente mais barato da lista e ainda rende horas de diversão.¶Serve para criança, adolescente, avô e amigo secreto de família. Só não leve para a mesa se não quiser ouvir "UNO!" até a ceia acabar.
+const T0 = `B00CTH0A1Q|uno-classico-mattel|Jogo de cartas UNO Clássico|Jogo,Família|108 cartas;Todo mundo conhece|Pede pelo menos duas pessoas|Jogo de cartas Mattel UNO Clássico com 108 cartas|Quem nunca perdeu a paciência em uma rodada de UNO? É o presente mais barato da lista e ainda rende horas de diversão.¶Serve para criança, adolescente, avô e amigo secreto de família. Só não leve para a mesa se não quiser ouvir "UNO!" até a ceia acabar.
 B0DD4HW38X|quebra-cabeca-grow-doceria|Quebra-cabeça Grow Doceria Colorida 500 peças|Passatempo,Calma|500 peças;Arte colorida|Exige espaço na mesa|Quebra-cabeça Grow Doceria Colorida com 500 peças, presente barato|Para quem gosta de uma atividade tranquila, um quebra-cabeça é uma boa pedida. Este tem 500 peças e uma ilustração cheia de doces e cores.¶É indicado a partir de 10 anos, então funciona tanto para o sobrinho quanto para a tia que adora montar nas férias.
 B0GZX1D2HF|luminaria-bola-de-cristal-3d|Luminária bola de cristal 3D com base de madeira|Decoração,Luz|LED colorido;Base de madeira|Peça pequena, para mesa de cabeceira|Luminária de mesa LED bola de cristal 3D com base de madeira|Uma luminária pequena que faz diferença na mesa de cabeceira ou na escrivaninha. A esfera de cristal assenta sobre uma base de madeira e acende em LED.¶Por menos de R$ 30, é daqueles presentes que parecem mais caros do que são.
 B0HHG83MVT|caneca-vidro-natalina-3d|Caneca de vidro natalina 3D|Natal,Cozinha|400 ml;Visual de Natal|Poucas avaliações ainda|Caneca de vidro natalina 3D transparente de 400 ml|Ótima para o amigo secreto da firma ou da turma. A caneca é de vidro transparente, com relevo natalino e capacidade de 400 ml.¶Dá para embrulhar junto com um sachê de chá ou um chocolate e transformar em um mimo completo.
@@ -34,9 +34,27 @@ B0GC94RH4S|stanley-stacking-black|Copo térmico Stanley Stacking 473 ml|Marca,Ro
 B0888QVL22|natura-tododia-cereja-avela|Kit Natura Tododia Cereja e Avelã|Beleza,Marca|Hidratante de 400 ml;Cinco sabonetes|Aroma doce|Hidratante Natura Tododia Cereja e Avelã de 400 ml com caixa de cinco sabonetes|Hidratante grande e cinco sabonetes na mesma caixa. Natura tem cara de presente em qualquer roda.¶O aroma é de cereja com avelã, doce e gostoso.
 B01DTZL5Z6|kit-barba-human|Kit para barba Human|Barba,Cuidado|Shampoo, balm e óleo;Kit completo|Só vale para quem usa barba|Kit para barba Human com shampoo 3 em 1, balm hidratante e óleo|Para quem tem barba, um kit completo: shampoo 3 em 1, balm hidratante e óleo de barba.¶Quase uma rotina de barbearia em casa, por menos de R$ 100.
 B0GYZR4XQC|kopenhagen-degrade-duo|Caixa de bombons Kopenhagen Degradê Duo|Chocolate,Marca|Caixa de presente;176 g|Doce não agrada a todos|Caixa de bombons Kopenhagen Degradê Duo de 176 g, presente barato|Chocolate fino numa caixa que já chega com cara de presente. A Kopenhagen é referência em bombons.¶Se faltar tempo, é a saída elegante para amiga, chefe e família.`.split('\n').map(l => l.split('|'));
-if (T.length !== 30) throw new Error('contagem ' + T.length);
+const SAI = new Set('B00CTH0A1Q B0DD4HW38X B0CH1BVHDX B09SJ5B94D B08BJ7ZTZM B09JKVKC47 B000GKUEVE B085N8W621 B07WQQ92XH B0BZTDMVR7 B0CFSTKD4J B0GWJFCKKD'.split(' '));
+const NOVOS = `B086KVP25S|bombons-ferrero-collection|Bombons Ferrero Collection com 7 unidades|Chocolate,Marca|Sete bombons;Caixa de presente|Doce não agrada a todos|Bombons Ferrero Collection com sete unidades em caixa|Quem não gosta de ganhar bombom? Esta caixinha traz sete unidades de sabores diferentes da Ferrero.¶É pequena, bonita e resolve o presente de colega, vizinha e amigo secreto.
+B0058LPNGW|lindt-lindor-branco|Chocolate branco Lindt Lindor, caixa de 100 g|Chocolate,Marca|Recheio cremoso;Marca suíça|Doce não agrada a todos|Chocolate branco com recheio cremoso Lindt Lindor em caixa de 100 g|A bolinha Lindor derrete na boca e a Lindt tem cara de chocolate de presente. A caixa tem 100 g de chocolate branco com recheio cremoso.¶Para quem gosta de doce, é um mimo certeiro.
+B0G6DNVK2W|pantufa-bemmy-felpuda|Pantufa feminina felpuda BEMMY|Conforto,Casa|Felpuda e macia;Boa para o inverno|Confira a numeração|Pantufa feminina felpuda BEMMY de casa|Pantufa é daqueles presentes que ninguém compra para si e todo mundo adora ganhar. Esta é felpuda e macia.¶Combina com um chocolate e um bilhete, e vira um presente de Natal aconchegante.
+B0H2CR62M1|kit-lip-gloss-balm-oil|Kit lip gloss, lip balm e lip oil|Beleza,Mimo|Três produtos;Embalagem rosa|Tons e brilho são gosto pessoal|Kit com lip gloss, lip balm e mini lip oil em embalagem rosa|Um kit de lábios com gloss, balm e um mini lip oil. É pequeno, colorido e vai bem na bolsa.¶Agrada adolescente, amiga e colega que adora maquiagem.
+B0GZJ1S1LK|kit-trio-argolas-prata-925|Kit trio de argolas banhado a prata 925|Joia,Acessório|Três pares;Zircônias cravejadas|É banhado, pede cuidado|Kit com três pares de argolas femininas banhadas a prata 925 com zircônias|Três pares de argolas, para usar em dias diferentes ou dividir com a irmã. Têm zircônias e acabamento banhado a prata 925.¶Brinco é um presente querido, e o kit dá a sensação de ganhar bastante.
+B00RIZHZEE|kit-spa-pes-granado-pink|Kit Spa para os Pés Granado Pink|Banho,Descanso|Marca tradicional;Mais de 500 avaliações|Fragrância é gosto pessoal|Kit Spa para os Pés Granado Pink|Um kit da Granado para um momento de descanso. É voltado aos pés, ótimo para quem passa o dia em pé.¶Com mais de 500 avaliações e nota 4,9, é um dos presentes mais bem avaliados da lista.
+B0FTNT5NS7|kit-6-mascaras-faciais-coreanas|Kit com 6 máscaras faciais coreanas|Skincare,Mimo|Seis máscaras;Ácido hialurônico|Poucas avaliações ainda|Kit com seis máscaras faciais coreanas Beauty Friends com ácido hialurônico|Seis máscaras de tecido para um skincare em casa. É um presente para quem gosta de se cuidar.¶Dá para dividir um kit com a amiga em uma noite de cuidados.
+B0HQLY64R9|kit-10-pinceis-maquiagem|Kit com 10 pincéis de maquiagem e nécessaire|Maquiagem,Organização|Dez pincéis;Nécessaire portátil|Poucas avaliações ainda|Kit com 10 pincéis de maquiagem e nécessaire portátil compacta|Dez pincéis e uma nécessaire para guardar tudo. Boa pedida para quem começa na maquiagem ou viaja bastante.¶Por esse preço, é um dos presentes que parecem maiores do que são.
+B0H9JB6XDH|perfume-brand-collection-093|Perfume importado Brand Collection nº 093|Perfume,Mimo|25 ml;Boa para bolsa|Fragrância é gosto pessoal|Perfume importado Brand Collection nº 093 de 25 ml|Perfume em frasco de 25 ml, fácil de levar na bolsa. A Brand Collection faz fragrâncias inspiradas em perfumes famosos, a preços mais baixos.¶Antes de comprar, tenha em mente o gosto de quem vai ganhar, porque cheiro é muito pessoal.
+B08NR4CNS7|easy-drinks-cosmopolitan|Mix para drinks Easy Drinks Cosmopolitan|Drinks,Festa|Prepara 6 drinks;Sem álcool|Álcool é por sua conta|Mixer de frutas Easy Drinks Clássico Cosmopolitan com cranberry e laranja|Um mixer sem álcool, feito com cranberry importado e que rende seis drinks. Basta misturar com a bebida de sua preferência.¶Combina com quem gosta de receber amigos e com a ceia de fim de ano.
+B09HL49KGJ|porta-controle-claquete|Porta-controle claquete Geguton|Casa,Cinema|Três compartimentos;Visual de claquete|Preto e branco, sem variações|Porta-controle Geguton em formato de claquete de cinema|Um porta-controle com visual de claquete de cinema e três compartimentos, que guarda até seis controles.¶Para quem vive de filme e série e vive procurando o controle, é presente útil e divertido.
+B0FKTRTSSR|taca-termica-inox-414ml|Taça térmica de inox 2 em 1 de 414 ml|Festa,Casa|Parede dupla;Vira copo ou taça|Pede cuidado com a limpeza|Taça térmica de inox de 414 ml 2 em 1 com haste removível|Uma taça de inox com parede dupla que mantém a bebida gelada. A haste sai e ela vira copo.¶É diferente de tudo que o amigo secreto costuma ganhar e não quebra.
+B0HL254LZ3|luminaria-led-touch-usbc|Luminária de mesa LED touch recarregável|Casa,Estudo|Três temperaturas de luz;Recarga USB-C|Poucas avaliações ainda|Luminária de mesa LED touch recarregável por USB-C com três temperaturas de luz|Luminária sem fio, com controle por toque, intensidade ajustável e recarga USB-C. Serve para leitura e estudo.¶É o presente mais barato da lista e agrada a estudante e quem lê na cama.
+B09JLJGDNH|kit-fiorucci-sabonete-locao|Kit Fiorucci com sabonete líquido e loção|Banho,Mimo|Dois produtos;Aroma de maracujá|Fragrância é gosto pessoal|Kit Fiorucci com sabonete líquido e loção de 200 ml|Sabonete líquido e loção hidratante em frascos de 200 ml. Um kit simples e cheiroso.¶Funciona como lembrancinha para vizinha, professora e colega.
+6580921609|biblioteca-estoica|Biblioteca Estoica: Grandes Mestres, volume I|Livro,Filosofia|Box com 4 livros;Mais de 7 mil avaliações|Preço promocional pode mudar|Box Biblioteca Estoica Grandes Mestres volume I com quatro livros|Um box com quatro livros de filosofia estoica, com mais de 7 mil avaliações. O preço está em oferta no dia da conferência.¶Para quem gosta de ler e de pensar, é um presente com aparência de caro.
+6553503567|diario-do-peregrino|Diário do Peregrino para anotações|Livro,Diário|Capa de imitação de couro;Para registros pessoais|Cada um escreve do seu jeito|Diário do Peregrino com capa de imitação de couro para anotações e registros pessoais|Um diário com capa de imitação de couro para anotar memórias e acontecimentos do dia a dia.¶Quem gosta de escrever e organizar os pensamentos vai usar o ano todo.`.split('\n').map(l => l.split('|'));
+const T = [...T0.filter(t => !SAI.has(t[0])), ...NOVOS];
+if (T.length !== 34) throw new Error('contagem ' + T.length);
 const num = s => +String(s).replace(/[^\d,]/g, '').replace(',', '.');
-const PRECO = { '8550807567': 40.47 };
+const PRECO = { '8550807567': 40.47, '6580921609': 30.98, '6553503567': 36.98 };
 const preco = a => PRECO[a] || num(F[a].p);
 T.sort((x, y) => preco(x[0]) - preco(y[0]));
 const nota = a => +F[a].r.replace(',', '.'), aval = a => +F[a].v.replace(/[^\d]/g, '');
@@ -44,11 +62,11 @@ const idx = a => T.findIndex(t => t[0] === a) + 1;
 // artigo.md
 const bloco = (t, i) => `### ${i + 1}. ${t[2]}\n\n${t[7].split('¶').join('\n\n')}\n`;
 const g1 = T.filter(t => preco(t[0]) <= 50), g2 = T.filter(t => preco(t[0]) > 50);
-const intro = `# Presente barato: 30 ideias de última hora (até R$ 100)
+const intro = `# Presente barato: 34 ideias de última hora (até R$ 100)
 
 Chegou dezembro, a agenda de compras está cheia e a conta no fim do mês também. Se você precisa de um presente barato que não pareça comprado no corredor do posto de gasolina, este guia é para você.
 
-Aqui estão 30 ideias de presente barato, todas por menos de R$ 100, entre jogos, livros, kits de beleza, itens para a casa e tecnologia. Dá para resolver o amigo secreto, a lembrancinha do colega, o mimo da vizinha e o presente da criança sem falir.
+Aqui estão 34 ideias de presente barato, todas por menos de R$ 100, entre chocolates, livros, kits de beleza, itens para a casa e tecnologia. Dá para resolver o amigo secreto, a lembrancinha do colega, o mimo da vizinha e o presente da criança sem falir.
 
 Como a Amazon calcula o prazo pelo seu CEP, antes de fechar o pedido veja a data de entrega na página do produto. Se a data apertar, escolha um item que chegue a tempo e capriche no embrulho e no bilhete.
 
@@ -56,7 +74,7 @@ Como a Amazon calcula o prazo pelo seu CEP, antes de fechar o pedido veja a data
 
 Presente barato não precisa ser sem graça. Procuramos itens de marcas conhecidas ou com muitas avaliações boas, que cheguem com cara de presente e que a pessoa realmente use.
 
-Também misturamos estilos: tem opção para criança, adolescente, adulto, quem gosta de casa, de jogos, de beleza e de tecnologia. Os preços são da Amazon, conferidos em 09/12/2026, e podem mudar.
+Também misturamos estilos: tem opção para quem gosta de chocolate, de livros, de casa, de beleza e de tecnologia. Os preços são da Amazon, conferidos em 09/12/2026, e podem mudar.
 
 ## Presente barato até R$ 50
 
@@ -72,33 +90,33 @@ ${g2.map((t, i) => bloco(t, g1.length + i)).join('\n')}
 
 Se você ainda está em dúvida, use estes atalhos.
 
-### Para quem gosta de jogos e diversão
+### Para quem ama chocolate e doces
 
-- ${[idx('B00CTH0A1Q'), idx('B085N8W621'), idx('B0CFSTKD4J'), idx('B09SJ5B94D')].map(i => T[i - 1][2]).join('\n- ')}
+- ${["B086KVP25S","B0058LPNGW","B0GYZR4XQC","B08NR4CNS7"].map(a => T[idx(a) - 1][2]).join('\n- ')}
 
-### Para quem gosta de cuidar de si
+### Para quem gosta de se cuidar
 
-- ${['B0FNQZC41Q', 'B0FX36VGYB', 'B0888QVL22', 'B0FXTPDFBF'].map(a => T[idx(a) - 1][2]).join('\n- ')}
+- ${["B0FNQZC41Q","B0FX36VGYB","B00RIZHZEE","B0H2CR62M1"].map(a => T[idx(a) - 1][2]).join('\n- ')}
 
-### Para criança e adolescente
+### Para quem gosta de ler e de casa
 
-- ${['B09JKVKC47', 'B000GKUEVE', 'B0GWKDN1GZ', 'B0DD4HW38X'].map(a => T[idx(a) - 1][2]).join('\n- ')}
+- ${["8550807567","6580921609","6553503567","B0HL254LZ3"].map(a => T[idx(a) - 1][2]).join('\n- ')}
 
 ### Para o amigo secreto de última hora
 
-- ${['B07K8WF98V', 'B0HHG83MVT', 'B0CH1BVHDX', 'B0GC94RH4S'].map(a => T[idx(a) - 1][2]).join('\n- ')}
+- ${["B07K8WF98V","B0HHG83MVT","B0FKTRTSSR","B0GC94RH4S"].map(a => T[idx(a) - 1][2]).join('\n- ')}
 
 ## Como transformar um presente barato em um presente bonito
 
 Pequenos detalhes mudam tudo. Um papel de embrulho bem dobrado, um laço e um bilhete escrito à mão fazem um item de R$ 30 parecer muito mais caro.
 
-Se puder, junte dois itens baratos: uma caneca com um chá, um livro com um marcador, um jogo com um chocolate. A soma continua barata e o presente ganha cara de cesta.
+Se puder, junte dois itens baratos: uma caneca com um chocolate, uma pantufa com um bilhete, um livro com um marcador. A soma continua barata e o presente ganha cara de cesta.
 
 ## Perguntas frequentes
 
 ### O que dar de presente barato de última hora?
 
-Jogos de cartas, livros, kits de sabonete e canecas costumam ser as saídas mais fáceis. São baratos, agradam quase todo mundo e chegam prontos para entregar.
+Chocolates, livros, kits de sabonete e canecas costumam ser as saídas mais fáceis. São baratos, agradam quase todo mundo e chegam prontos para entregar.
 
 ### Quanto custa um presente barato?
 
@@ -114,7 +132,7 @@ Pode. A apresentação conta muito: embalagem caprichada, marca conhecida e um b
 
 ### Qual presente barato serve para homem e para mulher?
 
-Jogos, livros, garrafas térmicas, caixas de som e carregadores portáteis servem para qualquer pessoa. Para ir no seguro, escolha um item de uso geral.
+Livros, garrafas térmicas, canecas, chocolates e caixas de som servem para qualquer pessoa. Para ir no seguro, escolha um item de uso geral.
 
 ## Presente barato também é presente de verdade
 
@@ -129,18 +147,18 @@ fs.writeFileSync(path.join(dirp, 'artigo.md'), intro);
 const CORES = ['pessego', 'lavanda', 'rosa'];
 const produtos = T.map((t, i) => ({ nome: t[2], img: `imagens/posts/${SLUG}/${t[1]}.webp`, alt: t[6], cheia: false, cor: CORES[i % 3], perfil: t[3].split(','), pros: t[4].split(';'), contras: [t[5]],
   lojas: { amazon: { url: `https://www.amazon.com.br/dp/${t[0]}?tag=oquedar09-20`, nota: nota(t[0]), avaliacoes: aval(t[0]), preco: preco(t[0]), verificado: HOJE } } }));
-const capaAlt = 'Presente embrulhado com laço e etiqueta, ideias de presente barato';
+const capaAlt = 'Mulher sorrindo segurando um presente embrulhado em papel kraft com laço verde, ideias de presente barato';
 const capa = { src: `imagens/capa-${SLUG}.webp`, alt: capaAlt, largura: 1400, altura: 933, credito: 'Magnific' };
 const post = {
-  slug: SLUG, status: 'rascunho', data: '2026-12-14', publicar: '2026-12-14T07:00:00-03:00',
-  titulo: 'Presente barato: 30 ideias de última hora (até R$ 100)',
-  titleTagCompleto: 'Presente barato: 30 ideias de última hora até R$ 100',
-  desc: 'Presente barato de última hora: 30 ideias até R$ 100 para Natal e amigo secreto, de jogos e livros a kits de beleza, com preços da Amazon.',
+  slug: SLUG, status: 'agendado', data: '2026-12-14', publicar: '2026-12-14T07:00:00-03:00',
+  titulo: 'Presente barato: 34 ideias de última hora (até R$ 100)',
+  titleTagCompleto: 'Presente barato: 34 ideias de última hora até R$ 100',
+  desc: 'Presente barato de última hora: 34 ideias até R$ 100 para Natal e amigo secreto, de jogos e livros a kits de beleza, com preços da Amazon.',
   palavraChave: 'presente barato',
   categorias: ['preco', 'ocasiao'], cat: 'Preço', trilha: 'preco', trilhaAtual: 'Até R$ 100', cor: 'pessego', pre: 'bar-',
   capa, cartao: capa,
-  fatos: [['30 ideias', 'de presente barato até R$ 100'], ['2 faixas de preço', 'até R$ 50 e de R$ 50 a R$ 100'], ['Preços da Amazon', 'conferidos em 09/12/2026']],
-  pouco: [[idx('B09JKVKC47'), 'Melhor no geral', 'LEGO de verdade por preço de lembrancinha.'], [idx('B00CTH0A1Q'), 'Melhor custo', 'O mais barato da lista e rende horas de jogo.'], [idx('B0GWKDN1GZ'), 'Mais criativo', 'Um astronauta que projeta estrelas no teto.']],
+  fatos: [['34 ideias', 'de presente barato até R$ 100'], ['2 faixas de preço', 'até R$ 50 e de R$ 50 a R$ 100'], ['Preços da Amazon', 'conferidos em 09/12/2026']],
+  pouco: [[idx('8550807567'), 'Melhor no geral', 'Best-seller com quase 30 mil avaliações.'], [idx('B0HL254LZ3'), 'Melhor custo', 'O mais barato da lista e serve para quase todo mundo.'], [idx('B0GWKDN1GZ'), 'Mais criativo', 'Um astronauta que projeta estrelas no teto.']],
   posNemTodo: null,
   marcas: ['Presente barato não precisa ser sem graça', 'um bilhete escrito à mão'],
   links: [['sugestão de presente de Natal por faixa de preço', 'sugestao-de-presente-de-natal.html'], ['presente para amigo secreto criativo', 'presente-para-amigo-secreto-criativo.html'], ['presente para chefe', 'presente-para-chefe.html'], ['presente para professor', 'presente-para-professor.html']],

@@ -1,8 +1,8 @@
-# Presente barato: 30 ideias de última hora (até R$ 100)
+# Presente barato: 34 ideias de última hora (até R$ 100)
 
 Chegou dezembro, a agenda de compras está cheia e a conta no fim do mês também. Se você precisa de um presente barato que não pareça comprado no corredor do posto de gasolina, este guia é para você.
 
-Aqui estão 30 ideias de presente barato, todas por menos de R$ 100, entre jogos, livros, kits de beleza, itens para a casa e tecnologia. Dá para resolver o amigo secreto, a lembrancinha do colega, o mimo da vizinha e o presente da criança sem falir.
+Aqui estão 34 ideias de presente barato, todas por menos de R$ 100, entre chocolates, livros, kits de beleza, itens para a casa e tecnologia. Dá para resolver o amigo secreto, a lembrancinha do colega, o mimo da vizinha e o presente da criança sem falir.
 
 Como a Amazon calcula o prazo pelo seu CEP, antes de fechar o pedido veja a data de entrega na página do produto. Se a data apertar, escolha um item que chegue a tempo e capriche no embrulho e no bilhete.
 
@@ -10,85 +10,121 @@ Como a Amazon calcula o prazo pelo seu CEP, antes de fechar o pedido veja a data
 
 Presente barato não precisa ser sem graça. Procuramos itens de marcas conhecidas ou com muitas avaliações boas, que cheguem com cara de presente e que a pessoa realmente use.
 
-Também misturamos estilos: tem opção para criança, adolescente, adulto, quem gosta de casa, de jogos, de beleza e de tecnologia. Os preços são da Amazon, conferidos em 09/12/2026, e podem mudar.
+Também misturamos estilos: tem opção para quem gosta de chocolate, de livros, de casa, de beleza e de tecnologia. Os preços são da Amazon, conferidos em 09/12/2026, e podem mudar.
 
 ## Presente barato até R$ 50
 
 Aqui estão os presentes de última hora mais em conta. São boas ideias para amigo secreto de grupo grande, lembrancinha de Natal e mimo para quem você não quer deixar de fora.
 
-### 1. Jogo de cartas UNO Clássico
+### 1. Luminária de mesa LED touch recarregável
 
-Quem nunca perdeu a paciência em uma rodada de UNO? É o presente mais barato da lista e ainda rende horas de diversão.
+Luminária sem fio, com controle por toque, intensidade ajustável e recarga USB-C. Serve para leitura e estudo.
 
-Serve para criança, adolescente, avô e amigo secreto de família. Só não leve para a mesa se não quiser ouvir "UNO!" até a ceia acabar.
+É o presente mais barato da lista e agrada a estudante e quem lê na cama.
 
-### 2. Quebra-cabeça Grow Doceria Colorida 500 peças
+### 2. Taça térmica de inox 2 em 1 de 414 ml
 
-Para quem gosta de uma atividade tranquila, um quebra-cabeça é uma boa pedida. Este tem 500 peças e uma ilustração cheia de doces e cores.
+Uma taça de inox com parede dupla que mantém a bebida gelada. A haste sai e ela vira copo.
 
-É indicado a partir de 10 anos, então funciona tanto para o sobrinho quanto para a tia que adora montar nas férias.
+É diferente de tudo que o amigo secreto costuma ganhar e não quebra.
 
-### 3. Luminária bola de cristal 3D com base de madeira
+### 3. Mix para drinks Easy Drinks Cosmopolitan
+
+Um mixer sem álcool, feito com cranberry importado e que rende seis drinks. Basta misturar com a bebida de sua preferência.
+
+Combina com quem gosta de receber amigos e com a ceia de fim de ano.
+
+### 4. Luminária bola de cristal 3D com base de madeira
 
 Uma luminária pequena que faz diferença na mesa de cabeceira ou na escrivaninha. A esfera de cristal assenta sobre uma base de madeira e acende em LED.
 
 Por menos de R$ 30, é daqueles presentes que parecem mais caros do que são.
 
-### 4. Caneca de vidro natalina 3D
+### 5. Biblioteca Estoica: Grandes Mestres, volume I
+
+Um box com quatro livros de filosofia estoica, com mais de 7 mil avaliações. O preço está em oferta no dia da conferência.
+
+Para quem gosta de ler e de pensar, é um presente com aparência de caro.
+
+### 6. Caneca de vidro natalina 3D
 
 Ótima para o amigo secreto da firma ou da turma. A caneca é de vidro transparente, com relevo natalino e capacidade de 400 ml.
 
 Dá para embrulhar junto com um sachê de chá ou um chocolate e transformar em um mimo completo.
 
-### 5. Kit de chás Leão com 4 caixas
+### 7. Kit com 10 pincéis de maquiagem e nécessaire
 
-Quatro caixas com 25 sachês cada, em sabores diferentes. É um presente para quem gosta de uma pausa quentinha no fim do dia.
+Dez pincéis e uma nécessaire para guardar tudo. Boa pedida para quem começa na maquiagem ou viaja bastante.
 
-Combina com a caneca de vidro da lista e vira uma cestinha de última hora.
+Por esse preço, é um dos presentes que parecem maiores do que são.
 
-### 6. Projetor astronauta galáxia com controle remoto
+### 8. Kit Fiorucci com sabonete líquido e loção
+
+Sabonete líquido e loção hidratante em frascos de 200 ml. Um kit simples e cheiroso.
+
+Funciona como lembrancinha para vizinha, professora e colega.
+
+### 9. Diário do Peregrino para anotações
+
+Um diário com capa de imitação de couro para anotar memórias e acontecimentos do dia a dia.
+
+Quem gosta de escrever e organizar os pensamentos vai usar o ano todo.
+
+### 10. Projetor astronauta galáxia com controle remoto
 
 Um astronauta que projeta estrelas e nebulosas no teto. Vem com controle remoto, e o efeito aparece melhor no quarto escuro.
 
 Agrada crianças e adultos que adoram o céu. É um dos presentes mais criativos desta lista de presentes baratos.
 
-### 7. Kit Granado com sabonetes em barra e líquido
+### 11. Kit Granado com sabonetes em barra e líquido
 
 A Granado é uma marca que muita gente associa a presente. Este kit traz dois sabonetes em barra de 90 g e um sabonete líquido.
 
 Cai bem para professor, vizinha, sogra e amigo secreto de qualquer grupo.
 
-### 8. Livro Hábitos Atômicos
+### 12. Livro Hábitos Atômicos
 
 Um dos livros mais vendidos dos últimos anos, e com preço acessível. Ensina a criar bons hábitos com pequenas mudanças diárias.
 
 Para quem começa o ano com vontade de mudar, é um presente certeiro e barato.
 
-### 9. Garrafa térmica Contigo Matterhorn 591 ml
+### 13. Garrafa térmica Contigo Matterhorn 591 ml
 
 Uma garrafa de inox com parede dupla, que acompanha academia, trabalho e passeio. A Contigo é uma marca conhecida e o modelo tem milhares de avaliações positivas.
 
 É prático, útil e cabe em qualquer orçamento de amigo secreto.
 
-### 10. Porta-retrato Mart em MDF natural
+### 14. Porta-retrato Mart em MDF natural
 
 Um bom presente tem história, e foto emoldurada conta uma. Escolha uma imagem especial, imprima e entregue pronta no porta-retrato.
 
 É simples, bonito e mostra que você pensou em quem vai receber.
 
-### 11. Copo térmico 1,18 L com canudo, tampa e alça
+### 15. Chocolate branco Lindt Lindor, caixa de 100 g
+
+A bolinha Lindor derrete na boca e a Lindt tem cara de chocolate de presente. A caixa tem 100 g de chocolate branco com recheio cremoso.
+
+Para quem gosta de doce, é um mimo certeiro.
+
+### 16. Bombons Ferrero Collection com 7 unidades
+
+Quem não gosta de ganhar bombom? Esta caixinha traz sete unidades de sabores diferentes da Ferrero.
+
+É pequena, bonita e resolve o presente de colega, vizinha e amigo secreto.
+
+### 17. Copo térmico 1,18 L com canudo, tampa e alça
 
 O copo grande, com alça e canudo, virou febre. Este é de aço inoxidável, tem 1,18 litro e vem em rosa claro.
 
 Para quem vive com garrafinha na mão, é um presente barato e muito usado.
 
-### 12. Cubo mágico Rubik's 3x3
+### 18. Kit lip gloss, lip balm e lip oil
 
-O cubo original, com a marca que todo mundo conhece. É presente para criança curiosa e para adulto que gosta de desafio.
+Um kit de lábios com gloss, balm e um mini lip oil. É pequeno, colorido e vai bem na bolsa.
 
-Se quem recebe nunca montou um, prepare-se para assistir a muitas tentativas.
+Agrada adolescente, amiga e colega que adora maquiagem.
 
-### 13. Kit Eudora Instance Morango Irresistível
+### 19. Kit Eudora Instance Morango Irresistível
 
 Um kit da Eudora, marca que passa a imagem de presente de beleza. Traz dois itens com aroma de morango.
 
@@ -98,103 +134,91 @@ Um kit da Eudora, marca que passa a imagem de presente de beleza. Traz dois iten
 
 Com um pouco mais de orçamento, entram marcas conhecidas, kits completos e presentes de tecnologia. Ainda assim, nada passa de R$ 100.
 
-### 14. Carteira slim de couro legítimo Couro50
+### 20. Porta-controle claquete Geguton
 
-Carteira de couro legítimo por menos de R$ 55 é difícil de achar. Fina e discreta, cabe no bolso da calça sem fazer volume.
+Um porta-controle com visual de claquete de cinema e três compartimentos, que guarda até seis controles.
 
-Presente prático para pai, irmão, namorado ou amigo secreto masculino.
+Para quem vive de filme e série e vive procurando o controle, é presente útil e divertido.
 
-### 15. LEGO Classic placa de construção 11023
+### 21. Perfume importado Brand Collection nº 093
 
-LEGO por esse preço é raro. Vem com a placa verde e peças coloridas para montar o que a imaginação mandar.
+Perfume em frasco de 25 ml, fácil de levar na bolsa. A Brand Collection faz fragrâncias inspiradas em perfumes famosos, a preços mais baixos.
 
-Funciona com criança, adolescente e adulto que gosta de montar. É uma das melhores escolhas da lista.
+Antes de comprar, tenha em mente o gosto de quem vai ganhar, porque cheiro é muito pessoal.
 
-### 16. Pacote com 5 carrinhos Hot Wheels
+### 22. Kit trio de argolas banhado a prata 925
 
-Cinco carrinhos de metal, de modelos sortidos, para criança e colecionador. Menino ou menina, quase todo mundo gosta.
+Três pares de argolas, para usar em dias diferentes ou dividir com a irmã. Têm zircônias e acabamento banhado a prata 925.
 
-Para sobrinho e filho de amigo, é uma lembrança certeira de última hora.
+Brinco é um presente querido, e o kit dá a sensação de ganhar bastante.
 
-### 17. Kit com 3 velas aromáticas Italian Gelato
+### 23. Kit com 3 velas aromáticas Italian Gelato
 
 Três velas de 30 g, nos aromas limoncello cream, fragola sorbet e pistacchio dream, em embalagem de presente.
 
 Já chega pronto para entregar. Combina com amiga, colega e sogra.
 
-### 18. Jogo Taco Gato Cabra Queijo Pizza
+### 24. Pantufa feminina felpuda BEMMY
 
-É o jogo da vez nas rodas de amigos. As regras são simples e a partida acaba em poucos minutos.
+Pantufa é daqueles presentes que ninguém compra para si e todo mundo adora ganhar. Esta é felpuda e macia.
 
-Para a ceia de Natal ou o amigo secreto, rende risada garantida.
+Combina com um chocolate e um bilhete, e vira um presente de Natal aconchegante.
 
-### 19. Kit de churrasco Tramontina Plenus 3 peças
-
-Garfo, faca e pegador de inox de uma marca tradicional. Para o amigo que vive no churrasco, é um mimo útil.
-
-Se quiser caprichar, acompanhe de um avental ou de um bom tempero.
-
-### 20. Kit de 6 pares de meias Lupo
-
-Meia nunca é demais. O kit da Lupo traz seis pares de algodão respirável, boas para treino e dia a dia.
-
-Um presente simples, que quase todo mundo usa. Só confira a numeração.
-
-### 21. Jogo Dobble 5 em 1
-
-Um jogo de reflexo, em que cada rodada é uma corrida para achar o símbolo igual. Vem com cinco modos e aceita de 2 a 8 jogadores.
-
-Funciona bem em família, entre amigos e em viagens.
-
-### 22. Kit aromatizador elétrico com essências
+### 25. Kit aromatizador elétrico com essências
 
 Um aparelho que espalha aroma pela casa, com essências incluídas. Deixa o ambiente cheiroso sem acender vela.
 
 Agrada quem gosta de casa perfumada, e a nota é boa entre quem comprou.
 
-### 23. Kit Granado Pink Duo de hidratação
+### 26. Kit com 6 máscaras faciais coreanas
+
+Seis máscaras de tecido para um skincare em casa. É um presente para quem gosta de se cuidar.
+
+Dá para dividir um kit com a amiga em uma noite de cuidados.
+
+### 27. Kit Granado Pink Duo de hidratação
 
 Um kit de hidratação da Granado, em embalagem pequena e com ar de presente.
 
 É uma lembrança delicada para mãe, tia e colega de trabalho.
 
-### 24. Carregador portátil i2GO 10000 mAh
-
-O power bank que dispensa levar cabo. Tem 10.000 mAh e cabos acoplados.
-
-Salva o dia de quem vive com 5% de bateria. É útil para qualquer pessoa que tenha celular.
-
-### 25. Massageador mãozinha com aquecimento
+### 28. Massageador mãozinha com aquecimento
 
 Para quem passa o dia curvado no computador, um massageador é um alívio. Esse tem aquecimento infravermelho e recarrega por USB.
 
 Serve para pescoço, ombros e costas, e é um presente que cuida.
 
-### 26. Caixa de som Bluetooth i2GO Essential Sound Go
+### 29. Kit Spa para os Pés Granado Pink
+
+Um kit da Granado para um momento de descanso. É voltado aos pés, ótimo para quem passa o dia em pé.
+
+Com mais de 500 avaliações e nota 4,9, é um dos presentes mais bem avaliados da lista.
+
+### 30. Caixa de som Bluetooth i2GO Essential Sound Go
 
 Uma caixa de som Bluetooth de 10 W, resistente à água, e com mais de 11 mil avaliações. Boa para praia, piscina e churrasco.
 
 A nota fica entre as mais comentadas da lista.
 
-### 27. Copo térmico Stanley Stacking 473 ml
+### 31. Copo térmico Stanley Stacking 473 ml
 
 Stanley no nome, e por menos de R$ 90. O copo de 473 ml cabe no porta-copos do carro e mantém a bebida na temperatura.
 
 É o presente barato que parece caro.
 
-### 28. Kit Natura Tododia Cereja e Avelã
+### 32. Kit Natura Tododia Cereja e Avelã
 
 Hidratante grande e cinco sabonetes na mesma caixa. Natura tem cara de presente em qualquer roda.
 
 O aroma é de cereja com avelã, doce e gostoso.
 
-### 29. Kit para barba Human
+### 33. Kit para barba Human
 
 Para quem tem barba, um kit completo: shampoo 3 em 1, balm hidratante e óleo de barba.
 
 Quase uma rotina de barbearia em casa, por menos de R$ 100.
 
-### 30. Caixa de bombons Kopenhagen Degradê Duo
+### 34. Caixa de bombons Kopenhagen Degradê Duo
 
 Chocolate fino numa caixa que já chega com cara de presente. A Kopenhagen é referência em bombons.
 
@@ -204,45 +228,45 @@ Se faltar tempo, é a saída elegante para amiga, chefe e família.
 
 Se você ainda está em dúvida, use estes atalhos.
 
-### Para quem gosta de jogos e diversão
+### Para quem ama chocolate e doces
 
-- Jogo de cartas UNO Clássico
-- Jogo Taco Gato Cabra Queijo Pizza
-- Jogo Dobble 5 em 1
-- Cubo mágico Rubik's 3x3
+- Bombons Ferrero Collection com 7 unidades
+- Chocolate branco Lindt Lindor, caixa de 100 g
+- Caixa de bombons Kopenhagen Degradê Duo
+- Mix para drinks Easy Drinks Cosmopolitan
 
-### Para quem gosta de cuidar de si
+### Para quem gosta de se cuidar
 
 - Kit Granado com sabonetes em barra e líquido
 - Kit Granado Pink Duo de hidratação
-- Kit Natura Tododia Cereja e Avelã
-- Kit com 3 velas aromáticas Italian Gelato
+- Kit Spa para os Pés Granado Pink
+- Kit lip gloss, lip balm e lip oil
 
-### Para criança e adolescente
+### Para quem gosta de ler e de casa
 
-- LEGO Classic placa de construção 11023
-- Pacote com 5 carrinhos Hot Wheels
-- Projetor astronauta galáxia com controle remoto
-- Quebra-cabeça Grow Doceria Colorida 500 peças
+- Livro Hábitos Atômicos
+- Biblioteca Estoica: Grandes Mestres, volume I
+- Diário do Peregrino para anotações
+- Luminária de mesa LED touch recarregável
 
 ### Para o amigo secreto de última hora
 
 - Garrafa térmica Contigo Matterhorn 591 ml
 - Caneca de vidro natalina 3D
-- Kit de chás Leão com 4 caixas
+- Taça térmica de inox 2 em 1 de 414 ml
 - Copo térmico Stanley Stacking 473 ml
 
 ## Como transformar um presente barato em um presente bonito
 
 Pequenos detalhes mudam tudo. Um papel de embrulho bem dobrado, um laço e um bilhete escrito à mão fazem um item de R$ 30 parecer muito mais caro.
 
-Se puder, junte dois itens baratos: uma caneca com um chá, um livro com um marcador, um jogo com um chocolate. A soma continua barata e o presente ganha cara de cesta.
+Se puder, junte dois itens baratos: uma caneca com um chocolate, uma pantufa com um bilhete, um livro com um marcador. A soma continua barata e o presente ganha cara de cesta.
 
 ## Perguntas frequentes
 
 ### O que dar de presente barato de última hora?
 
-Jogos de cartas, livros, kits de sabonete e canecas costumam ser as saídas mais fáceis. São baratos, agradam quase todo mundo e chegam prontos para entregar.
+Chocolates, livros, kits de sabonete e canecas costumam ser as saídas mais fáceis. São baratos, agradam quase todo mundo e chegam prontos para entregar.
 
 ### Quanto custa um presente barato?
 
@@ -258,7 +282,7 @@ Pode. A apresentação conta muito: embalagem caprichada, marca conhecida e um b
 
 ### Qual presente barato serve para homem e para mulher?
 
-Jogos, livros, garrafas térmicas, caixas de som e carregadores portáteis servem para qualquer pessoa. Para ir no seguro, escolha um item de uso geral.
+Livros, garrafas térmicas, canecas, chocolates e caixas de som servem para qualquer pessoa. Para ir no seguro, escolha um item de uso geral.
 
 ## Presente barato também é presente de verdade
 
