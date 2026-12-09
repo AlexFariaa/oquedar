@@ -41,7 +41,7 @@ Regra de ouro: **um post por intenção**. Várias palavras do mesmo assunto ("d
 
 ### Semana 14 a 18/12 (última hora de Natal)
 - **seg 14/12**: presente barato (910, kd 9): compras de última hora: **34 ideias, pronto e agendado (14/12, 7h)**; texto escrito pelo Claude
-- **ter 15/12**: presente para mulheres / presentes até 100 reais feminino (910 / 590, kd 7)
+- **ter 15/12**: presente para mulheres / presentes até 100 reais feminino (910 / 590, kd 7): **39 ideias, pronto e agendado (15/12, 7h)**; texto escrito pelo Claude
 - **qui 17/12**: presente para casa (sua): Natal e casa nova
 - **sex 18/12**: o que dar de presente para homem (990, kd 8)
 

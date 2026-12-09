@@ -186,10 +186,10 @@ const produtos = T.map((t, i) => {
   if (nota(a)) { loja.nota = nota(a); loja.avaliacoes = aval(a); }
   return { nome: t[2], img: `imagens/posts/${SLUG}/${t[1]}.webp`, alt: t[6], cheia: false, cor: CORES[i % 3], perfil: t[3].split(','), pros: t[4].split(';'), contras: [t[5]], lojas: { amazon: loja } };
 });
-const capaAlt = 'Mulher sorridente abrindo um presente, ideias de presente para mulheres até R$ 100';
+const capaAlt = 'Mulher sorridente abrindo um presente em frente à árvore de Natal, ideias de presente para mulheres até R$ 100';
 const capa = { src: `imagens/capa-${SLUG}.webp`, alt: capaAlt, largura: 1400, altura: 933, credito: 'Magnific' };
 const post = {
-  slug: SLUG, status: 'rascunho', data: '2026-12-15', publicar: '2026-12-15T07:00:00-03:00',
+  slug: SLUG, status: 'agendado', data: '2026-12-15', publicar: '2026-12-15T07:00:00-03:00',
   titulo: 'Presente para mulheres: 39 ideias até R$ 100 para o Natal',
   titleTagCompleto: 'Presente para mulheres: 39 ideias até R$ 100 para o Natal',
   desc: 'Presente para mulheres até R$ 100: 39 ideias de última hora para o Natal, de skincare e perfumes a bolsas, joias, pijamas e itens para a casa.',
