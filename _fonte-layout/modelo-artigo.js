@@ -394,6 +394,7 @@ ${rodape}
   const ORG = { '@type': 'Organization', name: 'O que dar?', url: SITE + '/', logo: { '@type': 'ImageObject', url: SITE + '/imagens/icone.png' } };
   const ultima = P.map(p => ofertasDe(p).verificado).filter(Boolean).sort().pop();
   if (D.dataIso) ld.push({ '@context': 'https://schema.org', '@type': 'Article', headline: D.h1.slice(0, 110), description: D.desc, mainEntityOfPage: urlPost, inLanguage: 'pt-BR',
+    ...(D.palavraChave ? { keywords: D.palavraChave } : {}), ...(D.secao ? { articleSection: D.secao } : {}),
     ...(D.capa && D.capa.src ? { image: [abs(D.capa.src)] } : {}), datePublished: D.dataIso, dateModified: ultima && ultima.slice(0, 10) > D.dataIso.slice(0, 10) ? ultima.slice(0, 10) : D.dataIso, author: ORG, publisher: ORG });
   if (faqPares.length) ld.push({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqPares.map(([q, r]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: r.join(' ') } })) });
   // capa como imagem principal da página (Google Imagens/Discover) e como imagem de compartilhamento
