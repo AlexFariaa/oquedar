@@ -390,7 +390,7 @@ const cartao = (a, k) => {
 
 const seta = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>';
 
-const home = head('O que dar? · Ideias de presente para todas as pessoas e ocasiões', 'Ideias de presente para todas as pessoas e ocasiões, com curadoria e comparação de ofertas entre Amazon, Mercado Livre e Shopee.', CSS_HOME) + `
+const home = head('O que dar? Ideias de presente para todas as ocasiões', 'Ideias de presente para todas as pessoas e ocasiões, com curadoria e comparação de ofertas entre Amazon, Mercado Livre e Shopee.', CSS_HOME) + `
 <body>
 <script>if(new URLSearchParams(location.search).get('abertura')!=='esquerda')document.documentElement.classList.add('ab-centro');if(new URLSearchParams(location.search).get('natal')==='sem')document.documentElement.classList.add('natal-sem');</script>
 ${cab('')}
@@ -493,9 +493,9 @@ ${cab('')}
       <div class="cats-esq">
         <h2 class="titulo" id="t-cats">Ou explore por categoria.</h2>
         <p class="abre">Escolha por quem vai receber, pela data ou pelo quanto quer gastar.</p>
-        <figure class="reserva cats-previa c-rosa" id="cats-previa" aria-hidden="true"><img id="cats-previa-img" src="imagens/categorias/relacionamento.jpg" alt=""></figure>${cats.map(c => `<link rel="prefetch" href="imagens/categorias/${c[1]}.jpg">`).join('')}
+        <figure class="reserva cats-previa c-rosa" id="cats-previa" aria-hidden="true"><img id="cats-previa-img" src="imagens/categorias/relacionamento.jpg" alt="Pessoa recebendo um presente, foto que ilustra a categoria"></figure>${cats.map(c => `<link rel="prefetch" href="imagens/categorias/${c[1]}.jpg">`).join('')}
       </div>
-      <figure class="cats-cursor" id="cats-cursor" aria-hidden="true"><img id="cats-cursor-img" src="imagens/categorias/relacionamento.jpg" alt=""></figure>
+      <figure class="cats-cursor" id="cats-cursor" aria-hidden="true"><img id="cats-cursor-img" src="imagens/categorias/relacionamento.jpg" alt="Pessoa recebendo um presente, foto que ilustra a categoria"></figure>
       <ul class="cats" id="lista-cats">${cats.map((c, k) => `
         <li><a${k === 0 ? ' class="ativo"' : ''} href="${c[1] === 'interesse' ? 'layout-categoria.html' : 'https://oquedar.com/category/' + c[1] + '/'}" data-cor="${c[2]}" data-img="${c[3]}" data-slug="${c[1]}"><span class="titulo nome">${c[0]}</span><span class="seta" aria-hidden="true">${seta}</span></a></li>`).join('')}
       </ul>

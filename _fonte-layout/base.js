@@ -279,7 +279,7 @@ const cab = (atual) => `
 <header class="cab" id="cab">
   <div class="wrap">
     <div class="barra">
-      <a class="marca" href="layout-alta-fidelidade.html" aria-label="O que dar?, página inicial"><img src="${LOGO}" alt="" width="500" height="500"></a>
+      <a class="marca" href="layout-alta-fidelidade.html"><img src="${LOGO}" alt="O que dar? Página inicial" width="500" height="500"></a>
       <nav class="menu" id="menu" aria-label="Principal">
         <a href="layout-alta-fidelidade.html#categorias"${atual === 'cat' ? ' aria-current="page"' : ''}>Categorias</a>
         <a href="layout-alta-fidelidade.html#ideias"${atual === 'ideias' ? ' aria-current="page"' : ''}>Ideias</a>
@@ -315,7 +315,7 @@ const rodape = `
   <div class="wrap">
     <div class="colunas">
       <div class="sobre">
-        <a class="marca-rodape" href="layout-alta-fidelidade.html" aria-label="O que dar?, página inicial"><img src="${LOGO_ESCURO}" alt="" width="500" height="500"></a>
+        <a class="marca-rodape" href="layout-alta-fidelidade.html"><img src="${LOGO_ESCURO}" alt="O que dar? Página inicial" width="500" height="500"></a>
         <p>O O que dar? é um blog especializado em ideias de presentes para todas as ocasiões. Através da curadoria da nossa equipe, selecionamos sugestões de presentes para namorados, amigas, familiares, colegas de trabalho e muito mais.</p>
       </div>
       <div><p class="rod-tit">Presentes por</p><ul>
@@ -490,7 +490,7 @@ const CAPAS = [null, ['presente-para-quem-gosta-de-correr', 'Mulher sorrindo enq
 CAPAS.forEach((c, k) => { if (!c) return; artigos[k].foto = 'imagens/capa-' + c[0] + '.avif'; artigos[k].alt = c[1]; });
 
 // Q recortado da imagem do logo (sem redesenhar): ocupa as reservas do Q de vidro até o 3D existir
-const qLogo = (rotulo = 'Q do logo · a versão 3D em vidro entra aqui') => `<span class="q-logo"><img src="${LOGO}" alt=""></span><span class="q-rotulo">${rotulo}</span>`;
+const qLogo = (rotulo = '') => `<span class="q-logo"><img src="${LOGO}" alt="O que dar?"></span>${rotulo ? `<span class="q-rotulo">${rotulo}</span>` : ''}`;
 
 // botão de favoritar artigo (cartões)
 const favArtigo = (a, id) => `<button class="fav-card" type="button" aria-pressed="false" aria-label="Salvar o artigo ${a.t.replace(/"/g, '&quot;')} nos favoritos" data-fav-tipo="artigos" data-fav-id="${id}" data-fav-nome="${a.t.replace(/"/g, '&quot;')}" data-fav-url="${a.u}" data-fav-cor="${a.cor}">${CORACAO}</button>`;
