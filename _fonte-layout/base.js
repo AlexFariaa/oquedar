@@ -332,7 +332,7 @@ const rodape = `
       </div>
     </div>
     <p class="palavra" aria-hidden="true">O que <span>dar?</span></p>
-    <div class="linha"><span>© 2026 O que dar?</span><span>Criação de sites profissionais por <a href="https://a2agency.com.br/">A2 Marketing</a></span></div>
+    <div class="linha"><span>© 2026 O que dar?</span><span><a href="https://a2agency.com.br/">Criação de sites profissionais</a> por A2 Marketing</span></div>
     <p class="creditos">Fotos: Magnific (benzoix, ArthurHidden, gpointstudio e equipe Magnific), Lummi (lébéa) e oquedar.com.</p>
   </div>
 </footer>
