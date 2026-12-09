@@ -18,117 +18,193 @@ Aqui estão os presentes de última hora mais em conta. São boas ideias para am
 
 ### 1. Luminária de mesa LED touch recarregável
 
-Luminária sem fio, com controle por toque, intensidade ajustável e recarga USB-C. Serve para leitura e estudo.
+Quando o orçamento é apertado, é bom ter um presente que seja realmente útil. Esta luminária de mesa é desse tipo.
 
-É o presente mais barato da lista e agrada a estudante e quem lê na cama.
+Ela é recarregável por USB-C, então não precisa de tomada ao lado, e tem três temperaturas de luz: quente, neutra e fria. O controle é por toque, e dá para ajustar a intensidade conforme o momento.
+
+Serve para ler na cama, estudar ou trabalhar à noite sem acender a luz do quarto inteiro.
+
+Para estudante, para quem lê antes de dormir ou para quem divide o quarto, é um presente simples que será usado todos os dias. Ela tem poucas avaliações ainda, mas a nota é boa entre quem já comprou.
 
 ### 2. Taça térmica de inox 2 em 1 de 414 ml
 
-Uma taça de inox com parede dupla que mantém a bebida gelada. A haste sai e ela vira copo.
+Amigo secreto costuma render muita caneca e muito kit de sabonete. Essa taça de inox foge um pouco do roteiro.
 
-É diferente de tudo que o amigo secreto costuma ganhar e não quebra.
+Ela tem parede dupla, mantém a bebida gelada por mais tempo e a haste é removível. Sem a haste, vira um copo. Com ela, vira uma taça para vinho, gin ou drinks.
+
+Como é de inox, não quebra, o que é uma boa vantagem para quem leva a taça para a piscina, a praia ou o churrasco.
+
+Pense em quem gosta de receber amigos, de festas ao ar livre ou de uma bebida bem gelada no fim do dia. Para essa pessoa, é um presente diferente e bem prático.
 
 ### 3. Mix para drinks Easy Drinks Cosmopolitan
 
-Um mixer sem álcool, feito com cranberry importado e que rende seis drinks. Basta misturar com a bebida de sua preferência.
+Aqui vai uma ideia para quem adora receber amigos. O Easy Drinks é um mixer de frutas, sem álcool, que prepara drinks com facilidade. Este é o sabor Clássico Cosmopolitan, feito com cranberry importado e laranja.
 
-Combina com quem gosta de receber amigos e com a ceia de fim de ano.
+Cada embalagem rende seis drinks. Basta misturar com a bebida de sua preferência, e a base fica por conta do mixer.
+
+É um presente que combina com a época de festas e com quem gosta de caprichar na mesa da ceia ou na reunião com os amigos.
+
+Se quiser montar um presente mais completo, junte com uma taça térmica da lista. Fica com cara de kit de drinks por um valor bem acessível.
 
 ### 4. Luminária bola de cristal 3D com base de madeira
 
-Uma luminária pequena que faz diferença na mesa de cabeceira ou na escrivaninha. A esfera de cristal assenta sobre uma base de madeira e acende em LED.
+Existem presentes pequenos que chamam atenção na hora. A luminária bola de cristal 3D é um deles.
 
-Por menos de R$ 30, é daqueles presentes que parecem mais caros do que são.
+Ela tem uma esfera de cristal sobre uma base de madeira e acende em LED, criando uma luz suave e bonita. Dependendo do modelo, a esfera traz um desenho interno em 3D. Por isso, vale conferir na página qual é a versão que mais combina com a pessoa.
+
+Cabe bem na mesa de cabeceira, na escrivaninha ou na estante.
+
+É o tipo de presente que agrada pessoas com estilos diferentes, porque funciona como decoração e como luz de ambiente. Para quem gosta de deixar o quarto mais aconchegante, é uma ótima ideia de presente barato.
 
 ### 5. Biblioteca Estoica: Grandes Mestres, volume I
 
-Um box com quatro livros de filosofia estoica, com mais de 7 mil avaliações. O preço está em oferta no dia da conferência.
+Esta é uma ótima opção para quem gosta de ler e de pensar. A Biblioteca Estoica reúne quatro livros de grandes mestres da filosofia estoica em um box.
 
-Para quem gosta de ler e de pensar, é um presente com aparência de caro.
+Com quase 8 mil avaliações e nota 4,8 na Amazon, é um dos produtos mais bem recebidos da lista. O box dá a sensação de presente importante.
+
+Para quem gosta de filosofia, para quem busca mais calma e foco na vida ou para quem simplesmente gosta de uma boa leitura, é uma escolha que dificilmente passa despercebida.
+
+No dia em que conferimos, o box estava em oferta. Como os preços podem mudar, vale conferir o valor na página.
 
 ### 6. Caneca de vidro natalina 3D
 
-Ótima para o amigo secreto da firma ou da turma. A caneca é de vidro transparente, com relevo natalino e capacidade de 400 ml.
+Quem nunca ganhou uma caneca no amigo secreto? A diferença é que esta aqui já vem com cara de Natal.
 
-Dá para embrulhar junto com um sachê de chá ou um chocolate e transformar em um mimo completo.
+É uma caneca de vidro transparente de 400 ml, com relevo natalino em 3D. Fica bonita com chá, café ou chocolate quente, porque dá para ver a bebida.
+
+Outro ponto interessante é que ela funciona como decoração de fim de ano. Dá para usar na ceia, no café da manhã de Natal ou simplesmente deixar na estante.
+
+Se quiser caprichar, embrulhe com um sachê de chá ou um chocolate dentro. O presente ganha cara de kit e custa pouco. Ela ainda tem poucas avaliações, mas a nota é boa.
 
 ### 7. Kit com 10 pincéis de maquiagem e nécessaire
 
-Dez pincéis e uma nécessaire para guardar tudo. Boa pedida para quem começa na maquiagem ou viaja bastante.
+Quem está começando na maquiagem ou viaja bastante costuma gostar de um kit de pincéis. Este traz dez peças e uma nécessaire portátil compacta para guardar tudo.
 
-Por esse preço, é um dos presentes que parecem maiores do que são.
+Os pincéis são de tamanhos variados, para base, pó e olhos. A nécessaire ajuda a manter tudo organizado na bolsa ou na mala.
+
+Pelo preço, é um presente que parece maior do que custa, porque tem muitas peças e vem em um estojo.
+
+Para amiga, irmã ou adolescente, é uma boa ideia. O kit tem poucas avaliações, então vale ler os comentários na página antes de comprar.
 
 ### 8. Kit Fiorucci com sabonete líquido e loção
 
-Sabonete líquido e loção hidratante em frascos de 200 ml. Um kit simples e cheiroso.
+Sabonete líquido e loção hidratante formam uma dupla que quase todo mundo usa. E quando vem em kit, vira presente.
 
-Funciona como lembrancinha para vizinha, professora e colega.
+Este kit da Fiorucci traz dois frascos de 200 ml: um sabonete líquido e uma loção. A fragrância é de maracujá, fresca e leve.
+
+É uma lembrança simples, cheirosa e fácil de entregar.
+
+Funciona como presente para vizinha, professora, colega de trabalho ou amiga em um amigo secreto de grupo grande. Se quiser, junte com um cartão escrito à mão. Pequenos detalhes fazem um presente barato parecer bem mais caro.
 
 ### 9. Diário do Peregrino para anotações
 
-Um diário com capa de imitação de couro para anotar memórias e acontecimentos do dia a dia.
+Um diário é um dos presentes mais íntimos que existem. Este é o Diário do Peregrino, com capa de imitação de couro, pensado para anotações e registros pessoais.
 
-Quem gosta de escrever e organizar os pensamentos vai usar o ano todo.
+Ele serve para escrever memórias, acontecimentos do dia a dia, planos e ideias. Também pode ser um caderno de gratidão ou de viagens.
+
+O visual com capa em estilo couro dá um ar clássico, bom para quem gosta de objetos com um toque mais tradicional.
+
+Combina com amiga, filho, sobrinho ou quem gosta de escrever. É um presente que a pessoa pode usar o ano todo, e que fica ainda mais bonito com uma dedicatória na primeira página.
 
 ### 10. Projetor astronauta galáxia com controle remoto
 
-Um astronauta que projeta estrelas e nebulosas no teto. Vem com controle remoto, e o efeito aparece melhor no quarto escuro.
+Se existe um presente barato que tem cara de brinquedo e de decoração ao mesmo tempo, é este.
 
-Agrada crianças e adultos que adoram o céu. É um dos presentes mais criativos desta lista de presentes baratos.
+O projetor tem formato de astronauta e projeta estrelas e nebulosas no teto e nas paredes. Vem com controle remoto, o que facilita trocar o efeito sem sair da cama.
+
+O efeito aparece melhor no escuro, então vale para o quarto, para a sala durante um filme ou para uma noite com os amigos.
+
+Agrada crianças, adolescentes e adultos que gostam de ver o céu estrelado. É uma das ideias mais criativas desta lista de presentes baratos e quase sempre arranca um sorriso de quem recebe.
 
 ### 11. Kit Granado com sabonetes em barra e líquido
 
-A Granado é uma marca que muita gente associa a presente. Este kit traz dois sabonetes em barra de 90 g e um sabonete líquido.
+A Granado é uma daquelas marcas que muita gente associa a presente. Tem tradição, embalagens bonitas e fragrâncias conhecidas.
 
-Cai bem para professor, vizinha, sogra e amigo secreto de qualquer grupo.
+Este kit traz dois sabonetes em barra de 90 g e um sabonete líquido, todos da linha Glicerina. Dá para usar no banho, na pia do banheiro ou ficar bonito como parte da decoração.
+
+Sabonete é um presente que quase nunca erra, desde que o perfume não seja muito marcante. Por isso, essa linha é uma escolha segura para quem você não conhece tão bem.
+
+Combina com professor, vizinha, sogra, colega de trabalho e amigo secreto de qualquer grupo.
 
 ### 12. Livro Hábitos Atômicos
 
-Um dos livros mais vendidos dos últimos anos, e com preço acessível. Ensina a criar bons hábitos com pequenas mudanças diárias.
+Se existe um livro que apareceu em muitas listas nos últimos anos, é este. Hábitos Atômicos, de James Clear, tem quase 30 mil avaliações na Amazon e nota 4,8.
 
-Para quem começa o ano com vontade de mudar, é um presente certeiro e barato.
+O livro mostra como pequenas mudanças diárias podem se transformar em grandes resultados. A linguagem é simples e os exemplos são fáceis de aplicar na rotina, o que ajuda quem não costuma ler muito.
+
+É um presente que combina com o começo de ano, quando as pessoas pensam em novos hábitos e novos planos.
+
+Para o amigo que vive dizendo que vai se organizar, para o colega que quer mudar de rotina ou para quem gosta de desenvolvimento pessoal, é um presente barato com muito valor.
 
 ### 13. Garrafa térmica Contigo Matterhorn 591 ml
 
-Uma garrafa de inox com parede dupla, que acompanha academia, trabalho e passeio. A Contigo é uma marca conhecida e o modelo tem milhares de avaliações positivas.
+Uma garrafa térmica é daquele tipo de presente que a pessoa usa sem pensar duas vezes. A Contigo Matterhorn é de inox com parede dupla e tem 591 ml.
 
-É prático, útil e cabe em qualquer orçamento de amigo secreto.
+A Contigo é uma marca conhecida de garrafas e copos térmicos, e este modelo tem mais de 15 mil avaliações na Amazon, com nota 4,7. Isso diz bastante sobre a aceitação do produto.
+
+Ela acompanha o dia a dia: academia, trabalho, escola, viagem e passeio. Cabe na mochila e na bolsa, e mantém a bebida na temperatura por mais tempo.
+
+Para um amigo secreto em que você não sabe do que a pessoa gosta, uma garrafa é uma saída segura e útil.
 
 ### 14. Porta-retrato Mart em MDF natural
 
-Um bom presente tem história, e foto emoldurada conta uma. Escolha uma imagem especial, imprima e entregue pronta no porta-retrato.
+Um bom presente barato pode estar nas lembranças. Um porta-retrato é simples, mas muda de valor quando você coloca uma foto especial dentro.
 
-É simples, bonito e mostra que você pensou em quem vai receber.
+Este modelo é de MDF natural, com um visual leve que combina com a decoração clara, com madeira ou com pouca cor. Cabe em estante, mesa ou cômoda.
+
+Se quiser caprichar, escolha uma foto de um momento marcante, imprima e entregue já emoldurada. A pessoa não vai olhar para o preço, e sim para a memória.
+
+Funciona bem para pai, mãe, avó, amiga e namorado. Ele tem poucas avaliações, mas a nota é alta entre quem comprou.
 
 ### 15. Chocolate branco Lindt Lindor, caixa de 100 g
 
-A bolinha Lindor derrete na boca e a Lindt tem cara de chocolate de presente. A caixa tem 100 g de chocolate branco com recheio cremoso.
+O Lindor é aquele bombom que derrete na boca, e a Lindt tem fama de chocolate de presente. Esta caixa tem 100 g de chocolate branco com recheio cremoso.
 
-Para quem gosta de doce, é um mimo certeiro.
+É uma opção boa para quem gosta de chocolate branco e de recheios mais cremosos.
+
+Pela marca e pela caixa, parece um presente de valor maior do que realmente custa.
+
+Para amiga, colega de trabalho, professora ou alguém da família, é uma lembrança simples e deliciosa. Vale conferir antes se a pessoa gosta de chocolate branco, porque ele costuma dividir opiniões.
 
 ### 16. Bombons Ferrero Collection com 7 unidades
 
-Quem não gosta de ganhar bombom? Esta caixinha traz sete unidades de sabores diferentes da Ferrero.
+Quem não gosta de ganhar bombom? A Ferrero Collection traz sete unidades de sabores diferentes em uma caixinha, perfeita para presentear.
 
-É pequena, bonita e resolve o presente de colega, vizinha e amigo secreto.
+A marca é uma das mais conhecidas quando o assunto é chocolate de presente, e a caixa é pequena, bonita e fácil de levar.
+
+É um mimo que resolve o amigo secreto, a lembrancinha do colega e a visita na casa de alguém.
+
+Também combina com outros itens da lista, como uma caneca ou um livro. Basta juntar os dois e o presente ganha cara de kit, sem pesar no bolso.
 
 ### 17. Copo térmico 1,18 L com canudo, tampa e alça
 
-O copo grande, com alça e canudo, virou febre. Este é de aço inoxidável, tem 1,18 litro e vem em rosa claro.
+O copo grande com alça e canudo virou febre, e dá para entender o motivo. Ele acompanha a pessoa o dia inteiro.
 
-Para quem vive com garrafinha na mão, é um presente barato e muito usado.
+Este modelo é de aço inoxidável, tem 1,18 litro, tampa, canudo e alça. A cor é rosa claro, bem delicada, o que o deixa com cara de presente para mulher.
+
+A capacidade grande ajuda quem quer beber mais água ao longo do dia, no trabalho, na academia ou no carro. Com mais de 4 mil avaliações e nota 4,8, ele mostra que tem muita gente satisfeita.
+
+Para amiga, irmã, colega e prima, é um presente prático que ainda está na moda.
 
 ### 18. Kit lip gloss, lip balm e lip oil
 
-Um kit de lábios com gloss, balm e um mini lip oil. É pequeno, colorido e vai bem na bolsa.
+Quem nunca perdeu um batom na bolsa? Um kit de lábios é um presente pequeno, bonito e que a maioria das pessoas gosta de ganhar.
 
-Agrada adolescente, amiga e colega que adora maquiagem.
+Este traz lip gloss, lip balm e um mini lip oil, tudo em embalagem rosa. Dá para usar o gloss quando quiser brilho, o balm para hidratar e o óleo para dar um acabamento mais bonito.
+
+Cabe na bolsa, na nécessaire ou até no bolso.
+
+É uma ótima pedida para adolescente, amiga, prima ou colega que adora maquiagem. Como o tom é pessoal, o kit funciona melhor para quem gosta de produtos mais coloridos e brilhantes.
 
 ### 19. Kit Eudora Instance Morango Irresistível
 
-Um kit da Eudora, marca que passa a imagem de presente de beleza. Traz dois itens com aroma de morango.
+Quando você quer um presente de beleza que não pareça comprado às pressas, uma marca conhecida ajuda. A Eudora tem esse apelo.
 
-É uma boa opção para amiga, prima ou colega.
+Este kit traz dois itens da linha Instance, em aroma de morango, na versão de Natal. É um cheirinho doce e gostoso, que agrada especialmente quem gosta de fragrâncias frutadas.
+
+Vem em embalagem de presente, o que economiza o trabalho de embrulhar.
+
+Combina com amiga, prima, colega de trabalho ou irmã. Como aroma é gosto pessoal, vale pensar se a pessoa costuma usar cheiros doces. O kit tem poucas avaliações ainda, mas a nota é alta.
 
 ## Presente barato de R$ 50 a R$ 100
 
@@ -136,93 +212,153 @@ Com um pouco mais de orçamento, entram marcas conhecidas, kits completos e pres
 
 ### 20. Porta-controle claquete Geguton
 
-Um porta-controle com visual de claquete de cinema e três compartimentos, que guarda até seis controles.
+Quem vive de filme e série sabe como é difícil achar o controle. Este porta-controle ajuda e ainda decora.
 
-Para quem vive de filme e série e vive procurando o controle, é presente útil e divertido.
+Ele tem formato de claquete de cinema, com três compartimentos para guardar até seis controles, de TV, ar-condicionado e outros aparelhos.
+
+O visual é descontraído e deixa a mesa da sala ou o criado-mudo com um toque cinematográfico. É preto e branco, então combina com bastante coisa.
+
+Para quem gosta de cinema, para o casal que vive de maratona e para quem acabou de montar a casa, é um presente útil, diferente e com bastante personalidade.
 
 ### 21. Perfume importado Brand Collection nº 093
 
-Perfume em frasco de 25 ml, fácil de levar na bolsa. A Brand Collection faz fragrâncias inspiradas em perfumes famosos, a preços mais baixos.
+Perfume é um dos presentes que mais agradam, mas costuma pesar no bolso. A Brand Collection faz fragrâncias inspiradas em perfumes famosos, em frascos de 25 ml, com preço mais baixo.
 
-Antes de comprar, tenha em mente o gosto de quem vai ganhar, porque cheiro é muito pessoal.
+O frasco pequeno cabe na bolsa, na nécessaire e na mochila, e é uma maneira de ganhar um perfume sem um grande investimento.
+
+É um presente para quem gosta de testar aromas diferentes ou para quem já usa uma fragrância parecida e quer ter outra opção.
+
+Como cheiro é muito pessoal, escolha para quem você conhece bem. O produto tem poucas avaliações, então confira os comentários na página.
 
 ### 22. Kit trio de argolas banhado a prata 925
 
-Três pares de argolas, para usar em dias diferentes ou dividir com a irmã. Têm zircônias e acabamento banhado a prata 925.
+Brinco é um daqueles presentes que quase toda mulher gosta de ganhar, e um kit com três pares dá a sensação de ganhar muito.
 
-Brinco é um presente querido, e o kit dá a sensação de ganhar bastante.
+Estas são argolas femininas banhadas a prata 925, com zircônias cravejadas. Os três pares têm tamanhos e estilos diferentes, o que permite combinar com looks variados.
+
+Servem para usar no trabalho, em uma festa ou em um passeio.
+
+Como são banhadas, pedem cuidado: evite molhar e guarde longe de perfume e creme. Para irmã, amiga, mãe ou namorada, é um presente com brilho e preço acessível. O kit tem poucas avaliações, mas a nota é boa.
 
 ### 23. Kit com 3 velas aromáticas Italian Gelato
 
-Três velas de 30 g, nos aromas limoncello cream, fragola sorbet e pistacchio dream, em embalagem de presente.
+Vela aromática é um dos presentes que mais agradam em dezembro. Deixa a casa cheirosa e cria um clima aconchegante.
 
-Já chega pronto para entregar. Combina com amiga, colega e sogra.
+Este kit da Idea Velas traz três velas de 30 g, cada uma com um aroma diferente: limoncello cream, fragola sorbet e pistacchio dream. Os nomes lembram sobremesas italianas.
+
+Já chega em embalagem de presente, o que ajuda quem está sem tempo para embrulhar.
+
+É uma boa opção para amiga, sogra, colega ou vizinha. O kit tem poucas avaliações, mas a nota é alta. Lembre-se de que o aroma é pessoal, então escolha para quem gosta de cheiros mais doces e frescos.
 
 ### 24. Pantufa feminina felpuda BEMMY
 
-Pantufa é daqueles presentes que ninguém compra para si e todo mundo adora ganhar. Esta é felpuda e macia.
+Pantufa é um daqueles presentes que quase ninguém compra para si, mas todo mundo gosta de ganhar. Em um fim de ano de dias mais calmos em casa, é uma ótima ideia.
 
-Combina com um chocolate e um bilhete, e vira um presente de Natal aconchegante.
+Este modelo é felpudo e macio, de uso doméstico, com aquele visual fofinho que deixa o pé quentinho.
+
+Funciona para mãe, avó, irmã, amiga ou namorada. É um presente de carinho, que a pessoa usa sempre que chega em casa.
+
+Um detalhe importante é conferir a numeração antes de comprar. Se estiver em dúvida, escolha o tamanho mais próximo do número que a pessoa calça, e deixe a nota de troca guardada.
 
 ### 25. Kit aromatizador elétrico com essências
 
-Um aparelho que espalha aroma pela casa, com essências incluídas. Deixa o ambiente cheiroso sem acender vela.
+Sabe aquela casa que sempre tem um cheirinho bom? Um aromatizador elétrico ajuda a criar essa sensação.
 
-Agrada quem gosta de casa perfumada, e a nota é boa entre quem comprou.
+Este kit vem com o aparelho e essências, então a pessoa já pode ligar e usar. Basta colocar na tomada e escolher o aroma. Serve para sala, quarto ou escritório.
+
+Com quase 800 avaliações e nota 4,7, ele é um dos itens mais bem avaliados da lista.
+
+É um presente para quem gosta de casa cheirosa, para quem acabou de se mudar ou para a anfitriã da ceia de Natal. Só vale lembrar que o aroma é gosto pessoal.
 
 ### 26. Kit com 6 máscaras faciais coreanas
 
-Seis máscaras de tecido para um skincare em casa. É um presente para quem gosta de se cuidar.
+Máscara facial é um daqueles mimos que dão vontade de usar na hora. Este kit traz seis unidades de máscara de tecido com ácido hialurônico, em estilo coreano.
 
-Dá para dividir um kit com a amiga em uma noite de cuidados.
+A ideia é simples: uma noite de cuidados em casa, com a pele hidratada e um tempinho de descanso.
+
+Funciona bem como presente para amiga, irmã, prima ou colega que gosta de skincare. Por serem seis, dá até para dividir com a pessoa e fazer uma noite de beleza juntas.
+
+O kit tem poucas avaliações ainda, então vale ler os comentários na página antes de comprar. Se a pessoa tem pele sensível, o ideal é conferir os ingredientes.
 
 ### 27. Kit Granado Pink Duo de hidratação
 
-Um kit de hidratação da Granado, em embalagem pequena e com ar de presente.
+Um kit de hidratação pequeno pode ser um presente delicado e que cabe na bolsa. O Pink Duo Essencial, da Granado, é isso.
 
-É uma lembrança delicada para mãe, tia e colega de trabalho.
+A marca é conhecida por embalagens bonitas e fragrâncias que lembram presente. Aqui você encontra uma dupla de produtos para cuidar da pele, em tamanhos compactos.
+
+Funciona como mimo para mãe, tia, sogra, amiga ou colega de trabalho.
+
+A embalagem é pequena, mas a Granado dá um ar de cuidado que muita gente aprecia. Se quiser caprichar, embrulhe junto com uma barrinha de chocolate. Por pouco mais, o presente ganha mais personalidade.
 
 ### 28. Massageador mãozinha com aquecimento
 
-Para quem passa o dia curvado no computador, um massageador é um alívio. Esse tem aquecimento infravermelho e recarrega por USB.
+Quem passa muito tempo no computador sabe como o pescoço reclama. Este massageador no formato de mãozinha é feito para esses momentos.
 
-Serve para pescoço, ombros e costas, e é um presente que cuida.
+Ele tem aquecimento infravermelho e recarrega por USB, então dá para usar sem fio. Serve para pescoço, ombros, costas e até pernas e pés.
+
+É portátil, fácil de guardar e bom para quem trabalha sentado, dirige muito ou vive com tensão nos ombros.
+
+Para pai, mãe, chefe, colega ou amigo que vive reclamando de dor, é um presente que cuida. Ele ainda tem poucas avaliações, mas a nota é alta entre quem já comprou.
 
 ### 29. Kit Spa para os Pés Granado Pink
 
-Um kit da Granado para um momento de descanso. É voltado aos pés, ótimo para quem passa o dia em pé.
+Se existe um presente que fala de descanso, é um kit de spa para os pés. E este, da Granado, é um dos mais bem avaliados da lista.
 
-Com mais de 500 avaliações e nota 4,9, é um dos presentes mais bem avaliados da lista.
+O Kit Spa para os Pés Granado Pink tem mais de 500 avaliações na Amazon e nota 4,9. Isso é raro em uma lista de presentes baratos.
+
+É um presente para quem passa o dia em pé, para quem gosta de cuidados em casa ou para quem merece um momento de pausa.
+
+Combina com mãe, sogra, tia, professora e amiga. A marca ajuda a passar a ideia de presente bem escolhido, e a embalagem é bonita para entregar sem muito trabalho.
 
 ### 30. Caixa de som Bluetooth i2GO Essential Sound Go
 
-Uma caixa de som Bluetooth de 10 W, resistente à água, e com mais de 11 mil avaliações. Boa para praia, piscina e churrasco.
+Uma caixa de som Bluetooth combina com churrasco, piscina, praia e viagem. Este modelo da i2GO é um dos mais comentados da lista.
 
-A nota fica entre as mais comentadas da lista.
+Ele tem 10 W RMS, é resistente à água e conecta por Bluetooth. Mais de 11 mil pessoas já avaliaram o produto na Amazon, e a nota é 4,5.
+
+É compacta, fácil de levar e boa para quem gosta de música em casa ou no quintal.
+
+Funciona para adolescente, pai, amigo e colega. Se a pessoa já tem uma caixa de som, talvez não seja a melhor escolha, mas para quem não tem é um presente bem útil e que sempre agrada.
 
 ### 31. Copo térmico Stanley Stacking 473 ml
 
-Stanley no nome, e por menos de R$ 90. O copo de 473 ml cabe no porta-copos do carro e mantém a bebida na temperatura.
+Quando a gente fala em copo térmico, Stanley é um nome que muita gente reconhece. E este modelo cabe no orçamento de um presente barato.
 
-É o presente barato que parece caro.
+O Stacking Black 2.0 tem 473 ml, é de inox e mantém a bebida na temperatura. O visual preto é sóbrio e combina com quem prefere um estilo mais discreto.
+
+Cabe no porta-copos do carro, na mochila e na mesa do escritório.
+
+Para quem acompanha o café, o chá ou a água o dia inteiro, é um presente que parece caro e agrada pela marca. Ele é um dos mais caros da lista, mas ainda fica abaixo de R$ 100.
 
 ### 32. Kit Natura Tododia Cereja e Avelã
 
-Hidratante grande e cinco sabonetes na mesma caixa. Natura tem cara de presente em qualquer roda.
+Natura é uma marca que muita gente associa a presente, e a linha Tododia é uma das mais conhecidas.
 
-O aroma é de cereja com avelã, doce e gostoso.
+Este kit traz um hidratante de 400 ml e uma caixa com cinco sabonetes, no aroma cereja e avelã. O cheiro é doce e gostoso, ótimo para quem gosta de fragrâncias mais cremosas.
+
+O tamanho do hidratante rende bastante, e os sabonetes completam o kit para o banho.
+
+Para mãe, sogra, amiga, tia ou colega, é um presente com cara de carinho. Como é um aroma mais doce, vale pensar se a pessoa gosta desse tipo de cheiro.
 
 ### 33. Kit para barba Human
 
-Para quem tem barba, um kit completo: shampoo 3 em 1, balm hidratante e óleo de barba.
+Presente masculino costuma ser um desafio. Se o homem da sua vida tem barba, este kit resolve.
 
-Quase uma rotina de barbearia em casa, por menos de R$ 100.
+O kit da Human traz shampoo 3 em 1, balm hidratante e óleo para barba. Com os três itens, ele já tem uma rotina de cuidados completa.
+
+Barba bem cuidada fica macia, sem coceira e com aparência mais arrumada. Ou seja, quem ganha o presente também ganha um visual melhor.
+
+Combina com pai, irmão, namorado, amigo ou colega de trabalho. Só vale para quem usa barba, claro. Se a pessoa nunca deixou crescer, é melhor escolher outro presente da lista.
 
 ### 34. Caixa de bombons Kopenhagen Degradê Duo
 
-Chocolate fino numa caixa que já chega com cara de presente. A Kopenhagen é referência em bombons.
+Se o tempo está curto, chocolate fino é uma saída elegante. A Kopenhagen é referência em chocolates no Brasil, e essa caixa tem cara de presente.
 
-Se faltar tempo, é a saída elegante para amiga, chefe e família.
+São 176 g de bombons no modelo Degradê Duo, em uma caixa bonita que dispensa embrulho caprichado.
+
+Funciona para amiga, chefe, professora, sogra e família. Quase todo mundo gosta de chocolate, e uma caixa de marca conhecida passa a ideia de cuidado.
+
+Como o chocolate é um doce, vale pensar se a pessoa tem alguma restrição alimentar antes de comprar.
 
 ## Qual presente barato combina com cada pessoa?
 

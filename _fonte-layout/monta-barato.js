@@ -51,7 +51,8 @@ B0HL254LZ3|luminaria-led-touch-usbc|Luminária de mesa LED touch recarregável|C
 B09JLJGDNH|kit-fiorucci-sabonete-locao|Kit Fiorucci com sabonete líquido e loção|Banho,Mimo|Dois produtos;Aroma de maracujá|Fragrância é gosto pessoal|Kit Fiorucci com sabonete líquido e loção de 200 ml|Sabonete líquido e loção hidratante em frascos de 200 ml. Um kit simples e cheiroso.¶Funciona como lembrancinha para vizinha, professora e colega.
 6580921609|biblioteca-estoica|Biblioteca Estoica: Grandes Mestres, volume I|Livro,Filosofia|Box com 4 livros;Mais de 7 mil avaliações|Preço promocional pode mudar|Box Biblioteca Estoica Grandes Mestres volume I com quatro livros|Um box com quatro livros de filosofia estoica, com mais de 7 mil avaliações. O preço está em oferta no dia da conferência.¶Para quem gosta de ler e de pensar, é um presente com aparência de caro.
 6553503567|diario-do-peregrino|Diário do Peregrino para anotações|Livro,Diário|Capa de imitação de couro;Para registros pessoais|Cada um escreve do seu jeito|Diário do Peregrino com capa de imitação de couro para anotações e registros pessoais|Um diário com capa de imitação de couro para anotar memórias e acontecimentos do dia a dia.¶Quem gosta de escrever e organizar os pensamentos vai usar o ano todo.`.split('\n').map(l => l.split('|'));
-const T = [...T0.filter(t => !SAI.has(t[0])), ...NOVOS];
+const TX = require('./textos-barato.js');
+const T = [...T0.filter(t => !SAI.has(t[0])), ...NOVOS].map(t => { if (!TX[t[0]]) throw new Error('sem texto ' + t[0]); t[7] = TX[t[0]]; return t; });
 if (T.length !== 34) throw new Error('contagem ' + T.length);
 const num = s => +String(s).replace(/[^\d,]/g, '').replace(',', '.');
 const PRECO = { '8550807567': 40.47, '6580921609': 30.98, '6553503567': 36.98 };
