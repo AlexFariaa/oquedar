@@ -1,0 +1,357 @@
+{
+ "data": "2026-12-09",
+ "loja": "Amazon",
+ "itens": [
+  {
+   "asin": "B0FN6T17M2",
+   "n": "Bolsa pequena Romantic Crown",
+   "p": 66,
+   "r": "4,8",
+   "v": 250,
+   "u": "https://www.amazon.com.br/dp/B0FN6T17M2",
+   "i": "https://m.media-amazon.com/images/I/61lpail3s8L._AC_UL320_.jpg"
+  },
+  {
+   "asin": "B084KSH5PR",
+   "n": "Kit bolsa sacola + necessaire Willibags",
+   "p": 46,
+   "r": "4,5",
+   "v": 4188,
+   "u": "https://www.amazon.com.br/dp/B084KSH5PR",
+   "i": "https://m.media-amazon.com/images/I/61HC0fdkOYL._AC_UL320_.jpg"
+  },
+  {
+   "asin": "B0CX272JR3",
+   "n": "Necessaire Océane",
+   "p": 61,
+   "r": "4,7",
+   "v": 155,
+   "u": "https://www.amazon.com.br/dp/B0CX272JR3",
+   "i": "https://m.media-amazon.com/images/I/31bucS3ZRIL._AC_UL320_.jpg"
+  },
+  {
+   "asin": "B0C9CBKYMR",
+   "n": "Caixa de joias Songmics",
+   "p": 35,
+   "r": "4,6",
+   "v": 1542,
+   "u": "https://www.amazon.com.br/dp/B0C9CBKYMR",
+   "i": "https://m.media-amazon.com/images/I/71ZggZXj1hL._AC_UL320_.jpg"
+  },
+  {
+   "asin": "B0F66M8RTM",
+   "n": "Brincos Lomiss",
+   "p": 32,
+   "r": "4,7",
+   "v": 123,
+   "u": "https://www.amazon.com.br/dp/B0F66M8RTM",
+   "i": "https://m.media-amazon.com/images/I/51cwPqE8TaL._AC_UL320_.jpg"
+  },
+  {
+   "asin": "B0DG4RF38Q",
+   "n": "Brincos Santo Estillo semijoias",
+   "p": 40,
+   "r": "4,6",
+   "v": 64,
+   "u": "https://www.amazon.com.br/dp/B0DG4RF38Q",
+   "i": "https://m.media-amazon.com/images/I/617qcDE82fL._AC_UL320_.jpg"
+  },
+  {
+   "asin": "B0BPYQC7BR",
+   "n": "Garrafa térmica LYOR rosa 650 ml",
+   "p": 50,
+   "r": "4,5",
+   "v": 2518,
+   "u": "https://www.amazon.com.br/dp/B0BPYQC7BR",
+   "i": "https://m.media-amazon.com/images/I/51zxWf3ez2L._AC_UL320_.jpg"
+  },
+  {
+   "asin": "B0BPMQKXQB",
+   "n": "Garrafa térmica Wolff branca 500 ml",
+   "p": 34,
+   "r": "4,6",
+   "v": 1028,
+   "u": "https://www.amazon.com.br/dp/B0BPMQKXQB",
+   "i": "https://m.media-amazon.com/images/I/41fZp4ScmBL._AC_UL320_.jpg"
+  },
+  {
+   "asin": "B0D7K1ZRJB",
+   "n": "Kit skincare vitamina C",
+   "p": 55,
+   "r": "4,6",
+   "v": 233,
+   "u": "https://www.amazon.com.br/dp/B0D7K1ZRJB",
+   "i": "https://m.media-amazon.com/images/I/71uKam+wqZL._AC_UL320_.jpg"
+  },
+  {
+   "asin": "B0F8D7PCJY",
+   "n": "Kit skincare rosa mosqueta",
+   "p": 53,
+   "r": "4,7",
+   "v": 101,
+   "u": "https://www.amazon.com.br/dp/B0F8D7PCJY",
+   "i": "https://m.media-amazon.com/images/I/61WOu0boR6L._AC_UL320_.jpg"
+  },
+  {
+   "asin": "B0HK25XMBR",
+   "n": "Kit hidratação corporal inverno",
+   "p": 83,
+   "r": "4,7",
+   "v": 32,
+   "u": "https://www.amazon.com.br/dp/B0HK25XMBR",
+   "i": "https://m.media-amazon.com/images/I/51Spo5Q3K4L._AC_UL320_.jpg"
+  },
+  {
+   "asin": "B07X1TPTHL",
+   "n": "Kit 5 bombas de banho Labotrat",
+   "p": 36,
+   "r": "4,8",
+   "v": 31,
+   "u": "https://www.amazon.com.br/dp/B07X1TPTHL",
+   "i": "https://m.media-amazon.com/images/I/51QOP8esPJL._AC_UL320_.jpg"
+  },
+  {
+   "asin": "B0DYL3JXQY",
+   "n": "Kit 2 velas aromáticas vanilla e lavanda",
+   "p": 58,
+   "r": "4,7",
+   "v": 109,
+   "u": "https://www.amazon.com.br/dp/B0DYL3JXQY",
+   "i": "https://m.media-amazon.com/images/I/611URMDLy+L._AC_UL320_.jpg"
+  },
+  {
+   "asin": "B0BHRN1LXD",
+   "n": "Vela aromática Minerva baunilha",
+   "p": 66,
+   "r": "4,4",
+   "v": 200,
+   "u": "https://www.amazon.com.br/dp/B0BHRN1LXD",
+   "i": "https://m.media-amazon.com/images/I/61MpscHnL0L._AC_UL320_.jpg"
+  },
+  {
+   "asin": "B00OWU2WQO",
+   "n": "Perfume La Rive Cuté Woman 100 ml",
+   "p": 60,
+   "r": "4,5",
+   "v": 1359,
+   "u": "https://www.amazon.com.br/dp/B00OWU2WQO",
+   "i": "https://m.media-amazon.com/images/I/51ivfVceY0L._AC_UL320_.jpg"
+  },
+  {
+   "asin": "B0CBQP363Z",
+   "n": "Perfume La Rive Her Choice 100 ml",
+   "p": 59,
+   "r": "4,6",
+   "v": 690,
+   "u": "https://www.amazon.com.br/dp/B0CBQP363Z",
+   "i": "https://m.media-amazon.com/images/I/61rH5jw9HBL._AC_UL320_.jpg"
+  },
+  {
+   "asin": "B07SSMCRCM",
+   "n": "Colônia Granado Terrapeutics mandarina e sândalo",
+   "p": 62,
+   "r": "4,7",
+   "v": 930,
+   "u": "https://www.amazon.com.br/dp/B07SSMCRCM",
+   "i": "https://m.media-amazon.com/images/I/410jc4jTeBL._AC_UL320_.jpg"
+  },
+  {
+   "asin": "B071VCX893",
+   "n": "Perfume Gabriela Sabatini 60 ml",
+   "p": 75,
+   "r": "4,6",
+   "v": 8647,
+   "u": "https://www.amazon.com.br/dp/B071VCX893",
+   "i": "https://m.media-amazon.com/images/I/51UZdhsKyXL._AC_UL320_.jpg"
+  },
+  {
+   "asin": "B07BLYX4S6",
+   "n": "Pijama de cetim Lavenderi",
+   "p": 70,
+   "r": "4,4",
+   "v": 3677,
+   "u": "https://www.amazon.com.br/dp/B07BLYX4S6",
+   "i": "https://m.media-amazon.com/images/I/71sdOKnLz4L._AC_UL320_.jpg"
+  },
+  {
+   "asin": "B0D9QTXVN5",
+   "n": "Pijama NY Threads",
+   "p": 79,
+   "r": "4,6",
+   "v": 536,
+   "u": "https://www.amazon.com.br/dp/B0D9QTXVN5",
+   "i": "https://m.media-amazon.com/images/I/61jXniTPdFL._AC_UL320_.jpg"
+  },
+  {
+   "asin": "B098N7JNRD",
+   "n": "Robe feminino Dakota",
+   "p": 45,
+   "r": "4,5",
+   "v": 136,
+   "u": "https://www.amazon.com.br/dp/B098N7JNRD",
+   "i": "https://m.media-amazon.com/images/I/81UAvVrGcJL._AC_UL320_.jpg"
+  },
+  {
+   "asin": "B0BRSP1LY2",
+   "n": "Lenço de seda Bestshe",
+   "p": 81,
+   "r": "4,7",
+   "v": 628,
+   "u": "https://www.amazon.com.br/dp/B0BRSP1LY2",
+   "i": "https://m.media-amazon.com/images/I/718zKg41B3L._AC_UL320_.jpg"
+  },
+  {
+   "asin": "B0D8ZXDG89",
+   "n": "Espelho de maquiagem com luz de LED",
+   "p": 35,
+   "r": "4,7",
+   "v": 33,
+   "u": "https://www.amazon.com.br/dp/B0D8ZXDG89",
+   "i": "https://m.media-amazon.com/images/I/41B4Ieb6ZVL._AC_UL320_.jpg"
+  },
+  {
+   "asin": "B0DBHTP4NM",
+   "n": "Fone Xiaomi Redmi Buds 6 Play",
+   "p": 88,
+   "r": "4,6",
+   "v": 4091,
+   "u": "https://www.amazon.com.br/dp/B0DBHTP4NM",
+   "i": "https://m.media-amazon.com/images/I/51uvnyZHbyL._AC_UL320_.jpg"
+  },
+  {
+   "asin": "B01DVTFRTA",
+   "n": "Relógio feminino Nine West",
+   "p": 72,
+   "r": "4,5",
+   "v": 3645,
+   "u": "https://www.amazon.com.br/dp/B01DVTFRTA",
+   "i": "https://m.media-amazon.com/images/I/71DYOzyylrL._AC_UL320_.jpg"
+  },
+  {
+   "asin": "B0FN43VPDX",
+   "n": "Diário de viagem vintage em couro PU A6",
+   "p": 75,
+   "r": "4,8",
+   "v": 194,
+   "u": "https://www.amazon.com.br/dp/B0FN43VPDX",
+   "i": "https://m.media-amazon.com/images/I/61KRLxKKxcL._AC_SX425_.jpg"
+  },
+  {
+   "asin": "B07FFKS5KH",
+   "n": "Kit banho diário chá branco e gengibre",
+   "p": 79,
+   "r": "4,9",
+   "v": 637,
+   "u": "https://www.amazon.com.br/dp/B07FFKS5KH",
+   "i": "https://m.media-amazon.com/images/I/91v6n9aKYGL._AC_SL1500_.jpg"
+  },
+  {
+   "asin": "B08DS5873T",
+   "n": "Bolsa Lorena Willibags com alça removível",
+   "p": 69,
+   "r": "4,3",
+   "v": 1076,
+   "u": "https://www.amazon.com.br/dp/B08DS5873T",
+   "i": "https://m.media-amazon.com/images/I/61b-ABalFmL._AC_SL1080_.jpg"
+  },
+  {
+   "asin": "B0HC32R94X",
+   "n": "Bolsa tote puffer com alça transversal",
+   "p": 90,
+   "r": "4,7",
+   "v": 20,
+   "u": "https://www.amazon.com.br/dp/B0HC32R94X",
+   "i": "https://m.media-amazon.com/images/I/51Wxb4YaT9L._AC_SL1000_.jpg"
+  },
+  {
+   "asin": "B0BRR5LRT3",
+   "n": "Bolsa de cosméticos Eachy",
+   "p": 24,
+   "r": "4,0",
+   "v": 11807,
+   "u": "https://www.amazon.com.br/dp/B0BRR5LRT3",
+   "i": "https://m.media-amazon.com/images/I/61YDbb2+6mL._AC_SL1500_.jpg"
+  },
+  {
+   "asin": "B0F6NVZVZZ",
+   "n": "Organizador de maquiagem com 2 gavetas",
+   "p": 47,
+   "r": "4,5",
+   "v": 108,
+   "u": "https://www.amazon.com.br/dp/B0F6NVZVZZ",
+   "i": "https://m.media-amazon.com/images/I/715YxAfltyL._AC_SL1500_.jpg"
+  },
+  {
+   "asin": "B08KFQBGKB",
+   "n": "Difusor de varetas Giorno flor de laranjeira",
+   "p": 45,
+   "r": "4,6",
+   "v": 338,
+   "u": "https://www.amazon.com.br/dp/B08KFQBGKB",
+   "i": "https://m.media-amazon.com/images/I/81lDbKKMkjL._AC_SL1500_.jpg"
+  },
+  {
+   "asin": "B0HJ8YDNHS",
+   "n": "Umidificador e difusor de aromas 700 ml",
+   "p": 58,
+   "r": "4,8",
+   "v": 22,
+   "u": "https://www.amazon.com.br/dp/B0HJ8YDNHS",
+   "i": "https://m.media-amazon.com/images/I/61-V2TPo8AL._AC_SL1254_.jpg"
+  },
+  {
+   "asin": "B0HFTLDYBJ",
+   "n": "Planner diário de leitura Corte de Espinhos e Rosas",
+   "p": 54,
+   "r": "4,8",
+   "v": 10,
+   "u": "https://www.amazon.com.br/dp/B0HFTLDYBJ",
+   "i": "https://m.media-amazon.com/images/I/61tHQkej9TL._AC_SL1000_.jpg"
+  },
+  {
+   "asin": "B0F4Q2QQLL",
+   "n": "Vela aromática Spa Day Idea Velas 210 g",
+   "p": 85,
+   "r": "4,4",
+   "v": 19,
+   "u": "https://www.amazon.com.br/dp/B0F4Q2QQLL",
+   "i": "https://m.media-amazon.com/images/I/41PBejFgr+L._AC_SL1030_.jpg"
+  },
+  {
+   "asin": "B0FVYG87GG",
+   "n": "Kit spa faixa, prendedor e pulseiras para skincare",
+   "p": 90,
+   "r": "5,0",
+   "v": 9,
+   "u": "https://www.amazon.com.br/dp/B0FVYG87GG",
+   "i": "https://m.media-amazon.com/images/I/71MGAwLcN0L._AC_SL1254_.jpg"
+  },
+  {
+   "asin": "B0GX7KDVMD",
+   "n": "Kit massageador facial LED com gua sha",
+   "p": 67,
+   "r": "4,4",
+   "v": 25,
+   "u": "https://www.amazon.com.br/dp/B0GX7KDVMD",
+   "i": "https://m.media-amazon.com/images/I/71ZmdRbOSyL._AC_SL1500_.jpg"
+  },
+  {
+   "asin": "B0HPY4WQSR",
+   "n": "Kit 2 canecas de vidro com rosa 3D",
+   "p": 66,
+   "r": "sem nota",
+   "v": 0,
+   "u": "https://www.amazon.com.br/dp/B0HPY4WQSR",
+   "i": "https://m.media-amazon.com/images/I/61pVguExmpL._AC_SL1500_.jpg"
+  },
+  {
+   "asin": "B098ZK78ZX",
+   "n": "Caneca térmica Contigo Street Rose 414 ml",
+   "p": 56,
+   "r": "4,5",
+   "v": 729,
+   "u": "https://www.amazon.com.br/dp/B098ZK78ZX",
+   "i": "https://m.media-amazon.com/images/I/412p5I+pHWL._AC_SL1000_.jpg"
+  }
+ ]
+}

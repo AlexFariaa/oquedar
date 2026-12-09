@@ -1,0 +1,1149 @@
+{
+  "slug": "presente-para-mulheres",
+  "status": "rascunho",
+  "data": "2026-12-15",
+  "publicar": "2026-12-15T07:00:00-03:00",
+  "titulo": "Presente para mulheres: 39 ideias até R$ 100 para o Natal",
+  "titleTagCompleto": "Presente para mulheres: 39 ideias até R$ 100 para o Natal",
+  "desc": "Presente para mulheres até R$ 100: 39 ideias de última hora para o Natal, de skincare e perfumes a bolsas, joias, pijamas e itens para a casa.",
+  "palavraChave": "presente para mulheres",
+  "categorias": [
+    "genero",
+    "preco",
+    "ocasiao"
+  ],
+  "cat": "Gênero",
+  "trilha": "genero",
+  "trilhaAtual": "Mulheres",
+  "cor": "rosa",
+  "pre": "mul-",
+  "capa": {
+    "src": "imagens/capa-presente-para-mulheres.webp",
+    "alt": "Mulher sorridente abrindo um presente, ideias de presente para mulheres até R$ 100",
+    "largura": 1400,
+    "altura": 933,
+    "credito": "Magnific"
+  },
+  "cartao": {
+    "src": "imagens/capa-presente-para-mulheres.webp",
+    "alt": "Mulher sorridente abrindo um presente, ideias de presente para mulheres até R$ 100",
+    "largura": 1400,
+    "altura": 933,
+    "credito": "Magnific"
+  },
+  "fatos": [
+    [
+      "39 ideias",
+      "de presente para mulheres até R$ 100"
+    ],
+    [
+      "2 faixas de preço",
+      "até R$ 60 e de R$ 60 a R$ 100"
+    ],
+    [
+      "Preços da Amazon",
+      "conferidos em 09/12/2026"
+    ]
+  ],
+  "pouco": [
+    [
+      32,
+      "Melhor no geral",
+      "Kit pronto em caixa de madeira, com nota 4,9."
+    ],
+    [
+      3,
+      "Melhor custo",
+      "Garrafa térmica bonita e útil por menos de R$ 35."
+    ],
+    [
+      23,
+      "Mais criativo",
+      "Canecas de vidro com uma rosa dentro."
+    ]
+  ],
+  "posNemTodo": null,
+  "marcas": [
+    "Mulher percebe quando alguém pensou nela",
+    "um bilhete escrito à mão"
+  ],
+  "links": [
+    [
+      "presente barato",
+      "presente-barato.html"
+    ],
+    [
+      "presente para esposa",
+      "presente-para-esposa.html"
+    ],
+    [
+      "presente de Natal para amiga",
+      "presente-de-natal-para-amiga.html"
+    ],
+    [
+      "sugestão de presente de Natal por faixa de preço",
+      "sugestao-de-presente-de-natal.html"
+    ],
+    [
+      "presente para chefe",
+      "presente-para-chefe.html"
+    ],
+    [
+      "presente para professor",
+      "presente-para-professor.html"
+    ]
+  ],
+  "produtos": [
+    {
+      "nome": "Bolsa de cosméticos Eachy",
+      "img": "imagens/posts/presente-para-mulheres/eachy-bolsa-cosmeticos.webp",
+      "alt": "Bolsa de cosméticos Eachy para maquiagem",
+      "cheia": false,
+      "cor": "pessego",
+      "perfil": [
+        "Maquiagem",
+        "Dia a dia"
+      ],
+      "pros": [
+        "Cabe a maquiagem toda",
+        "Uso diário"
+      ],
+      "contras": [
+        "Nota 4,0, mais baixa que a média"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0BRR5LRT3?tag=oquedar09-20",
+          "preco": 24.4,
+          "verificado": "2026-12-09",
+          "nota": 4,
+          "avaliacoes": 11807
+        }
+      }
+    },
+    {
+      "nome": "Brincos de estrela com zircônia Lomiss",
+      "img": "imagens/posts/presente-para-mulheres/lomiss-brinco-estrela-zirconia.webp",
+      "alt": "Brincos femininos de estrela com zircônia em aço cirúrgico da Lomiss",
+      "cheia": false,
+      "cor": "lavanda",
+      "perfil": [
+        "Joia",
+        "Acessório"
+      ],
+      "pros": [
+        "Aço cirúrgico",
+        "Desenho delicado"
+      ],
+      "contras": [
+        "Peça pequena e discreta"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0F66M8RTM?tag=oquedar09-20",
+          "preco": 32,
+          "verificado": "2026-12-09",
+          "nota": 4.7,
+          "avaliacoes": 123
+        }
+      }
+    },
+    {
+      "nome": "Garrafa térmica Wolff branca 500 ml",
+      "img": "imagens/posts/presente-para-mulheres/wolff-garrafa-termica-branca-500ml.webp",
+      "alt": "Garrafa térmica Wolff de aço inox branca com parede dupla de 500 ml, presente para mulheres",
+      "cheia": false,
+      "cor": "rosa",
+      "perfil": [
+        "Rotina",
+        "Hidratação"
+      ],
+      "pros": [
+        "Aço inox de parede dupla",
+        "Visual minimalista"
+      ],
+      "contras": [
+        "Menor que a versão de 650 ml"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0BPMQKXQB?tag=oquedar09-20",
+          "preco": 34.9,
+          "verificado": "2026-12-09",
+          "nota": 4.6,
+          "avaliacoes": 1028
+        }
+      }
+    },
+    {
+      "nome": "Espelho de maquiagem com LED touch",
+      "img": "imagens/posts/presente-para-mulheres/espelho-maquiagem-led-touch.webp",
+      "alt": "Espelho de maquiagem de mesa com borda de LED touch e recarga USB",
+      "cheia": false,
+      "cor": "pessego",
+      "perfil": [
+        "Maquiagem",
+        "Skincare"
+      ],
+      "pros": [
+        "Luz ajustável",
+        "Recarga por USB"
+      ],
+      "contras": [
+        "Poucas avaliações ainda"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0D8ZXDG89?tag=oquedar09-20",
+          "preco": 35.25,
+          "verificado": "2026-12-09",
+          "nota": 4.7,
+          "avaliacoes": 33
+        }
+      }
+    },
+    {
+      "nome": "Caixa de joias Songmics compacta",
+      "img": "imagens/posts/presente-para-mulheres/songmics-caixa-joias-viagem.webp",
+      "alt": "Caixa de joias Songmics de duas camadas, compacta para viagem",
+      "cheia": false,
+      "cor": "lavanda",
+      "perfil": [
+        "Joias",
+        "Organização"
+      ],
+      "pros": [
+        "Duas camadas",
+        "Cabe na bolsa"
+      ],
+      "contras": [
+        "Cabe poucas peças grandes"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0C9CBKYMR?tag=oquedar09-20",
+          "preco": 35.96,
+          "verificado": "2026-12-09",
+          "nota": 4.6,
+          "avaliacoes": 1542
+        }
+      }
+    },
+    {
+      "nome": "Kit de bombas de banho Labotrat",
+      "img": "imagens/posts/presente-para-mulheres/labotrat-bombas-banho-lua.webp",
+      "alt": "Kit de cinco bombas de banho Labotrat para banho de lua",
+      "cheia": false,
+      "cor": "rosa",
+      "perfil": [
+        "Banho",
+        "Descanso"
+      ],
+      "pros": [
+        "Cinco peças",
+        "Tamanho de viagem"
+      ],
+      "contras": [
+        "Poucas avaliações ainda"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B07X1TPTHL?tag=oquedar09-20",
+          "preco": 36.51,
+          "verificado": "2026-12-09",
+          "nota": 4.8,
+          "avaliacoes": 31
+        }
+      }
+    },
+    {
+      "nome": "Argolas de aço inoxidável Santo Estillo",
+      "img": "imagens/posts/presente-para-mulheres/santo-estillo-argolas-aco.webp",
+      "alt": "Conjunto de argolas de aço inoxidável antialérgico Santo Estillo para primeiro e segundo furo",
+      "cheia": false,
+      "cor": "pessego",
+      "perfil": [
+        "Joia",
+        "Antialérgico"
+      ],
+      "pros": [
+        "Primeiro e segundo furo",
+        "Antialérgico"
+      ],
+      "contras": [
+        "Confira o diâmetro das argolas"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0DG4RF38Q?tag=oquedar09-20",
+          "preco": 40.75,
+          "verificado": "2026-12-09",
+          "nota": 4.6,
+          "avaliacoes": 64
+        }
+      }
+    },
+    {
+      "nome": "Robe de microfibra com renda Dakota",
+      "img": "imagens/posts/presente-para-mulheres/dakota-robe-microfibra-renda.webp",
+      "alt": "Robe feminino de microfibra com detalhe de renda Dakota, presente para ela",
+      "cheia": false,
+      "cor": "lavanda",
+      "perfil": [
+        "Conforto",
+        "Casa"
+      ],
+      "pros": [
+        "Microfibra leve",
+        "Detalhe de renda"
+      ],
+      "contras": [
+        "Confira a tabela de tamanhos"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B098N7JNRD?tag=oquedar09-20",
+          "preco": 45.5,
+          "verificado": "2026-12-09",
+          "nota": 4.5,
+          "avaliacoes": 136
+        }
+      }
+    },
+    {
+      "nome": "Difusor de varetas Giorno flor de laranjeira",
+      "img": "imagens/posts/presente-para-mulheres/giorno-difusor-flor-de-laranjeira.webp",
+      "alt": "Difusor de ambiente de varetas Giorno Casa com fragrância flor de laranjeira de 150 ml",
+      "cheia": false,
+      "cor": "rosa",
+      "perfil": [
+        "Casa",
+        "Aromas"
+      ],
+      "pros": [
+        "150 ml",
+        "Sem tomada nem fogo"
+      ],
+      "contras": [
+        "Fragrância é gosto pessoal"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B08KFQBGKB?tag=oquedar09-20",
+          "preco": 45.55,
+          "verificado": "2026-12-09",
+          "nota": 4.6,
+          "avaliacoes": 338
+        }
+      }
+    },
+    {
+      "nome": "Kit bolsa sacola e necessaire Willibags",
+      "img": "imagens/posts/presente-para-mulheres/willibags-kit-bolsa-necessaire.webp",
+      "alt": "Kit bolsa feminina tipo sacola com necessaire Willibags, presente barato para mulheres",
+      "cheia": false,
+      "cor": "pessego",
+      "perfil": [
+        "Bolsa",
+        "Dia a dia"
+      ],
+      "pros": [
+        "Bolsa e necessaire juntas",
+        "Mais de 4 mil avaliações"
+      ],
+      "contras": [
+        "Visual simples"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B084KSH5PR?tag=oquedar09-20",
+          "preco": 46.53,
+          "verificado": "2026-12-09",
+          "nota": 4.5,
+          "avaliacoes": 4188
+        }
+      }
+    },
+    {
+      "nome": "Organizador de maquiagem com 2 gavetas",
+      "img": "imagens/posts/presente-para-mulheres/organizador-maquiagem-2-gavetas.webp",
+      "alt": "Organizador de maquiagem e joias com duas gavetas e sete divisórias",
+      "cheia": false,
+      "cor": "lavanda",
+      "perfil": [
+        "Organização",
+        "Penteadeira"
+      ],
+      "pros": [
+        "Duas gavetas fundas",
+        "Sete divisórias"
+      ],
+      "contras": [
+        "Pode ficar grande em penteadeira pequena"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0F6NVZVZZ?tag=oquedar09-20",
+          "preco": 47.4,
+          "verificado": "2026-12-09",
+          "nota": 4.5,
+          "avaliacoes": 108
+        }
+      }
+    },
+    {
+      "nome": "Garrafa térmica LYOR Explorer rosa 650 ml",
+      "img": "imagens/posts/presente-para-mulheres/lyor-garrafa-termica-explorer-rosa.webp",
+      "alt": "Garrafa térmica de aço inox LYOR Explorer rosa de 650 ml",
+      "cheia": false,
+      "cor": "rosa",
+      "perfil": [
+        "Rotina",
+        "Hidratação"
+      ],
+      "pros": [
+        "Gelada por até 24 horas",
+        "Mais de 2.500 avaliações"
+      ],
+      "contras": [
+        "Grande para bolsas pequenas"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0BPYQC7BR?tag=oquedar09-20",
+          "preco": 50.69,
+          "verificado": "2026-12-09",
+          "nota": 4.5,
+          "avaliacoes": 2518
+        }
+      }
+    },
+    {
+      "nome": "Kit skincare rosa mosqueta com 4 itens",
+      "img": "imagens/posts/presente-para-mulheres/kit-skincare-rosa-mosqueta.webp",
+      "alt": "Kit skincare com sabonete, esfoliante, gel hidratante e sérum de rosa mosqueta",
+      "cheia": false,
+      "cor": "pessego",
+      "perfil": [
+        "Skincare",
+        "Mimo"
+      ],
+      "pros": [
+        "Quatro itens, 330 ml",
+        "Para pele seca e sensível"
+      ],
+      "contras": [
+        "Cada pele reage de um jeito"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0F8D7PCJY?tag=oquedar09-20",
+          "preco": 53.69,
+          "verificado": "2026-12-09",
+          "nota": 4.7,
+          "avaliacoes": 101
+        }
+      }
+    },
+    {
+      "nome": "Planner diário de leitura Corte de Espinhos e Rosas",
+      "img": "imagens/posts/presente-para-mulheres/planner-diario-leitura-acotar.webp",
+      "alt": "Planner diário de leitura Corte de Espinhos e Rosas com capa dura e marcador magnético",
+      "cheia": false,
+      "cor": "lavanda",
+      "perfil": [
+        "Livro",
+        "Leitura"
+      ],
+      "pros": [
+        "Capa dura",
+        "Marcador magnético"
+      ],
+      "contras": [
+        "Poucas avaliações ainda"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0HFTLDYBJ?tag=oquedar09-20",
+          "preco": 54.14,
+          "verificado": "2026-12-09",
+          "nota": 4.8,
+          "avaliacoes": 10
+        }
+      }
+    },
+    {
+      "nome": "Kit skincare vitamina C com 4 itens",
+      "img": "imagens/posts/presente-para-mulheres/kit-skincare-vitamina-c.webp",
+      "alt": "Kit skincare de vitamina C com sabonete, esfoliante, gel hidratante e sérum clareador",
+      "cheia": false,
+      "cor": "rosa",
+      "perfil": [
+        "Skincare",
+        "Mimo"
+      ],
+      "pros": [
+        "Rotina completa",
+        "Todos os tipos de pele"
+      ],
+      "contras": [
+        "Cada pele reage de um jeito"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0D7K1ZRJB?tag=oquedar09-20",
+          "preco": 55,
+          "verificado": "2026-12-09",
+          "nota": 4.6,
+          "avaliacoes": 233
+        }
+      }
+    },
+    {
+      "nome": "Caneca térmica Contigo Street Rose 414 ml",
+      "img": "imagens/posts/presente-para-mulheres/contigo-caneca-termica-street-rose.webp",
+      "alt": "Caneca térmica de aço inox Contigo Street Rose de 414 ml",
+      "cheia": false,
+      "cor": "pessego",
+      "perfil": [
+        "Rotina",
+        "Marca"
+      ],
+      "pros": [
+        "Isolamento a vácuo",
+        "Cor rosé"
+      ],
+      "contras": [
+        "Já aparece em outro post do site"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B098ZK78ZX?tag=oquedar09-20",
+          "preco": 56.98,
+          "verificado": "2026-12-09",
+          "nota": 4.5,
+          "avaliacoes": 729
+        }
+      }
+    },
+    {
+      "nome": "Umidificador e difusor de aromas 700 ml",
+      "img": "imagens/posts/presente-para-mulheres/umidificador-difusor-700ml.webp",
+      "alt": "Umidificador de ar e difusor de aromas ultrassônico de 700 ml com LED",
+      "cheia": false,
+      "cor": "lavanda",
+      "perfil": [
+        "Casa",
+        "Bem-estar"
+      ],
+      "pros": [
+        "LED em 7 cores",
+        "Bivolt"
+      ],
+      "contras": [
+        "Poucas avaliações ainda"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0HJ8YDNHS?tag=oquedar09-20",
+          "preco": 58.8,
+          "verificado": "2026-12-09",
+          "nota": 4.8,
+          "avaliacoes": 22
+        }
+      }
+    },
+    {
+      "nome": "Kit com 2 velas aromáticas vanilla e lavanda",
+      "img": "imagens/posts/presente-para-mulheres/kit-2-velas-vanilla-lavanda.webp",
+      "alt": "Kit com duas velas aromáticas de vanilla e lavanda de 100 g",
+      "cheia": false,
+      "cor": "rosa",
+      "perfil": [
+        "Vela",
+        "Casa"
+      ],
+      "pros": [
+        "Duas fragrâncias",
+        "36 horas cada"
+      ],
+      "contras": [
+        "Fragrância é gosto pessoal"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0DYL3JXQY?tag=oquedar09-20",
+          "preco": 58.8,
+          "verificado": "2026-12-09",
+          "nota": 4.7,
+          "avaliacoes": 109
+        }
+      }
+    },
+    {
+      "nome": "Perfume La Rive Her Choice 100 ml",
+      "img": "imagens/posts/presente-para-mulheres/la-rive-her-choice-100ml.webp",
+      "alt": "Perfume feminino La Rive Her Choice eau de parfum de 100 ml",
+      "cheia": false,
+      "cor": "pessego",
+      "perfil": [
+        "Perfume",
+        "Floral"
+      ],
+      "pros": [
+        "100 ml",
+        "Fragrância floral"
+      ],
+      "contras": [
+        "Cheiro é gosto pessoal"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0CBQP363Z?tag=oquedar09-20",
+          "preco": 59.19,
+          "verificado": "2026-12-09",
+          "nota": 4.6,
+          "avaliacoes": 690
+        }
+      }
+    },
+    {
+      "nome": "Perfume La Rive Cuté Woman 100 ml",
+      "img": "imagens/posts/presente-para-mulheres/la-rive-cute-woman-100ml.webp",
+      "alt": "Perfume feminino La Rive Cuté Woman eau de parfum de 100 ml",
+      "cheia": false,
+      "cor": "lavanda",
+      "perfil": [
+        "Perfume",
+        "Doce"
+      ],
+      "pros": [
+        "100 ml",
+        "Aroma doce e divertido"
+      ],
+      "contras": [
+        "Cheiro é gosto pessoal"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B00OWU2WQO?tag=oquedar09-20",
+          "preco": 60,
+          "verificado": "2026-12-09",
+          "nota": 4.5,
+          "avaliacoes": 1359
+        }
+      }
+    },
+    {
+      "nome": "Nécessaire Océane Rosa Daily Makeup",
+      "img": "imagens/posts/presente-para-mulheres/oceane-necessaire-rosa-daily.webp",
+      "alt": "Nécessaire rosa Océane Daily Makeup revestida em neoprene",
+      "cheia": false,
+      "cor": "rosa",
+      "perfil": [
+        "Maquiagem",
+        "Dia a dia"
+      ],
+      "pros": [
+        "Neoprene resistente",
+        "Fácil de limpar"
+      ],
+      "contras": [
+        "Tamanho médio, 13 x 20 cm"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0CX272JR3?tag=oquedar09-20",
+          "preco": 61.28,
+          "verificado": "2026-12-09",
+          "nota": 4.7,
+          "avaliacoes": 155
+        }
+      }
+    },
+    {
+      "nome": "Colônia Granado Terrapeutics mandarina e sândalo",
+      "img": "imagens/posts/presente-para-mulheres/granado-terrapeutics-mandarina-sandalo.webp",
+      "alt": "Colônia Granado Terrapeutics de mandarina e sândalo de 230 ml",
+      "cheia": false,
+      "cor": "pessego",
+      "perfil": [
+        "Colônia",
+        "Marca"
+      ],
+      "pros": [
+        "230 ml",
+        "Marca tradicional"
+      ],
+      "contras": [
+        "Colônia é mais leve que perfume"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B07SSMCRCM?tag=oquedar09-20",
+          "preco": 62.68,
+          "verificado": "2026-12-09",
+          "nota": 4.7,
+          "avaliacoes": 930
+        }
+      }
+    },
+    {
+      "nome": "Kit de 2 canecas de vidro com rosa 3D",
+      "img": "imagens/posts/presente-para-mulheres/kit-2-canecas-vidro-rosa-3d.webp",
+      "alt": "Kit com duas canecas de vidro borossilicato com rosa 3D de 350 ml, presente para mulheres",
+      "cheia": false,
+      "cor": "lavanda",
+      "perfil": [
+        "Casa",
+        "Chá"
+      ],
+      "pros": [
+        "Duas canecas de 350 ml",
+        "Visual romântico"
+      ],
+      "contras": [
+        "Sem avaliações ainda"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0HPY4WQSR?tag=oquedar09-20",
+          "preco": 66.4,
+          "verificado": "2026-12-09"
+        }
+      }
+    },
+    {
+      "nome": "Vela aromática Minerva baunilha 150 g",
+      "img": "imagens/posts/presente-para-mulheres/minerva-vela-baunilha-150g.webp",
+      "alt": "Vela aromática Minerva de baunilha de 150 g em pote de vidro",
+      "cheia": false,
+      "cor": "rosa",
+      "perfil": [
+        "Vela",
+        "Casa"
+      ],
+      "pros": [
+        "Pote de vidro reutilizável",
+        "Aroma de baunilha"
+      ],
+      "contras": [
+        "Fragrância é gosto pessoal"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0BHRN1LXD?tag=oquedar09-20",
+          "preco": 66.4,
+          "verificado": "2026-12-09",
+          "nota": 4.4,
+          "avaliacoes": 200
+        }
+      }
+    },
+    {
+      "nome": "Bolsa pequena de ombro Romantic Crown",
+      "img": "imagens/posts/presente-para-mulheres/romantic-crown-bolsa-ombro.webp",
+      "alt": "Bolsa feminina pequena de ombro transversal Romantic Crown em couro impermeável, presente para mulheres",
+      "cheia": false,
+      "cor": "pessego",
+      "perfil": [
+        "Bolsa",
+        "Dia a dia"
+      ],
+      "pros": [
+        "Transversal",
+        "Material impermeável"
+      ],
+      "contras": [
+        "Cabe só o essencial"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0FN6T17M2?tag=oquedar09-20",
+          "preco": 66.49,
+          "verificado": "2026-12-09",
+          "nota": 4.8,
+          "avaliacoes": 250
+        }
+      }
+    },
+    {
+      "nome": "Kit massageador facial LED com gua sha",
+      "img": "imagens/posts/presente-para-mulheres/kit-massageador-facial-gua-sha.webp",
+      "alt": "Kit massageador facial com LED e rolo de jade gua sha",
+      "cheia": false,
+      "cor": "lavanda",
+      "perfil": [
+        "Skincare",
+        "Beleza"
+      ],
+      "pros": [
+        "LED em 7 cores",
+        "Rolo de jade incluso"
+      ],
+      "contras": [
+        "Poucas avaliações ainda"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0GX7KDVMD?tag=oquedar09-20",
+          "preco": 67.54,
+          "verificado": "2026-12-09",
+          "nota": 4.4,
+          "avaliacoes": 25
+        }
+      }
+    },
+    {
+      "nome": "Bolsa Lorena Willibags com alça removível",
+      "img": "imagens/posts/presente-para-mulheres/willibags-bolsa-lorena.webp",
+      "alt": "Bolsa feminina Lorena Willibags com alça removível e regulável",
+      "cheia": false,
+      "cor": "rosa",
+      "perfil": [
+        "Bolsa",
+        "Dia a dia"
+      ],
+      "pros": [
+        "Alça removível e regulável",
+        "Mais de mil avaliações"
+      ],
+      "contras": [
+        "Nota 4,3"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B08DS5873T?tag=oquedar09-20",
+          "preco": 69.9,
+          "verificado": "2026-12-09",
+          "nota": 4.3,
+          "avaliacoes": 1076
+        }
+      }
+    },
+    {
+      "nome": "Pijama de cetim Lavenderi manga curta",
+      "img": "imagens/posts/presente-para-mulheres/lavenderi-pijama-cetim.webp",
+      "alt": "Pijama feminino de cetim manga curta Lavenderi",
+      "cheia": false,
+      "cor": "pessego",
+      "perfil": [
+        "Conforto",
+        "Casa"
+      ],
+      "pros": [
+        "Cetim macio",
+        "Caimento clássico"
+      ],
+      "contras": [
+        "Confira a tabela de tamanhos"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B07BLYX4S6?tag=oquedar09-20",
+          "preco": 70.74,
+          "verificado": "2026-12-09",
+          "nota": 4.4,
+          "avaliacoes": 3677
+        }
+      }
+    },
+    {
+      "nome": "Relógio feminino Nine West com pulseira",
+      "img": "imagens/posts/presente-para-mulheres/nine-west-relogio-feminino.webp",
+      "alt": "Relógio feminino Nine West com pulseira",
+      "cheia": false,
+      "cor": "lavanda",
+      "perfil": [
+        "Acessório",
+        "Marca"
+      ],
+      "pros": [
+        "Marca conhecida",
+        "Mais de 3.600 avaliações"
+      ],
+      "contras": [
+        "Confira o tamanho da pulseira"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B01DVTFRTA?tag=oquedar09-20",
+          "preco": 72.9,
+          "verificado": "2026-12-09",
+          "nota": 4.5,
+          "avaliacoes": 3645
+        }
+      }
+    },
+    {
+      "nome": "Diário de viagem vintage em couro PU A6",
+      "img": "imagens/posts/presente-para-mulheres/diario-viagem-couro-vintage-a6.webp",
+      "alt": "Diário de viagem vintage A6 em couro PU com folhas soltas",
+      "cheia": false,
+      "cor": "rosa",
+      "perfil": [
+        "Escrita",
+        "Viagem"
+      ],
+      "pros": [
+        "Folhas soltas",
+        "Formato A6"
+      ],
+      "contras": [
+        "Capa em couro sintético"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0FN43VPDX?tag=oquedar09-20",
+          "preco": 75.05,
+          "verificado": "2026-12-09",
+          "nota": 4.8,
+          "avaliacoes": 194
+        }
+      }
+    },
+    {
+      "nome": "Perfume Gabriela Sabatini 60 ml",
+      "img": "imagens/posts/presente-para-mulheres/gabriela-sabatini-edt-60ml.webp",
+      "alt": "Perfume Gabriela Sabatini eau de toilette de 60 ml",
+      "cheia": false,
+      "cor": "pessego",
+      "perfil": [
+        "Perfume",
+        "Clássico"
+      ],
+      "pros": [
+        "Clássico conhecido",
+        "Mais de 8 mil avaliações"
+      ],
+      "contras": [
+        "Cheiro é gosto pessoal"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B071VCX893?tag=oquedar09-20",
+          "preco": 75.77,
+          "verificado": "2026-12-09",
+          "nota": 4.6,
+          "avaliacoes": 8647
+        }
+      }
+    },
+    {
+      "nome": "Kit Banho Diário chá branco e gengibre",
+      "img": "imagens/posts/presente-para-mulheres/kit-banho-diario-cha-branco-gengibre.webp",
+      "alt": "Kit Banho Diário chá branco e gengibre com caixa de madeira, sabonetes e loção, presente para mulheres",
+      "cheia": false,
+      "cor": "lavanda",
+      "perfil": [
+        "Banho",
+        "Presente pronto"
+      ],
+      "pros": [
+        "Caixa de madeira",
+        "Nota 4,9"
+      ],
+      "contras": [
+        "Já aparece em outros posts do site"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B07FFKS5KH?tag=oquedar09-20",
+          "preco": 75.99,
+          "verificado": "2026-12-09",
+          "nota": 4.9,
+          "avaliacoes": 637
+        }
+      }
+    },
+    {
+      "nome": "Pijama de cetim NY Threads com botões e short",
+      "img": "imagens/posts/presente-para-mulheres/ny-threads-pijama-cetim.webp",
+      "alt": "Conjunto de pijama feminino de cetim NY Threads com botões e short",
+      "cheia": false,
+      "cor": "rosa",
+      "perfil": [
+        "Conforto",
+        "Casa"
+      ],
+      "pros": [
+        "Duas peças",
+        "Acabamento elegante"
+      ],
+      "contras": [
+        "Confira a tabela de tamanhos"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0D9QTXVN5?tag=oquedar09-20",
+          "preco": 79.85,
+          "verificado": "2026-12-09",
+          "nota": 4.6,
+          "avaliacoes": 536
+        }
+      }
+    },
+    {
+      "nome": "Lenço de seda floral Bestshe",
+      "img": "imagens/posts/presente-para-mulheres/bestshe-lenco-seda-floral.webp",
+      "alt": "Lenço longo feminino acetinado floral Bestshe",
+      "cheia": false,
+      "cor": "pessego",
+      "perfil": [
+        "Acessório",
+        "Moda"
+      ],
+      "pros": [
+        "Tecido acetinado",
+        "Mais de 600 avaliações"
+      ],
+      "contras": [
+        "Estampa é gosto pessoal"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0BRSP1LY2?tag=oquedar09-20",
+          "preco": 81.07,
+          "verificado": "2026-12-09",
+          "nota": 4.7,
+          "avaliacoes": 628
+        }
+      }
+    },
+    {
+      "nome": "Kit de hidratação corporal de inverno",
+      "img": "imagens/posts/presente-para-mulheres/kit-hidratacao-corporal-inverno.webp",
+      "alt": "Kit de hidratação corporal para pele seca com 454 g e 500 ml",
+      "cheia": false,
+      "cor": "lavanda",
+      "perfil": [
+        "Corpo",
+        "Pele seca"
+      ],
+      "pros": [
+        "Dois produtos",
+        "Toque seco"
+      ],
+      "contras": [
+        "Poucas avaliações ainda"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0HK25XMBR?tag=oquedar09-20",
+          "preco": 83.46,
+          "verificado": "2026-12-09",
+          "nota": 4.7,
+          "avaliacoes": 32
+        }
+      }
+    },
+    {
+      "nome": "Vela aromática Spa Day Idea Velas 210 g",
+      "img": "imagens/posts/presente-para-mulheres/idea-velas-spa-day-210g.webp",
+      "alt": "Vela aromática Spa Day Idea Velas de 210 g com cera vegana",
+      "cheia": false,
+      "cor": "rosa",
+      "perfil": [
+        "Vela",
+        "Relaxar"
+      ],
+      "pros": [
+        "Cera vegana",
+        "Cerca de 40 h de queima"
+      ],
+      "contras": [
+        "Poucas avaliações ainda"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0F4Q2QQLL?tag=oquedar09-20",
+          "preco": 85.4,
+          "verificado": "2026-12-09",
+          "nota": 4.4,
+          "avaliacoes": 19
+        }
+      }
+    },
+    {
+      "nome": "Fone Xiaomi Redmi Buds 6 Play",
+      "img": "imagens/posts/presente-para-mulheres/xiaomi-redmi-buds-6-play.webp",
+      "alt": "Fone Bluetooth Xiaomi Redmi Buds 6 Play",
+      "cheia": false,
+      "cor": "pessego",
+      "perfil": [
+        "Tecnologia",
+        "Música"
+      ],
+      "pros": [
+        "Bateria de até 36 horas",
+        "Redução de ruído"
+      ],
+      "contras": [
+        "Fone intra-auricular não serve para todos"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0DBHTP4NM?tag=oquedar09-20",
+          "preco": 88.35,
+          "verificado": "2026-12-09",
+          "nota": 4.6,
+          "avaliacoes": 4091
+        }
+      }
+    },
+    {
+      "nome": "Bolsa tote puffer com alça transversal",
+      "img": "imagens/posts/presente-para-mulheres/chenxiaohong-bolsa-tote-puffer.webp",
+      "alt": "Bolsa feminina tote puffer leve e grande com alça transversal",
+      "cheia": false,
+      "cor": "lavanda",
+      "perfil": [
+        "Bolsa",
+        "Tendência"
+      ],
+      "pros": [
+        "Grande e leve",
+        "Alça transversal"
+      ],
+      "contras": [
+        "Poucas avaliações ainda"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0HC32R94X?tag=oquedar09-20",
+          "preco": 90,
+          "verificado": "2026-12-09",
+          "nota": 4.7,
+          "avaliacoes": 20
+        }
+      }
+    },
+    {
+      "nome": "Kit spa com faixa, prendedor e pulseiras",
+      "img": "imagens/posts/presente-para-mulheres/kit-spa-faixa-prendedor-pulseiras.webp",
+      "alt": "Kit spa de skincare com faixa de cabelo, prendedor, arco e pulseiras antirrespingo",
+      "cheia": false,
+      "cor": "rosa",
+      "perfil": [
+        "Skincare",
+        "Mimo"
+      ],
+      "pros": [
+        "Lã coral e algodão",
+        "Tamanho ajustável"
+      ],
+      "contras": [
+        "Poucas avaliações ainda"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0FVYG87GG?tag=oquedar09-20",
+          "preco": 90.24,
+          "verificado": "2026-12-09",
+          "nota": 5,
+          "avaliacoes": 9
+        }
+      }
+    }
+  ]
+}
