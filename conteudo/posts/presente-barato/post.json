@@ -1,0 +1,899 @@
+{
+  "slug": "presente-barato",
+  "status": "rascunho",
+  "data": "2026-12-14",
+  "publicar": "2026-12-14T07:00:00-03:00",
+  "titulo": "Presente barato: 30 ideias de última hora (até R$ 100)",
+  "titleTagCompleto": "Presente barato: 30 ideias de última hora até R$ 100",
+  "desc": "Presente barato de última hora: 30 ideias até R$ 100 para Natal e amigo secreto, de jogos e livros a kits de beleza, com preços da Amazon.",
+  "palavraChave": "presente barato",
+  "categorias": [
+    "preco",
+    "ocasiao"
+  ],
+  "cat": "Preço",
+  "trilha": "preco",
+  "trilhaAtual": "Até R$ 100",
+  "cor": "pessego",
+  "pre": "bar-",
+  "capa": {
+    "src": "imagens/capa-presente-barato.webp",
+    "alt": "Presente embrulhado com laço e etiqueta, ideias de presente barato",
+    "largura": 1400,
+    "altura": 933,
+    "credito": "Magnific"
+  },
+  "cartao": {
+    "src": "imagens/capa-presente-barato.webp",
+    "alt": "Presente embrulhado com laço e etiqueta, ideias de presente barato",
+    "largura": 1400,
+    "altura": 933,
+    "credito": "Magnific"
+  },
+  "fatos": [
+    [
+      "30 ideias",
+      "de presente barato até R$ 100"
+    ],
+    [
+      "2 faixas de preço",
+      "até R$ 50 e de R$ 50 a R$ 100"
+    ],
+    [
+      "Preços da Amazon",
+      "conferidos em 09/12/2026"
+    ]
+  ],
+  "pouco": [
+    [
+      15,
+      "Melhor no geral",
+      "LEGO de verdade por preço de lembrancinha."
+    ],
+    [
+      1,
+      "Melhor custo",
+      "O mais barato da lista e rende horas de jogo."
+    ],
+    [
+      6,
+      "Mais criativo",
+      "Um astronauta que projeta estrelas no teto."
+    ]
+  ],
+  "posNemTodo": null,
+  "marcas": [
+    "Presente barato não precisa ser sem graça",
+    "um bilhete escrito à mão"
+  ],
+  "links": [
+    [
+      "sugestão de presente de Natal por faixa de preço",
+      "sugestao-de-presente-de-natal.html"
+    ],
+    [
+      "presente para amigo secreto criativo",
+      "presente-para-amigo-secreto-criativo.html"
+    ],
+    [
+      "presente para chefe",
+      "presente-para-chefe.html"
+    ],
+    [
+      "presente para professor",
+      "presente-para-professor.html"
+    ]
+  ],
+  "produtos": [
+    {
+      "nome": "Jogo de cartas UNO Clássico",
+      "img": "imagens/posts/presente-barato/uno-classico-mattel.webp",
+      "alt": "Jogo de cartas Mattel UNO Clássico com 108 cartas",
+      "cheia": false,
+      "cor": "pessego",
+      "perfil": [
+        "Jogo",
+        "Família"
+      ],
+      "pros": [
+        "108 cartas",
+        "Todo mundo conhece"
+      ],
+      "contras": [
+        "Pede pelo menos duas pessoas"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B00CTH0A1Q?tag=oquedar09-20",
+          "nota": 4.9,
+          "avaliacoes": 37917,
+          "preco": 15.25,
+          "verificado": "2026-12-09"
+        }
+      }
+    },
+    {
+      "nome": "Quebra-cabeça Grow Doceria Colorida 500 peças",
+      "img": "imagens/posts/presente-barato/quebra-cabeca-grow-doceria.webp",
+      "alt": "Quebra-cabeça Grow Doceria Colorida com 500 peças, presente barato",
+      "cheia": false,
+      "cor": "lavanda",
+      "perfil": [
+        "Passatempo",
+        "Calma"
+      ],
+      "pros": [
+        "500 peças",
+        "Arte colorida"
+      ],
+      "contras": [
+        "Exige espaço na mesa"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0DD4HW38X?tag=oquedar09-20",
+          "nota": 4.8,
+          "avaliacoes": 298,
+          "preco": 29.43,
+          "verificado": "2026-12-09"
+        }
+      }
+    },
+    {
+      "nome": "Luminária bola de cristal 3D com base de madeira",
+      "img": "imagens/posts/presente-barato/luminaria-bola-de-cristal-3d.webp",
+      "alt": "Luminária de mesa LED bola de cristal 3D com base de madeira",
+      "cheia": false,
+      "cor": "rosa",
+      "perfil": [
+        "Decoração",
+        "Luz"
+      ],
+      "pros": [
+        "LED colorido",
+        "Base de madeira"
+      ],
+      "contras": [
+        "Peça pequena, para mesa de cabeceira"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0GZX1D2HF?tag=oquedar09-20",
+          "nota": 4.6,
+          "avaliacoes": 102,
+          "preco": 29.99,
+          "verificado": "2026-12-09"
+        }
+      }
+    },
+    {
+      "nome": "Caneca de vidro natalina 3D",
+      "img": "imagens/posts/presente-barato/caneca-vidro-natalina-3d.webp",
+      "alt": "Caneca de vidro natalina 3D transparente de 400 ml",
+      "cheia": false,
+      "cor": "pessego",
+      "perfil": [
+        "Natal",
+        "Cozinha"
+      ],
+      "pros": [
+        "400 ml",
+        "Visual de Natal"
+      ],
+      "contras": [
+        "Poucas avaliações ainda"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0HHG83MVT?tag=oquedar09-20",
+          "nota": 4.7,
+          "avaliacoes": 24,
+          "preco": 31.9,
+          "verificado": "2026-12-09"
+        }
+      }
+    },
+    {
+      "nome": "Kit de chás Leão com 4 caixas",
+      "img": "imagens/posts/presente-barato/kit-cha-leao.webp",
+      "alt": "Kit com quatro caixas de chá Leão com 25 sachês cada",
+      "cheia": false,
+      "cor": "lavanda",
+      "perfil": [
+        "Chá",
+        "Relaxar"
+      ],
+      "pros": [
+        "100 sachês no total",
+        "Sabores variados"
+      ],
+      "contras": [
+        "Gosto de chá é pessoal"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0CH1BVHDX?tag=oquedar09-20",
+          "nota": 4.7,
+          "avaliacoes": 75,
+          "preco": 38,
+          "verificado": "2026-12-09"
+        }
+      }
+    },
+    {
+      "nome": "Projetor astronauta galáxia com controle remoto",
+      "img": "imagens/posts/presente-barato/projetor-astronauta-galaxia.webp",
+      "alt": "Projetor astronauta galáxia LED com controle remoto, luz noturna estrelada",
+      "cheia": false,
+      "cor": "rosa",
+      "perfil": [
+        "Criativo",
+        "Quarto"
+      ],
+      "pros": [
+        "Controle remoto",
+        "Efeito de estrelas"
+      ],
+      "contras": [
+        "Funciona melhor no escuro"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0GWKDN1GZ?tag=oquedar09-20",
+          "nota": 4.6,
+          "avaliacoes": 76,
+          "preco": 39.8,
+          "verificado": "2026-12-09"
+        }
+      }
+    },
+    {
+      "nome": "Kit Granado com sabonetes em barra e líquido",
+      "img": "imagens/posts/presente-barato/kit-granado-glicerina.webp",
+      "alt": "Kit Granado Glicerina com dois sabonetes em barra de 90 g e sabonete líquido",
+      "cheia": false,
+      "cor": "pessego",
+      "perfil": [
+        "Banho",
+        "Marca"
+      ],
+      "pros": [
+        "Marca tradicional",
+        "Três sabonetes"
+      ],
+      "contras": [
+        "Fragrância é gosto pessoal"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0FNQZC41Q?tag=oquedar09-20",
+          "nota": 4.8,
+          "avaliacoes": 109,
+          "preco": 40.1,
+          "verificado": "2026-12-09"
+        }
+      }
+    },
+    {
+      "nome": "Livro Hábitos Atômicos",
+      "img": "imagens/posts/presente-barato/habitos-atomicos.webp",
+      "alt": "Livro Hábitos Atômicos, de James Clear, capa branca e laranja",
+      "cheia": false,
+      "cor": "lavanda",
+      "perfil": [
+        "Livro",
+        "Desenvolvimento"
+      ],
+      "pros": [
+        "Best-seller",
+        "Leitura prática"
+      ],
+      "contras": [
+        "Quem já leu pode ter o livro"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/8550807567?tag=oquedar09-20",
+          "nota": 4.8,
+          "avaliacoes": 29853,
+          "preco": 40.47,
+          "verificado": "2026-12-09"
+        }
+      }
+    },
+    {
+      "nome": "Garrafa térmica Contigo Matterhorn 591 ml",
+      "img": "imagens/posts/presente-barato/garrafa-contigo-matterhorn.webp",
+      "alt": "Garrafa térmica de inox Contigo Matterhorn de 591 ml",
+      "cheia": false,
+      "cor": "rosa",
+      "perfil": [
+        "Rotina",
+        "Marca"
+      ],
+      "pros": [
+        "Inox de parede dupla",
+        "591 ml"
+      ],
+      "contras": [
+        "Modelo mais simples que as grandes marcas"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B07K8WF98V?tag=oquedar09-20",
+          "nota": 4.7,
+          "avaliacoes": 15196,
+          "preco": 41.96,
+          "verificado": "2026-12-09"
+        }
+      }
+    },
+    {
+      "nome": "Porta-retrato Mart em MDF natural",
+      "img": "imagens/posts/presente-barato/porta-retrato-mart-mdf.webp",
+      "alt": "Porta-retrato Mart Collection em MDF natural",
+      "cheia": false,
+      "cor": "pessego",
+      "perfil": [
+        "Lembrança",
+        "Casa"
+      ],
+      "pros": [
+        "MDF natural",
+        "Combina com tudo"
+      ],
+      "contras": [
+        "Foto não acompanha"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0CKBRSFWR?tag=oquedar09-20",
+          "nota": 4.8,
+          "avaliacoes": 21,
+          "preco": 43.18,
+          "verificado": "2026-12-09"
+        }
+      }
+    },
+    {
+      "nome": "Copo térmico 1,18 L com canudo, tampa e alça",
+      "img": "imagens/posts/presente-barato/copo-termico-118l-rosa.webp",
+      "alt": "Copo térmico de aço inoxidável de 1,18 litro com canudo, tampa e alça, rosa claro",
+      "cheia": false,
+      "cor": "lavanda",
+      "perfil": [
+        "Rotina",
+        "Hidratação"
+      ],
+      "pros": [
+        "1,18 litro",
+        "Com canudo e alça"
+      ],
+      "contras": [
+        "Grande para bolsas pequenas"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0D9GDTM67?tag=oquedar09-20",
+          "nota": 4.8,
+          "avaliacoes": 4846,
+          "preco": 45.59,
+          "verificado": "2026-12-09"
+        }
+      }
+    },
+    {
+      "nome": "Cubo mágico Rubik's 3x3",
+      "img": "imagens/posts/presente-barato/cubo-magico-rubiks-sunny.webp",
+      "alt": "Cubo mágico Rubik's Sunny 3x3",
+      "cheia": false,
+      "cor": "rosa",
+      "perfil": [
+        "Passatempo",
+        "Clássico"
+      ],
+      "pros": [
+        "Marca original",
+        "Cabe na bolsa"
+      ],
+      "contras": [
+        "Exige paciência"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B09SJ5B94D?tag=oquedar09-20",
+          "nota": 4.7,
+          "avaliacoes": 211,
+          "preco": 48.15,
+          "verificado": "2026-12-09"
+        }
+      }
+    },
+    {
+      "nome": "Kit Eudora Instance Morango Irresistível",
+      "img": "imagens/posts/presente-barato/kit-eudora-instance-morango.webp",
+      "alt": "Kit presente de Natal Eudora Instance Morango Irresistível com dois itens",
+      "cheia": false,
+      "cor": "pessego",
+      "perfil": [
+        "Beleza",
+        "Natal"
+      ],
+      "pros": [
+        "Dois itens",
+        "Cheirinho doce"
+      ],
+      "contras": [
+        "Poucas avaliações ainda"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0HJX2XDH1?tag=oquedar09-20",
+          "nota": 5,
+          "avaliacoes": 13,
+          "preco": 49.3,
+          "verificado": "2026-12-09"
+        }
+      }
+    },
+    {
+      "nome": "Carteira slim de couro legítimo Couro50",
+      "img": "imagens/posts/presente-barato/carteira-couro50-slim.webp",
+      "alt": "Carteira masculina slim de couro legítimo Couro50",
+      "cheia": false,
+      "cor": "lavanda",
+      "perfil": [
+        "Acessório",
+        "Couro"
+      ],
+      "pros": [
+        "Couro legítimo",
+        "Fina e discreta"
+      ],
+      "contras": [
+        "Confira os compartimentos"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B08BJ7ZTZM?tag=oquedar09-20",
+          "nota": 4.7,
+          "avaliacoes": 890,
+          "preco": 51.86,
+          "verificado": "2026-12-09"
+        }
+      }
+    },
+    {
+      "nome": "LEGO Classic placa de construção 11023",
+      "img": "imagens/posts/presente-barato/lego-classic-placa-11023.webp",
+      "alt": "LEGO Classic placa de construção 11023 com peças coloridas, presente barato",
+      "cheia": false,
+      "cor": "rosa",
+      "perfil": [
+        "Criativo",
+        "Infantil"
+      ],
+      "pros": [
+        "Placa e peças coloridas",
+        "Várias montagens"
+      ],
+      "contras": [
+        "Peças pequenas, não é para criança menor de 4 anos"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B09JKVKC47?tag=oquedar09-20",
+          "nota": 4.9,
+          "avaliacoes": 34015,
+          "preco": 53.99,
+          "verificado": "2026-12-09"
+        }
+      }
+    },
+    {
+      "nome": "Pacote com 5 carrinhos Hot Wheels",
+      "img": "imagens/posts/presente-barato/hot-wheels-pack-5-carros.webp",
+      "alt": "Pacote com cinco carrinhos Hot Wheels Mattel sortidos",
+      "cheia": false,
+      "cor": "pessego",
+      "perfil": [
+        "Infantil",
+        "Colecionável"
+      ],
+      "pros": [
+        "Cinco carros",
+        "Modelos sortidos"
+      ],
+      "contras": [
+        "Modelos podem variar"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B000GKUEVE?tag=oquedar09-20",
+          "nota": 4.8,
+          "avaliacoes": 19646,
+          "preco": 54.99,
+          "verificado": "2026-12-09"
+        }
+      }
+    },
+    {
+      "nome": "Kit com 3 velas aromáticas Italian Gelato",
+      "img": "imagens/posts/presente-barato/kit-3-velas-italian-gelato.webp",
+      "alt": "Kit com três velas aromáticas Italian Gelato da Idea Velas em embalagem de presente",
+      "cheia": false,
+      "cor": "lavanda",
+      "perfil": [
+        "Vela",
+        "Casa"
+      ],
+      "pros": [
+        "Embalagem de presente",
+        "Três aromas"
+      ],
+      "contras": [
+        "Poucas avaliações ainda"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0FXTPDFBF?tag=oquedar09-20",
+          "nota": 5,
+          "avaliacoes": 14,
+          "preco": 56.9,
+          "verificado": "2026-12-09"
+        }
+      }
+    },
+    {
+      "nome": "Jogo Taco Gato Cabra Queijo Pizza",
+      "img": "imagens/posts/presente-barato/taco-gato-cabra-queijo-pizza.webp",
+      "alt": "Jogo de cartas Taco Gato Cabra Queijo Pizza da PaperGames",
+      "cheia": false,
+      "cor": "rosa",
+      "perfil": [
+        "Jogo",
+        "Amigos"
+      ],
+      "pros": [
+        "Rápido de aprender",
+        "Dá muita risada"
+      ],
+      "contras": [
+        "Melhor com 3 ou mais pessoas"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B085N8W621?tag=oquedar09-20",
+          "nota": 4.9,
+          "avaliacoes": 10217,
+          "preco": 59.99,
+          "verificado": "2026-12-09"
+        }
+      }
+    },
+    {
+      "nome": "Kit de churrasco Tramontina Plenus 3 peças",
+      "img": "imagens/posts/presente-barato/kit-churrasco-tramontina-plenus.webp",
+      "alt": "Kit para churrasco Tramontina Plenus com três peças de inox",
+      "cheia": false,
+      "cor": "pessego",
+      "perfil": [
+        "Churrasco",
+        "Marca"
+      ],
+      "pros": [
+        "Inox",
+        "Marca conhecida"
+      ],
+      "contras": [
+        "Presente masculino tradicional"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B07WQQ92XH?tag=oquedar09-20",
+          "nota": 4.8,
+          "avaliacoes": 885,
+          "preco": 59.99,
+          "verificado": "2026-12-09"
+        }
+      }
+    },
+    {
+      "nome": "Kit de 6 pares de meias Lupo",
+      "img": "imagens/posts/presente-barato/meias-lupo-6-pares.webp",
+      "alt": "Kit com seis pares de meias esportivas Lupo de algodão",
+      "cheia": false,
+      "cor": "lavanda",
+      "perfil": [
+        "Moda",
+        "Útil"
+      ],
+      "pros": [
+        "Seis pares",
+        "Algodão respirável"
+      ],
+      "contras": [
+        "Precisa acertar a numeração"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0BZTDMVR7?tag=oquedar09-20",
+          "nota": 4.8,
+          "avaliacoes": 1713,
+          "preco": 60.62,
+          "verificado": "2026-12-09"
+        }
+      }
+    },
+    {
+      "nome": "Jogo Dobble 5 em 1",
+      "img": "imagens/posts/presente-barato/dobble-5-em-1.webp",
+      "alt": "Jogo de cartas Dobble 5 em 1 da Asmodee, de 2 a 8 jogadores",
+      "cheia": false,
+      "cor": "rosa",
+      "perfil": [
+        "Jogo",
+        "Família"
+      ],
+      "pros": [
+        "Cinco jogos em um",
+        "De 2 a 8 jogadores"
+      ],
+      "contras": [
+        "Exige atenção rápida"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0CFSTKD4J?tag=oquedar09-20",
+          "nota": 4.9,
+          "avaliacoes": 2043,
+          "preco": 63.01,
+          "verificado": "2026-12-09"
+        }
+      }
+    },
+    {
+      "nome": "Kit aromatizador elétrico com essências",
+      "img": "imagens/posts/presente-barato/aromatizador-eletrico-essencias.webp",
+      "alt": "Kit presente com aromatizador elétrico de ambiente e essências",
+      "cheia": false,
+      "cor": "pessego",
+      "perfil": [
+        "Casa",
+        "Aromas"
+      ],
+      "pros": [
+        "Vem com essências",
+        "Bom para sala e quarto"
+      ],
+      "contras": [
+        "Fragrância é gosto pessoal"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B07ST327TG?tag=oquedar09-20",
+          "nota": 4.7,
+          "avaliacoes": 779,
+          "preco": 64.5,
+          "verificado": "2026-12-09"
+        }
+      }
+    },
+    {
+      "nome": "Kit Granado Pink Duo de hidratação",
+      "img": "imagens/posts/presente-barato/granado-pink-duo-hidratacao.webp",
+      "alt": "Kit de hidratação Granado Pink Duo Essencial",
+      "cheia": false,
+      "cor": "lavanda",
+      "perfil": [
+        "Beleza",
+        "Marca"
+      ],
+      "pros": [
+        "Dois produtos",
+        "Marca tradicional"
+      ],
+      "contras": [
+        "Embalagem pequena"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0FX36VGYB?tag=oquedar09-20",
+          "nota": 4.9,
+          "avaliacoes": 24,
+          "preco": 65.99,
+          "verificado": "2026-12-09"
+        }
+      }
+    },
+    {
+      "nome": "Carregador portátil i2GO 10000 mAh",
+      "img": "imagens/posts/presente-barato/power-bank-i2go-10000.webp",
+      "alt": "Carregador portátil power bank i2GO de 10000 mAh com quatro cabos",
+      "cheia": false,
+      "cor": "rosa",
+      "perfil": [
+        "Tecnologia",
+        "Útil"
+      ],
+      "pros": [
+        "Cabos acoplados",
+        "4 em 1"
+      ],
+      "contras": [
+        "Para celulares e acessórios compatíveis"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0GWJFCKKD?tag=oquedar09-20",
+          "nota": 4.7,
+          "avaliacoes": 576,
+          "preco": 69.9,
+          "verificado": "2026-12-09"
+        }
+      }
+    },
+    {
+      "nome": "Massageador mãozinha com aquecimento",
+      "img": "imagens/posts/presente-barato/massageador-maozinha-aquecimento.webp",
+      "alt": "Massageador mãozinha portátil com aquecimento infravermelho e recarga USB",
+      "cheia": false,
+      "cor": "pessego",
+      "perfil": [
+        "Descanso",
+        "Útil"
+      ],
+      "pros": [
+        "Aquecimento infravermelho",
+        "Recarregável por USB"
+      ],
+      "contras": [
+        "Poucas avaliações ainda"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0HKP4SJR9?tag=oquedar09-20",
+          "nota": 4.9,
+          "avaliacoes": 14,
+          "preco": 74.95,
+          "verificado": "2026-12-09"
+        }
+      }
+    },
+    {
+      "nome": "Caixa de som Bluetooth i2GO Essential Sound Go",
+      "img": "imagens/posts/presente-barato/caixa-de-som-i2go-essential.webp",
+      "alt": "Caixa de som Bluetooth i2GO Essential Sound Go de 10 W RMS",
+      "cheia": false,
+      "cor": "lavanda",
+      "perfil": [
+        "Música",
+        "Tecnologia"
+      ],
+      "pros": [
+        "10 W RMS",
+        "Resistente à água"
+      ],
+      "contras": [
+        "Tamanho compacto"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B085YDLGFR?tag=oquedar09-20",
+          "nota": 4.5,
+          "avaliacoes": 11844,
+          "preco": 79.9,
+          "verificado": "2026-12-09"
+        }
+      }
+    },
+    {
+      "nome": "Copo térmico Stanley Stacking 473 ml",
+      "img": "imagens/posts/presente-barato/stanley-stacking-black.webp",
+      "alt": "Copo térmico Stanley Stacking Black 2.0 de 473 ml",
+      "cheia": false,
+      "cor": "rosa",
+      "perfil": [
+        "Marca",
+        "Rotina"
+      ],
+      "pros": [
+        "Marca desejada",
+        "Cabe no porta-copos"
+      ],
+      "contras": [
+        "Mais caro que os outros copos"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0GC94RH4S?tag=oquedar09-20",
+          "nota": 4.8,
+          "avaliacoes": 288,
+          "preco": 84.08,
+          "verificado": "2026-12-09"
+        }
+      }
+    },
+    {
+      "nome": "Kit Natura Tododia Cereja e Avelã",
+      "img": "imagens/posts/presente-barato/natura-tododia-cereja-avela.webp",
+      "alt": "Hidratante Natura Tododia Cereja e Avelã de 400 ml com caixa de cinco sabonetes",
+      "cheia": false,
+      "cor": "pessego",
+      "perfil": [
+        "Beleza",
+        "Marca"
+      ],
+      "pros": [
+        "Hidratante de 400 ml",
+        "Cinco sabonetes"
+      ],
+      "contras": [
+        "Aroma doce"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0888QVL22?tag=oquedar09-20",
+          "nota": 4.8,
+          "avaliacoes": 137,
+          "preco": 85.4,
+          "verificado": "2026-12-09"
+        }
+      }
+    },
+    {
+      "nome": "Kit para barba Human",
+      "img": "imagens/posts/presente-barato/kit-barba-human.webp",
+      "alt": "Kit para barba Human com shampoo 3 em 1, balm hidratante e óleo",
+      "cheia": false,
+      "cor": "lavanda",
+      "perfil": [
+        "Barba",
+        "Cuidado"
+      ],
+      "pros": [
+        "Shampoo, balm e óleo",
+        "Kit completo"
+      ],
+      "contras": [
+        "Só vale para quem usa barba"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B01DTZL5Z6?tag=oquedar09-20",
+          "nota": 4.5,
+          "avaliacoes": 291,
+          "preco": 93.86,
+          "verificado": "2026-12-09"
+        }
+      }
+    },
+    {
+      "nome": "Caixa de bombons Kopenhagen Degradê Duo",
+      "img": "imagens/posts/presente-barato/kopenhagen-degrade-duo.webp",
+      "alt": "Caixa de bombons Kopenhagen Degradê Duo de 176 g, presente barato",
+      "cheia": false,
+      "cor": "rosa",
+      "perfil": [
+        "Chocolate",
+        "Marca"
+      ],
+      "pros": [
+        "Caixa de presente",
+        "176 g"
+      ],
+      "contras": [
+        "Doce não agrada a todos"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0GYZR4XQC?tag=oquedar09-20",
+          "nota": 4.4,
+          "avaliacoes": 19,
+          "preco": 94.64,
+          "verificado": "2026-12-09"
+        }
+      }
+    }
+  ]
+}
