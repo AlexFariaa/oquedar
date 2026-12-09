@@ -36,7 +36,7 @@ Regra de ouro: **um post por intenção**. Várias palavras do mesmo assunto ("d
 ### Semana 7 a 11/12
 - **seg 7/12**: presente para professor (610, kd 9): fim do ano letivo: **pronto e publicado (8/12)**
 - **ter 8/12**: presentes tecnológicos para homens / presentes masculinos criativos (590, kd 7): **pronto e publicado (8/12)**; texto escrito pelo Claude (teste de ranqueamento)
-- **qui 10/12**: presente para marido (740, kd 7)
+- **qui 10/12**: presente para marido (740, kd 7): **pronto, agendado para 10/12, 7h**; texto escrito pelo Claude no tom da A.G.
 - **sex 11/12**: ideias de presente para esposa (590, kd 7)
 
 ### Semana 14 a 18/12 (última hora de Natal)

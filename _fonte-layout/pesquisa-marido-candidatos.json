@@ -1,0 +1,384 @@
+{
+ "data": "2026-12-08",
+ "loja": "Amazon",
+ "grupos": [
+  [
+   "Até R$ 150",
+   [
+    {
+     "num": 1,
+     "asin": "B01DTZL5Z6",
+     "n": "Kit para barba Human",
+     "fav": 0,
+     "p": 93,
+     "r": "4,5",
+     "v": 290,
+     "u": "https://www.amazon.com.br/dp/B01DTZL5Z6",
+     "i": "https://m.media-amazon.com/images/I/61ZzCUGBzvL._AC_UL320_.jpg"
+    },
+    {
+     "num": 2,
+     "asin": "B07FGDCCGD",
+     "n": "Pijama Lupo",
+     "fav": 0,
+     "p": 111,
+     "r": "4,7",
+     "v": 554,
+     "u": "https://www.amazon.com.br/dp/B07FGDCCGD",
+     "i": "https://m.media-amazon.com/images/I/41GlvUaYXUL._AC_UL320_.jpg"
+    },
+    {
+     "num": 3,
+     "asin": "B0DGGCB94F",
+     "n": "Cinto de couro Bulliant",
+     "fav": 0,
+     "p": 119,
+     "r": "4,6",
+     "v": 8185,
+     "u": "https://www.amazon.com.br/dp/B0DGGCB94F",
+     "i": "https://m.media-amazon.com/images/I/81sK-4TIZ6L._AC_UL320_.jpg"
+    },
+    {
+     "num": 4,
+     "asin": "B0C2J8DQC1",
+     "n": "Philips OneBlade",
+     "fav": 0,
+     "p": 120,
+     "r": "4,7",
+     "v": 14229,
+     "u": "https://www.amazon.com.br/dp/B0C2J8DQC1",
+     "i": "https://m.media-amazon.com/images/I/71QS7WTTChL._AC_UL320_.jpg"
+    },
+    {
+     "num": 5,
+     "asin": "B0CKTJJ5JD",
+     "n": "Chinelo Kenner",
+     "fav": 0,
+     "p": 129,
+     "r": "4,7",
+     "v": 452,
+     "u": "https://www.amazon.com.br/dp/B0CKTJJ5JD",
+     "i": "https://m.media-amazon.com/images/I/61IyIbFu5WL._AC_UL320_.jpg"
+    },
+    {
+     "num": 6,
+     "asin": "B093RW6KHV",
+     "n": "Mochila executiva vintage Lenna's",
+     "fav": 0,
+     "p": 142,
+     "r": "4,7",
+     "v": 958,
+     "u": "https://www.amazon.com.br/dp/B093RW6KHV",
+     "i": "https://m.media-amazon.com/images/I/61lh55ySgLS._AC_UL320_.jpg"
+    },
+    {
+     "num": 7,
+     "asin": "B0FDHS48C5",
+     "n": "Tábua de frios Lumai com acessórios",
+     "fav": 0,
+     "p": 144,
+     "r": "4,9",
+     "v": 151,
+     "u": "https://www.amazon.com.br/dp/B0FDHS48C5",
+     "i": "https://m.media-amazon.com/images/I/71R+W7XfVBL._AC_UL320_.jpg"
+    }
+   ]
+  ],
+  [
+   "R$ 150 a 300",
+   [
+    {
+     "num": 8,
+     "asin": "B085M5R821",
+     "n": "Kit de cuecas Calvin Klein",
+     "fav": 0,
+     "p": 156,
+     "r": "4,7",
+     "v": 371,
+     "u": "https://www.amazon.com.br/dp/B085M5R821",
+     "i": "https://m.media-amazon.com/images/I/71FXTBqpoJL._AC_UL320_.jpg"
+    },
+    {
+     "num": 9,
+     "asin": "B07N2WV1ZC",
+     "n": "Roupão NY Threads",
+     "fav": 0,
+     "p": 164,
+     "r": "4,6",
+     "v": 48371,
+     "u": "https://www.amazon.com.br/dp/B07N2WV1ZC",
+     "i": "https://m.media-amazon.com/images/I/61Uw5H2A5VL._AC_UL320_.jpg"
+    },
+    {
+     "num": 10,
+     "asin": "B000GAYQJ0",
+     "n": "Relógio Casio digital prateado",
+     "fav": 0,
+     "p": 165,
+     "r": "4,8",
+     "v": 60443,
+     "u": "https://www.amazon.com.br/dp/B000GAYQJ0",
+     "i": "https://m.media-amazon.com/images/I/719bhXz4vvL._AC_UL320_.jpg"
+    },
+    {
+     "num": 11,
+     "asin": "B01N9QDKS2",
+     "n": "Kit para vinho Oster Inspire",
+     "fav": 0,
+     "p": 170,
+     "r": "4,6",
+     "v": 3630,
+     "u": "https://www.amazon.com.br/dp/B01N9QDKS2",
+     "i": "https://m.media-amazon.com/images/I/61rnsnuDsyS._AC_UL320_.jpg"
+    },
+    {
+     "num": 12,
+     "asin": "B0F67HS3N7",
+     "n": "Perfume Ralph Lauren Polo Sport",
+     "fav": 1,
+     "p": 239,
+     "r": "4,5",
+     "v": 448,
+     "u": "https://www.amazon.com.br/dp/B0F67HS3N7",
+     "i": "https://m.media-amazon.com/images/I/615GjIDcMqL._AC_UL320_.jpg"
+    },
+    {
+     "num": 13,
+     "asin": "B07W8RTT5J",
+     "n": "Boné Tommy Hilfiger",
+     "fav": 0,
+     "p": 250,
+     "r": "4,6",
+     "v": 1961,
+     "u": "https://www.amazon.com.br/dp/B07W8RTT5J",
+     "i": "https://m.media-amazon.com/images/I/81MhDBkVqUL._AC_UL320_.jpg"
+    },
+    {
+     "num": 14,
+     "asin": "B07DGSR29J",
+     "n": "Jaqueta corta-vento Champion",
+     "fav": 0,
+     "p": 251,
+     "r": "4,6",
+     "v": 5139,
+     "u": "https://www.amazon.com.br/dp/B07DGSR29J",
+     "i": "https://m.media-amazon.com/images/I/71S22CZLEtL._AC_UL320_.jpg"
+    },
+    {
+     "num": 15,
+     "asin": "B0BB8422QV",
+     "n": "Tênis casual de couro Democrata",
+     "fav": 0,
+     "p": 256,
+     "r": "4,6",
+     "v": 215,
+     "u": "https://www.amazon.com.br/dp/B0BB8422QV",
+     "i": "https://m.media-amazon.com/images/I/51250Hveq2L._AC_UL320_.jpg"
+    },
+    {
+     "num": 16,
+     "asin": "B0GR11L1VP",
+     "n": "Fone JBL Tune 730BT",
+     "fav": 0,
+     "p": 262,
+     "r": "4,8",
+     "v": 756,
+     "u": "https://www.amazon.com.br/dp/B0GR11L1VP",
+     "i": "https://m.media-amazon.com/images/I/61dRLHx9tpL._AC_UL320_.jpg"
+    },
+    {
+     "num": 17,
+     "asin": "B09541H43Z",
+     "n": "Garrafa térmica Stanley Classic",
+     "fav": 0,
+     "p": 269,
+     "r": "4,6",
+     "v": 5021,
+     "u": "https://www.amazon.com.br/dp/B09541H43Z",
+     "i": "https://m.media-amazon.com/images/I/51c3r5f2OlL._AC_UL320_.jpg"
+    },
+    {
+     "num": 18,
+     "asin": "B0CNP4NJG3",
+     "n": "Estojo porta-relógios Kamier",
+     "fav": 1,
+     "p": 278,
+     "r": "4,8",
+     "v": 1100,
+     "u": "https://www.amazon.com.br/dp/B0CNP4NJG3",
+     "i": "https://m.media-amazon.com/images/I/61ZHE7IA1tL._AC_UL320_.jpg"
+    },
+    {
+     "num": 19,
+     "asin": "B08F7L8S2R",
+     "n": "Kit de copos de uísque Mixology & Craft",
+     "fav": 1,
+     "p": 286,
+     "r": "4,8",
+     "v": 1876,
+     "u": "https://www.amazon.com.br/dp/B08F7L8S2R",
+     "i": "https://m.media-amazon.com/images/I/91EI9pRcx8L._AC_UL320_.jpg"
+    }
+   ]
+  ],
+  [
+   "Acima de R$ 300",
+   [
+    {
+     "num": 20,
+     "asin": "B0731YSR4B",
+     "n": "Carteira Tommy Hilfiger",
+     "fav": 1,
+     "p": 309,
+     "r": "4,6",
+     "v": 1377,
+     "u": "https://www.amazon.com.br/dp/B0731YSR4B",
+     "i": "https://m.media-amazon.com/images/I/81SQNU4JYKL._AC_UL320_.jpg"
+    },
+    {
+     "num": 21,
+     "asin": "B0BZWXJ1WX",
+     "n": "Cafeteira TRES LOV 3 Corações",
+     "fav": 1,
+     "p": 339,
+     "r": "4,8",
+     "v": 3509,
+     "u": "https://www.amazon.com.br/dp/B0BZWXJ1WX",
+     "i": "https://m.media-amazon.com/images/I/71PzvkbhYjL._AC_UL320_.jpg"
+    },
+    {
+     "num": 22,
+     "asin": "B0CGY57KKM",
+     "n": "LEGO McLaren de Ayrton Senna",
+     "fav": 0,
+     "p": 375,
+     "r": "4,9",
+     "v": 2829,
+     "u": "https://www.amazon.com.br/dp/B0CGY57KKM",
+     "i": "https://m.media-amazon.com/images/I/81JnCaFLWkL._AC_UL320_.jpg"
+    },
+    {
+     "num": 23,
+     "asin": "B0837436BH",
+     "n": "Decantador de uísque Royal Reserve",
+     "fav": 1,
+     "p": 391,
+     "r": "4,8",
+     "v": 839,
+     "u": "https://www.amazon.com.br/dp/B0837436BH",
+     "i": "https://m.media-amazon.com/images/I/81oEe8NMKML._AC_UL320_.jpg"
+    },
+    {
+     "num": 24,
+     "asin": "B002XQ1X4G",
+     "n": "Perfume 1 Million 100 ml",
+     "fav": 1,
+     "p": 394,
+     "r": "4,5",
+     "v": 23185,
+     "u": "https://www.amazon.com.br/dp/B002XQ1X4G",
+     "i": "https://m.media-amazon.com/images/I/61YdQ2CluHL._AC_UL320_.jpg"
+    },
+    {
+     "num": 25,
+     "asin": "B074Z9QH5F",
+     "n": "Perfume 212 VIP Black, Carolina Herrera 100 ml",
+     "fav": 1,
+     "p": 422,
+     "r": "4,7",
+     "v": 3435,
+     "u": "https://www.amazon.com.br/dp/B074Z9QH5F",
+     "i": "https://m.media-amazon.com/images/I/61CyegfVmHL._AC_UL320_.jpg"
+    },
+    {
+     "num": 26,
+     "asin": "B081ZB6XRB",
+     "n": "Vitrola Chrome com Bluetooth",
+     "fav": 0,
+     "p": 469,
+     "r": "4,7",
+     "v": 4429,
+     "u": "https://www.amazon.com.br/dp/B081ZB6XRB",
+     "i": "https://m.media-amazon.com/images/I/51uRBTAJoaL._AC_UL320_.jpg"
+    },
+    {
+     "num": 27,
+     "asin": "B01FCZX9JQ",
+     "n": "Óculos de sol Ray-Ban",
+     "fav": 1,
+     "p": 499,
+     "r": "4,8",
+     "v": 176,
+     "u": "https://www.amazon.com.br/dp/B01FCZX9JQ",
+     "i": "https://m.media-amazon.com/images/I/41dM-7j52TL._AC_UL320_.jpg"
+    },
+    {
+     "num": 28,
+     "asin": "B0DYJKTHYF",
+     "n": "Smartwatch Amazfit Bip 6",
+     "fav": 0,
+     "p": 560,
+     "r": "4,5",
+     "v": 7522,
+     "u": "https://www.amazon.com.br/dp/B0DYJKTHYF",
+     "i": "https://m.media-amazon.com/images/I/61UvVTN0IEL._AC_UL320_.jpg"
+    },
+    {
+     "num": 29,
+     "asin": "B0DSCJ1C9S",
+     "n": "Mala de bordo Samsonite",
+     "fav": 0,
+     "p": 588,
+     "r": "4,8",
+     "v": 504,
+     "u": "https://www.amazon.com.br/dp/B0DSCJ1C9S",
+     "i": "https://m.media-amazon.com/images/I/417ak69+jxL._AC_UL320_.jpg"
+    },
+    {
+     "num": 30,
+     "asin": "B0F7T2Y46Y",
+     "n": "Caixa de som JBL Flip 7",
+     "fav": 0,
+     "p": 589,
+     "r": "4,8",
+     "v": 848,
+     "u": "https://www.amazon.com.br/dp/B0F7T2Y46Y",
+     "i": "https://m.media-amazon.com/images/I/61S6CABfB7L._AC_UL320_.jpg"
+    },
+    {
+     "num": 31,
+     "asin": "B08G4MHBLJ",
+     "n": "Kit churrasco Poligo 26 peças em maleta",
+     "fav": 1,
+     "p": 754,
+     "r": "4,4",
+     "v": 127,
+     "u": "https://www.amazon.com.br/dp/B08G4MHBLJ",
+     "i": "https://m.media-amazon.com/images/I/81JMQ+k4L3L._AC_UL320_.jpg"
+    },
+    {
+     "num": 32,
+     "asin": "B0G4SL3W21",
+     "n": "Kindle 16 GB",
+     "fav": 0,
+     "p": 899,
+     "r": "4,8",
+     "v": 913,
+     "u": "https://www.amazon.com.br/dp/B0G4SL3W21",
+     "i": "https://m.media-amazon.com/images/I/61g3fIAr0PL._AC_UL320_.jpg"
+    },
+    {
+     "num": 33,
+     "asin": "B0DFY6JWWZ",
+     "n": "Câmera GoPro HERO13",
+     "fav": 0,
+     "p": 2999,
+     "r": "4,7",
+     "v": 1513,
+     "u": "https://www.amazon.com.br/dp/B0DFY6JWWZ",
+     "i": "https://m.media-amazon.com/images/I/81Vs1awEv+L._AC_UL320_.jpg"
+    }
+   ]
+  ]
+ ]
+}

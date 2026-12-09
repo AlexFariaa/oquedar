@@ -1,0 +1,979 @@
+{
+  "slug": "presente-para-marido",
+  "status": "agendado",
+  "data": "2026-12-10",
+  "publicar": "2026-12-10T07:00:00-03:00",
+  "titulo": "Presente para marido: 33 ideias para surpreender em qualquer data",
+  "titleTagCompleto": "Presente para marido: 33 ideias de aniversário e Natal",
+  "desc": "Presente para marido: 33 ideias por faixa de preço para aniversário, bodas ou Natal, com dicas para o churrasqueiro, o vaidoso e o viajante.",
+  "palavraChave": "presente para marido",
+  "categorias": [
+    "relacionamento",
+    "genero",
+    "ocasiao"
+  ],
+  "cat": "Relacionamento",
+  "trilha": "relacionamento",
+  "trilhaAtual": "Marido",
+  "cor": "rosa",
+  "pre": "mar-",
+  "capa": {
+    "src": "imagens/capa-presente-para-marido.webp",
+    "alt": "Mulher cobrindo os olhos do marido para fazer surpresa, os dois sorrindo ao pôr do sol, ideia de presente para marido",
+    "largura": 1400,
+    "altura": 933,
+    "credito": "Lummi",
+    "autor": "lébéa"
+  },
+  "cartao": {
+    "src": "imagens/capa-presente-para-marido.webp",
+    "alt": "Mulher cobrindo os olhos do marido para fazer surpresa, os dois sorrindo ao pôr do sol, ideia de presente para marido",
+    "largura": 1400,
+    "altura": 933,
+    "credito": "Lummi",
+    "autor": "lébéa"
+  },
+  "fatos": [
+    [
+      "33 ideias",
+      "de presente para marido"
+    ],
+    [
+      "3 faixas de preço",
+      "até R$ 150, até R$ 300 e acima"
+    ],
+    [
+      "Preços da Amazon",
+      "conferidos em 08/12/2026"
+    ]
+  ],
+  "pouco": [
+    [
+      19,
+      "Melhor no geral",
+      "Útil todos os dias e já vem em caixa."
+    ],
+    [
+      6,
+      "Melhor custo",
+      "Rende muitas noites de queijos a dois."
+    ],
+    [
+      21,
+      "Mais criativo",
+      "Para montar a lembrança das corridas do Senna."
+    ]
+  ],
+  "posNemTodo": null,
+  "marcas": [
+    "o que costuma funcionar é um presente que encaixa na rotina dele",
+    "Não é o valor que faz o presente ser bom"
+  ],
+  "links": [
+    [
+      "presentes para homens de 30 anos",
+      "presentes-para-homens-30-anos.html"
+    ],
+    [
+      "presentes tecnológicos para homens",
+      "presentes-tecnologicos-para-homens.html"
+    ],
+    [
+      "presentes para quem gosta de cerveja",
+      "presentes-para-quem-gosta-de-cerveja.html"
+    ]
+  ],
+  "produtos": [
+    {
+      "nome": "Kit para barba Human",
+      "img": "imagens/posts/presente-para-marido/kit-para-barba-human.webp",
+      "alt": "Kit para barba Human com shampoo, balm e óleo, presente para marido vaidoso",
+      "cheia": false,
+      "cor": "pessego",
+      "perfil": [
+        "Barba",
+        "Cuidados"
+      ],
+      "pros": [
+        "Três produtos",
+        "Entra fácil na rotina"
+      ],
+      "contras": [
+        "Só serve para quem usa barba"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B01DTZL5Z6?tag=oquedar09-20",
+          "nota": 4.5,
+          "avaliacoes": 290,
+          "preco": 93.86,
+          "verificado": "2026-12-08"
+        }
+      }
+    },
+    {
+      "nome": "Pijama Lupo",
+      "img": "imagens/posts/presente-para-marido/pijama-curto-lupo.webp",
+      "alt": "Pijama masculino curto Lupo com camiseta azul e short",
+      "cheia": false,
+      "cor": "lavanda",
+      "perfil": [
+        "Conforto",
+        "Casa"
+      ],
+      "pros": [
+        "Modelo curto",
+        "Marca conhecida"
+      ],
+      "contras": [
+        "Precisa acertar o tamanho"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B07FGDCCGD?tag=oquedar09-20",
+          "nota": 4.7,
+          "avaliacoes": 554,
+          "preco": 111.05,
+          "verificado": "2026-12-08"
+        }
+      }
+    },
+    {
+      "nome": "Cinto de couro Bulliant",
+      "img": "imagens/posts/presente-para-marido/cinto-catraca-bulliant.webp",
+      "alt": "Cinto masculino de couro Bulliant com fivela de catraca",
+      "cheia": false,
+      "cor": "rosa",
+      "perfil": [
+        "Couro",
+        "Moda"
+      ],
+      "pros": [
+        "Ajuste por catraca",
+        "Não depende de furos"
+      ],
+      "contras": [
+        "Visual mais social"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0DGGCB94F?tag=oquedar09-20",
+          "nota": 4.6,
+          "avaliacoes": 8185,
+          "preco": 119.13,
+          "verificado": "2026-12-08"
+        }
+      }
+    },
+    {
+      "nome": "Philips OneBlade",
+      "img": "imagens/posts/presente-para-marido/philips-oneblade.webp",
+      "alt": "Barbeador e aparador elétrico Philips OneBlade",
+      "cheia": false,
+      "cor": "pessego",
+      "perfil": [
+        "Barba",
+        "Praticidade"
+      ],
+      "pros": [
+        "Raspa, apara e contorna",
+        "Fácil de usar"
+      ],
+      "contras": [
+        "As lâminas precisam de troca com o tempo"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0C2J8DQC1?tag=oquedar09-20",
+          "nota": 4.7,
+          "avaliacoes": 14229,
+          "preco": 120.6,
+          "verificado": "2026-12-08"
+        }
+      }
+    },
+    {
+      "nome": "Chinelo Kenner",
+      "img": "imagens/posts/presente-para-marido/chinelo-kenner-kivah.webp",
+      "alt": "Chinelo Kenner Kivah cinza e preto",
+      "cheia": false,
+      "cor": "lavanda",
+      "perfil": [
+        "Calçado",
+        "Lazer"
+      ],
+      "pros": [
+        "Cores discretas",
+        "Uso diário"
+      ],
+      "contras": [
+        "Precisa acertar o número"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0CKTJJ5JD?tag=oquedar09-20",
+          "nota": 4.7,
+          "avaliacoes": 452,
+          "preco": 129.9,
+          "verificado": "2026-12-08"
+        }
+      }
+    },
+    {
+      "nome": "Mochila executiva vintage Lenna's",
+      "img": "imagens/posts/presente-para-marido/mochila-lennas-vintage.webp",
+      "alt": "Mochila executiva vintage Lenna’s marrom para notebook",
+      "cheia": false,
+      "cor": "rosa",
+      "perfil": [
+        "Trabalho",
+        "Notebook"
+      ],
+      "pros": [
+        "Cabe notebook",
+        "Visual diferente"
+      ],
+      "contras": [
+        "Estilo retrô não agrada a todos"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B093RW6KHV?tag=oquedar09-20",
+          "nota": 4.7,
+          "avaliacoes": 958,
+          "preco": 142.5,
+          "verificado": "2026-12-08"
+        }
+      }
+    },
+    {
+      "nome": "Tábua de frios Lumai com acessórios",
+      "img": "imagens/posts/presente-para-marido/tabua-de-frios-lumai.webp",
+      "alt": "Tábua de frios Lumai de bambu com petisqueira e acessórios",
+      "cheia": false,
+      "cor": "pessego",
+      "perfil": [
+        "Casal",
+        "Cozinha"
+      ],
+      "pros": [
+        "Vem com acessórios",
+        "Boa para os dois"
+      ],
+      "contras": [
+        "Ocupa espaço no armário"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0FDHS48C5?tag=oquedar09-20",
+          "nota": 4.9,
+          "avaliacoes": 151,
+          "preco": 144.3,
+          "verificado": "2026-12-08"
+        }
+      }
+    },
+    {
+      "nome": "Kit de cuecas Calvin Klein",
+      "img": "imagens/posts/presente-para-marido/kit-cuecas-calvin-klein.webp",
+      "alt": "Kit com 3 cuecas trunk Calvin Klein",
+      "cheia": false,
+      "cor": "lavanda",
+      "perfil": [
+        "Moda",
+        "Dia a dia"
+      ],
+      "pros": [
+        "Três peças",
+        "Marca conhecida"
+      ],
+      "contras": [
+        "Precisa acertar o tamanho"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B085M5R821?tag=oquedar09-20",
+          "nota": 4.7,
+          "avaliacoes": 371,
+          "preco": 156.31,
+          "verificado": "2026-12-08"
+        }
+      }
+    },
+    {
+      "nome": "Roupão NY Threads",
+      "img": "imagens/posts/presente-para-marido/roupao-ny-threads.webp",
+      "alt": "Roupão masculino NY Threads com gola xale",
+      "cheia": false,
+      "cor": "rosa",
+      "perfil": [
+        "Conforto",
+        "Casa"
+      ],
+      "pros": [
+        "Toque macio",
+        "Gola xale"
+      ],
+      "contras": [
+        "Pode esquentar no calor"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B07N2WV1ZC?tag=oquedar09-20",
+          "nota": 4.6,
+          "avaliacoes": 48371,
+          "preco": 164.76,
+          "verificado": "2026-12-08"
+        }
+      }
+    },
+    {
+      "nome": "Relógio Casio digital prateado",
+      "img": "imagens/posts/presente-para-marido/relogio-casio-a158wa.webp",
+      "alt": "Relógio digital Casio A158WA prateado, estilo vintage",
+      "cheia": false,
+      "cor": "pessego",
+      "perfil": [
+        "Relógio",
+        "Retrô"
+      ],
+      "pros": [
+        "Leve",
+        "Cronômetro e alarme"
+      ],
+      "contras": [
+        "Mostrador pequeno"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B000GAYQJ0?tag=oquedar09-20",
+          "nota": 4.8,
+          "avaliacoes": 60443,
+          "preco": 165.83,
+          "verificado": "2026-12-08"
+        }
+      }
+    },
+    {
+      "nome": "Kit para vinho Oster Inspire",
+      "img": "imagens/posts/presente-para-marido/kit-para-vinho-oster.webp",
+      "alt": "Kit para vinho Oster Inspire com abridor elétrico em caixa",
+      "cheia": false,
+      "cor": "lavanda",
+      "perfil": [
+        "Vinho",
+        "Casal"
+      ],
+      "pros": [
+        "Abridor elétrico",
+        "Guarda a garrafa aberta"
+      ],
+      "contras": [
+        "Funciona a pilha"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B01N9QDKS2?tag=oquedar09-20",
+          "nota": 4.6,
+          "avaliacoes": 3630,
+          "preco": 170.9,
+          "verificado": "2026-12-08"
+        }
+      }
+    },
+    {
+      "nome": "Perfume Ralph Lauren Polo Sport",
+      "img": "imagens/posts/presente-para-marido/perfume-polo-sport.webp",
+      "alt": "Perfume masculino Ralph Lauren Polo Sport",
+      "cheia": false,
+      "cor": "rosa",
+      "perfil": [
+        "Perfume",
+        "Frescor"
+      ],
+      "pros": [
+        "Cheiro cítrico",
+        "Bom para o dia"
+      ],
+      "contras": [
+        "Perfil esportivo"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0F67HS3N7?tag=oquedar09-20",
+          "nota": 4.5,
+          "avaliacoes": 448,
+          "preco": 239.58,
+          "verificado": "2026-12-08"
+        }
+      }
+    },
+    {
+      "nome": "Boné Tommy Hilfiger",
+      "img": "imagens/posts/presente-para-marido/bone-tommy-hilfiger.webp",
+      "alt": "Boné vermelho Tommy Hilfiger",
+      "cheia": false,
+      "cor": "pessego",
+      "perfil": [
+        "Moda",
+        "Passeio"
+      ],
+      "pros": [
+        "Marca conhecida",
+        "Fácil de usar"
+      ],
+      "contras": [
+        "A cor chama atenção"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B07W8RTT5J?tag=oquedar09-20",
+          "nota": 4.6,
+          "avaliacoes": 1961,
+          "preco": 250.7,
+          "verificado": "2026-12-08"
+        }
+      }
+    },
+    {
+      "nome": "Jaqueta corta-vento Champion",
+      "img": "imagens/posts/presente-para-marido/jaqueta-champion.webp",
+      "alt": "Jaqueta corta-vento masculina Champion vermelha",
+      "cheia": false,
+      "cor": "lavanda",
+      "perfil": [
+        "Moda",
+        "Viagem"
+      ],
+      "pros": [
+        "Leve",
+        "Fácil de guardar"
+      ],
+      "contras": [
+        "Não é para frio forte"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B07DGSR29J?tag=oquedar09-20",
+          "nota": 4.6,
+          "avaliacoes": 5139,
+          "preco": 251.22,
+          "verificado": "2026-12-08"
+        }
+      }
+    },
+    {
+      "nome": "Tênis casual de couro Democrata",
+      "img": "imagens/posts/presente-para-marido/tenis-democrata-denim-jake.webp",
+      "alt": "Tênis casual de couro Democrata Denim Jake marrom",
+      "cheia": false,
+      "cor": "rosa",
+      "perfil": [
+        "Calçado",
+        "Couro"
+      ],
+      "pros": [
+        "Vai do trabalho ao passeio",
+        "Visual arrumado"
+      ],
+      "contras": [
+        "Precisa acertar o número"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0BB8422QV?tag=oquedar09-20",
+          "nota": 4.6,
+          "avaliacoes": 215,
+          "preco": 256.4,
+          "verificado": "2026-12-08"
+        }
+      }
+    },
+    {
+      "nome": "Fone JBL Tune 730BT",
+      "img": "imagens/posts/presente-para-marido/fone-jbl-tune-730bt.webp",
+      "alt": "Fone Bluetooth JBL Tune 730BT preto",
+      "cheia": false,
+      "cor": "pessego",
+      "perfil": [
+        "Música",
+        "Trabalho"
+      ],
+      "pros": [
+        "Até 76 horas de bateria",
+        "Sem fio"
+      ],
+      "contras": [
+        "Cobre as orelhas e pode esquentar"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0GR11L1VP?tag=oquedar09-20",
+          "nota": 4.8,
+          "avaliacoes": 756,
+          "preco": 262.94,
+          "verificado": "2026-12-08"
+        }
+      }
+    },
+    {
+      "nome": "Garrafa térmica Stanley Classic",
+      "img": "imagens/posts/presente-para-marido/garrafa-stanley-classic.webp",
+      "alt": "Garrafa térmica Stanley Classic verde em aço inox",
+      "cheia": false,
+      "cor": "lavanda",
+      "perfil": [
+        "Térmica",
+        "Viagem"
+      ],
+      "pros": [
+        "Até 24 horas",
+        "Aço inox"
+      ],
+      "contras": [
+        "Pesa na mochila"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B09541H43Z?tag=oquedar09-20",
+          "nota": 4.6,
+          "avaliacoes": 5021,
+          "preco": 269.7,
+          "verificado": "2026-12-08"
+        }
+      }
+    },
+    {
+      "nome": "Estojo porta-relógios Kamier",
+      "img": "imagens/posts/presente-para-marido/estojo-relogios-kamier.webp",
+      "alt": "Estojo porta-relógios Kamier de couro com senha",
+      "cheia": false,
+      "cor": "rosa",
+      "perfil": [
+        "Coleção",
+        "Viagem"
+      ],
+      "pros": [
+        "Quatro vagas",
+        "Fecho com senha"
+      ],
+      "contras": [
+        "Só faz sentido para quem tem relógios"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0CNP4NJG3?tag=oquedar09-20",
+          "nota": 4.8,
+          "avaliacoes": 1100,
+          "preco": 278.48,
+          "verificado": "2026-12-08"
+        }
+      }
+    },
+    {
+      "nome": "Kit de copos de uísque Mixology & Craft",
+      "img": "imagens/posts/presente-para-marido/copos-whisky-mixology.webp",
+      "alt": "Kit de copos de uísque Mixology & Craft em caixa de presente para marido",
+      "cheia": false,
+      "cor": "pessego",
+      "perfil": [
+        "Uísque",
+        "Presente"
+      ],
+      "pros": [
+        "Caixa de madeira",
+        "Pedras para gelar"
+      ],
+      "contras": [
+        "Para quem bebe uísque"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B08F7L8S2R?tag=oquedar09-20",
+          "nota": 4.8,
+          "avaliacoes": 1876,
+          "preco": 286.3,
+          "verificado": "2026-12-08"
+        }
+      }
+    },
+    {
+      "nome": "Carteira Tommy Hilfiger",
+      "img": "imagens/posts/presente-para-marido/carteira-tommy-hilfiger.webp",
+      "alt": "Carteira masculina Tommy Hilfiger de couro preto",
+      "cheia": false,
+      "cor": "lavanda",
+      "perfil": [
+        "Couro",
+        "Todo dia"
+      ],
+      "pros": [
+        "Bloqueio RFID",
+        "Vem em caixa de presente"
+      ],
+      "contras": [
+        "Modelo fino leva menos coisas"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0731YSR4B?tag=oquedar09-20",
+          "nota": 4.6,
+          "avaliacoes": 1377,
+          "preco": 309.59,
+          "verificado": "2026-12-08"
+        }
+      }
+    },
+    {
+      "nome": "Cafeteira TRES LOV 3 Corações",
+      "img": "imagens/posts/presente-para-marido/cafeteira-tres-lov.webp",
+      "alt": "Cafeteira TRES LOV 3 Corações vermelha",
+      "cheia": false,
+      "cor": "rosa",
+      "perfil": [
+        "Café",
+        "Cozinha"
+      ],
+      "pros": [
+        "Compacta",
+        "Várias bebidas"
+      ],
+      "contras": [
+        "Usa cápsulas próprias"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0BZWXJ1WX?tag=oquedar09-20",
+          "nota": 4.8,
+          "avaliacoes": 3509,
+          "preco": 339.65,
+          "verificado": "2026-12-08"
+        }
+      }
+    },
+    {
+      "nome": "LEGO McLaren de Ayrton Senna",
+      "img": "imagens/posts/presente-para-marido/lego-mclaren-senna.webp",
+      "alt": "LEGO McLaren MP4/4 com minifigura de Ayrton Senna, presente criativo para marido",
+      "cheia": false,
+      "cor": "pessego",
+      "perfil": [
+        "Colecionar",
+        "Carros"
+      ],
+      "pros": [
+        "Minifigura do Senna",
+        "Vira peça de estante"
+      ],
+      "contras": [
+        "Precisa de tempo para montar"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0CGY57KKM?tag=oquedar09-20",
+          "nota": 4.9,
+          "avaliacoes": 2829,
+          "preco": 375.33,
+          "verificado": "2026-12-08"
+        }
+      }
+    },
+    {
+      "nome": "Decantador de uísque Royal Reserve",
+      "img": "imagens/posts/presente-para-marido/decantador-royal-reserve.webp",
+      "alt": "Decantador de uísque Royal Reserve com copos em caixa de madeira",
+      "cheia": false,
+      "cor": "lavanda",
+      "perfil": [
+        "Uísque",
+        "Bar"
+      ],
+      "pros": [
+        "Conjunto completo",
+        "Bonito no bar"
+      ],
+      "contras": [
+        "Ocupa espaço"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0837436BH?tag=oquedar09-20",
+          "nota": 4.8,
+          "avaliacoes": 839,
+          "preco": 391.41,
+          "verificado": "2026-12-08"
+        }
+      }
+    },
+    {
+      "nome": "Perfume 1 Million 100 ml",
+      "img": "imagens/posts/presente-para-marido/perfume-1-million.webp",
+      "alt": "Perfume 1 Million Paco Rabanne 100 ml",
+      "cheia": false,
+      "cor": "rosa",
+      "perfil": [
+        "Perfume",
+        "Noite"
+      ],
+      "pros": [
+        "Marcante",
+        "Frasco dourado"
+      ],
+      "contras": [
+        "Intenso para o escritório"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B002XQ1X4G?tag=oquedar09-20",
+          "nota": 4.5,
+          "avaliacoes": 23185,
+          "preco": 394.24,
+          "verificado": "2026-12-08"
+        }
+      }
+    },
+    {
+      "nome": "Perfume 212 VIP Black, Carolina Herrera 100 ml",
+      "img": "imagens/posts/presente-para-marido/perfume-212-vip-black.webp",
+      "alt": "Perfume 212 VIP Black Carolina Herrera 100 ml",
+      "cheia": false,
+      "cor": "pessego",
+      "perfil": [
+        "Perfume",
+        "Romântico"
+      ],
+      "pros": [
+        "Intenso",
+        "Para ocasiões especiais"
+      ],
+      "contras": [
+        "Melhor escolher se ele gosta de cheiro forte"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B074Z9QH5F?tag=oquedar09-20",
+          "nota": 4.7,
+          "avaliacoes": 3435,
+          "preco": 422.75,
+          "verificado": "2026-12-08"
+        }
+      }
+    },
+    {
+      "nome": "Vitrola Chrome com Bluetooth",
+      "img": "imagens/posts/presente-para-marido/vitrola-chrome.webp",
+      "alt": "Vitrola Chrome marrom com Bluetooth, presente para marido que ama música",
+      "cheia": false,
+      "cor": "lavanda",
+      "perfil": [
+        "Vinil",
+        "Casal"
+      ],
+      "pros": [
+        "Bluetooth e rádio",
+        "Bivolt"
+      ],
+      "contras": [
+        "Os discos são comprados à parte"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B081ZB6XRB?tag=oquedar09-20",
+          "nota": 4.7,
+          "avaliacoes": 4429,
+          "preco": 469,
+          "verificado": "2026-12-08"
+        }
+      }
+    },
+    {
+      "nome": "Óculos de sol Ray-Ban",
+      "img": "imagens/posts/presente-para-marido/oculos-ray-ban-chris.webp",
+      "alt": "Óculos de sol Ray-Ban Chris masculino",
+      "cheia": false,
+      "cor": "rosa",
+      "perfil": [
+        "Óculos",
+        "Estilo"
+      ],
+      "pros": [
+        "Clássico",
+        "Combina com tudo"
+      ],
+      "contras": [
+        "Caimento varia com o rosto"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B01FCZX9JQ?tag=oquedar09-20",
+          "nota": 4.8,
+          "avaliacoes": 176,
+          "preco": 499.9,
+          "verificado": "2026-12-08"
+        }
+      }
+    },
+    {
+      "nome": "Smartwatch Amazfit Bip 6",
+      "img": "imagens/posts/presente-para-marido/smartwatch-amazfit-bip-6.webp",
+      "alt": "Smartwatch Amazfit Bip 6 preto",
+      "cheia": false,
+      "cor": "pessego",
+      "perfil": [
+        "Treino",
+        "Saúde"
+      ],
+      "pros": [
+        "GPS",
+        "Até 14 dias de bateria"
+      ],
+      "contras": [
+        "Precisa do aplicativo no celular"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0DYJKTHYF?tag=oquedar09-20",
+          "nota": 4.5,
+          "avaliacoes": 7522,
+          "preco": 560.06,
+          "verificado": "2026-12-08"
+        }
+      }
+    },
+    {
+      "nome": "Mala de bordo Samsonite",
+      "img": "imagens/posts/presente-para-marido/mala-samsonite-fiero.webp",
+      "alt": "Mala de bordo Samsonite Fiero preta com rodinhas",
+      "cheia": false,
+      "cor": "lavanda",
+      "perfil": [
+        "Viagem",
+        "Casal"
+      ],
+      "pros": [
+        "Quatro rodinhas",
+        "Rígida"
+      ],
+      "contras": [
+        "Confira as medidas da companhia aérea"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0DSCJ1C9S?tag=oquedar09-20",
+          "nota": 4.8,
+          "avaliacoes": 504,
+          "preco": 588.9,
+          "verificado": "2026-12-08"
+        }
+      }
+    },
+    {
+      "nome": "Caixa de som JBL Flip 7",
+      "img": "imagens/posts/presente-para-marido/jbl-flip-7.webp",
+      "alt": "Caixa de som JBL Flip 7 preta",
+      "cheia": false,
+      "cor": "rosa",
+      "perfil": [
+        "Música",
+        "Lazer"
+      ],
+      "pros": [
+        "À prova d’água",
+        "Até 16 horas"
+      ],
+      "contras": [
+        "Som de caixa portátil"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0F7T2Y46Y?tag=oquedar09-20",
+          "nota": 4.8,
+          "avaliacoes": 848,
+          "preco": 589.9,
+          "verificado": "2026-12-08"
+        }
+      }
+    },
+    {
+      "nome": "Kit churrasco Poligo 26 peças em maleta",
+      "img": "imagens/posts/presente-para-marido/kit-churrasco-poligo.webp",
+      "alt": "Kit churrasco Poligo 26 peças em maleta de alumínio, presente para marido churrasqueiro",
+      "cheia": false,
+      "cor": "pessego",
+      "perfil": [
+        "Churrasco",
+        "Presente"
+      ],
+      "pros": [
+        "26 peças",
+        "Maleta de alumínio"
+      ],
+      "contras": [
+        "Investimento alto"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B08G4MHBLJ?tag=oquedar09-20",
+          "nota": 4.4,
+          "avaliacoes": 127,
+          "preco": 754.66,
+          "verificado": "2026-12-08"
+        }
+      }
+    },
+    {
+      "nome": "Kindle 16 GB",
+      "img": "imagens/posts/presente-para-marido/kindle-16gb.webp",
+      "alt": "Kindle 16 GB grafite",
+      "cheia": false,
+      "cor": "lavanda",
+      "perfil": [
+        "Leitura",
+        "Viagem"
+      ],
+      "pros": [
+        "Bateria de semanas",
+        "Tela antirreflexo"
+      ],
+      "contras": [
+        "Livros comprados à parte"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0G4SL3W21?tag=oquedar09-20",
+          "nota": 4.8,
+          "avaliacoes": 913,
+          "preco": 899,
+          "verificado": "2026-12-08"
+        }
+      }
+    },
+    {
+      "nome": "Câmera GoPro HERO13",
+      "img": "imagens/posts/presente-para-marido/gopro-hero13.webp",
+      "alt": "Câmera de ação GoPro HERO13 Black com acessórios",
+      "cheia": false,
+      "cor": "rosa",
+      "perfil": [
+        "Aventura",
+        "Viagem"
+      ],
+      "pros": [
+        "Filma em 5,3K",
+        "Vem com acessórios"
+      ],
+      "contras": [
+        "É o item mais caro da lista"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0DFY6JWWZ?tag=oquedar09-20",
+          "nota": 4.7,
+          "avaliacoes": 1513,
+          "preco": 2999,
+          "verificado": "2026-12-08"
+        }
+      }
+    }
+  ]
+}

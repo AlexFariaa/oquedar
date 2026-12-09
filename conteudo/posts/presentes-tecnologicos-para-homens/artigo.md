@@ -160,7 +160,7 @@ Aposte em um hobby em vez de um aparelho comum. O termômetro de churrasco, a vi
 
 ### Vale a pena dar presente tecnológico no amigo secreto?
 
-Vale, desde que o item não dependa de gosto muito específico. Power bank, lanterna e compressor são úteis para quase todo mundo e cabem nos valores mais comuns. Para outras ideias, veja a sugestão de presente de Natal por faixa de preço.
+Vale, desde que o item não dependa de gosto muito específico. Power bank, lanterna e compressor são úteis para quase todo mundo e cabem nos valores mais comuns. Para outras ideias, veja a sugestão de presente de Natal por faixa de preço. Se o homem em questão é o seu marido, veja também nossas ideias de presente para marido.
 
 ## Um presente que continua em uso depois da festa
 
