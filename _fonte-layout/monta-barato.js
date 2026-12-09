@@ -208,7 +208,7 @@ const post = {
   fatos: [['34 ideias', 'de presente barato até R$ 100'], ['2 faixas de preço', 'até R$ 50 e de R$ 50 a R$ 100'], ['Preços da Amazon', 'conferidos em 09/12/2026']],
   pouco: [[idx('8550807567'), 'Melhor no geral', 'Best-seller com quase 30 mil avaliações.'], [idx('B0HL254LZ3'), 'Melhor custo', 'O mais barato da lista e serve para quase todo mundo.'], [idx('B0GWKDN1GZ'), 'Mais criativo', 'Um astronauta que projeta estrelas no teto.']],
   posNemTodo: null,
-  marcas: ['Presente barato não precisa ser sem graça', 'um bilhete escrito à mão'],
+  marcas: ['Presente barato não é sinônimo de presente sem graça', 'um bilhete escrito à mão'],
   links: [['sugestão de presente de Natal por faixa de preço', 'sugestao-de-presente-de-natal.html'], ['presente para amigo secreto criativo', 'presente-para-amigo-secreto-criativo.html'], ['presente para chefe', 'presente-para-chefe.html'], ['presente para professor', 'presente-para-professor.html']],
   produtos,
 };
