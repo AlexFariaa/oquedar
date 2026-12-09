@@ -278,4 +278,6 @@ Perfume, carteira, fone e relógio são escolhas seguras. Se quiser surpreender,
 
 No fim, o que ele vai lembrar é do cuidado. Daquele detalhe que só você percebeu, da piada interna no cartão, do café servido na cafeteira nova.
 
+E se a troca de presentes for dos dois lados, ele pode se inspirar nas nossas ideias de presente para esposa.
+
 Entre as opções desta lista, com certeza alguma vai fazer ele pensar: "isso tem tudo a ver comigo".

@@ -1,0 +1,371 @@
+{
+ "data": "2026-12-08",
+ "loja": "Amazon",
+ "grupos": [
+  [
+   "Até R$ 250",
+   [
+    {
+     "num": 1,
+     "asin": "B0DK9Y69SM",
+     "n": "Colar de zircônia azul Coração do Oceano",
+     "p": 64,
+     "r": "4,7",
+     "v": 32,
+     "u": "https://www.amazon.com.br/dp/B0DK9Y69SM",
+     "i": "https://m.media-amazon.com/images/I/51BdlzdbA1L._AC_SX522_.jpg"
+    },
+    {
+     "num": 2,
+     "asin": "B0GL4H337K",
+     "n": "Conjunto colar e brincos ponto de luz",
+     "p": 80,
+     "r": "5,0",
+     "v": 22,
+     "u": "https://www.amazon.com.br/dp/B0GL4H337K",
+     "i": "https://m.media-amazon.com/images/I/61i9TPjxSqL._AC_UL320_.jpg"
+    },
+    {
+     "num": 3,
+     "asin": "B07V473J89",
+     "n": "Caixa de música para esposa",
+     "p": 115,
+     "r": "4,5",
+     "v": 593,
+     "u": "https://www.amazon.com.br/dp/B07V473J89",
+     "i": "https://m.media-amazon.com/images/I/71OyGB0dQGL._AC_UL320_.jpg"
+    },
+    {
+     "num": 4,
+     "asin": "B0D4LZ9TP6",
+     "n": "Kit 15 bombas de banho",
+     "p": 127,
+     "r": "4,5",
+     "v": 842,
+     "u": "https://www.amazon.com.br/dp/B0D4LZ9TP6",
+     "i": "https://m.media-amazon.com/images/I/71JZ84GYD2L._AC_SX522_.jpg"
+    },
+    {
+     "num": 5,
+     "asin": "B0BXD49VMX",
+     "n": "Cesta de presente azul para mulher",
+     "p": 144,
+     "r": "4,7",
+     "v": 121,
+     "u": "https://www.amazon.com.br/dp/B0BXD49VMX",
+     "i": "https://m.media-amazon.com/images/I/71RMpdIERIL._AC_SX569_.jpg"
+    },
+    {
+     "num": 6,
+     "asin": "B0FDHS48C5",
+     "n": "Tábua de frios LUMAI",
+     "p": 144,
+     "r": "4,9",
+     "v": 151,
+     "u": "https://www.amazon.com.br/dp/B0FDHS48C5",
+     "i": "https://m.media-amazon.com/images/I/71R+W7XfVBL._AC_UL320_.jpg"
+    },
+    {
+     "num": 7,
+     "asin": "B07F6LX5CC",
+     "n": "Modelador de cachos Taiff Curves",
+     "p": 164,
+     "r": "4,8",
+     "v": 18850,
+     "u": "https://www.amazon.com.br/dp/B07F6LX5CC",
+     "i": "https://m.media-amazon.com/images/I/51DTuoHiFQL._AC_UL320_.jpg"
+    },
+    {
+     "num": 8,
+     "asin": "B07ZK5J1BQ",
+     "n": "Prancha Philips ThermoProtect",
+     "p": 189,
+     "r": "4,8",
+     "v": 216,
+     "u": "https://www.amazon.com.br/dp/B07ZK5J1BQ",
+     "i": "https://m.media-amazon.com/images/I/51yP9U6vL3L._AC_UL320_.jpg"
+    },
+    {
+     "num": 9,
+     "asin": "B09C8VNWBP",
+     "n": "Perfume Lattafa Yara",
+     "p": 190,
+     "r": "4,6",
+     "v": 48141,
+     "u": "https://www.amazon.com.br/dp/B09C8VNWBP",
+     "i": "https://m.media-amazon.com/images/I/61QFvUF8ylL._AC_UL320_.jpg"
+    },
+    {
+     "num": 10,
+     "asin": "B0CVCF2J9Q",
+     "n": "Smartwatch Samsung Galaxy Fit3",
+     "p": 198,
+     "r": "4,8",
+     "v": 14742,
+     "u": "https://www.amazon.com.br/dp/B0CVCF2J9Q",
+     "i": "https://m.media-amazon.com/images/I/61q0Aiz1nXL._AC_UL320_.jpg"
+    },
+    {
+     "num": 11,
+     "asin": "B0FMY1RZ61",
+     "n": "Kit presente girassol 9 peças",
+     "p": 202,
+     "r": "4,8",
+     "v": 175,
+     "u": "https://www.amazon.com.br/dp/B0FMY1RZ61",
+     "i": "https://m.media-amazon.com/images/I/71-Ip0p9VjL._AC_SX569_.jpg"
+    },
+    {
+     "num": 12,
+     "asin": "B0C3V5X3QT",
+     "n": "Fone JBL Tune 520BT",
+     "p": 215,
+     "r": "4,8",
+     "v": 29935,
+     "u": "https://www.amazon.com.br/dp/B0C3V5X3QT",
+     "i": "https://m.media-amazon.com/images/I/61R9ECIaDyL._AC_UL320_.jpg"
+    },
+    {
+     "num": 13,
+     "asin": "B0G63QTWRW",
+     "n": "Cesta spa céu estrelado com colar",
+     "p": 244,
+     "r": "4,8",
+     "v": 1738,
+     "u": "https://www.amazon.com.br/dp/B0G63QTWRW",
+     "i": "https://m.media-amazon.com/images/I/71os-h0xhuL._AC_SX569_.jpg"
+    },
+    {
+     "num": 14,
+     "asin": "B095PXP76W",
+     "n": "Kit Victoria’s Secret Bare Vanilla",
+     "p": 246,
+     "r": "4,7",
+     "v": 2034,
+     "u": "https://www.amazon.com.br/dp/B095PXP76W",
+     "i": "https://m.media-amazon.com/images/I/71UdFAXC9BL._AC_UL320_.jpg"
+    },
+    {
+     "num": 15,
+     "asin": "B09Q4L157D",
+     "n": "LEGO Orquídea",
+     "p": 246,
+     "r": "4,9",
+     "v": 22143,
+     "u": "https://www.amazon.com.br/dp/B09Q4L157D",
+     "i": "https://m.media-amazon.com/images/I/71iY-AO2D1L._AC_UL320_.jpg"
+    }
+   ]
+  ],
+  [
+   "R$ 250 a 500",
+   [
+    {
+     "num": 16,
+     "asin": "B0CMYP5VJ1",
+     "n": "Kit presente Natura Essencial",
+     "p": 254,
+     "r": "4,8",
+     "v": 33,
+     "u": "https://www.amazon.com.br/dp/B0CMYP5VJ1",
+     "i": "https://m.media-amazon.com/images/I/61UreEwHjmL._AC_UL320_.jpg"
+    },
+    {
+     "num": 17,
+     "asin": "B0FKFW7G4L",
+     "n": "Conjunto de pijama de cetim 5 peças",
+     "p": 277,
+     "r": "4,6",
+     "v": 289,
+     "u": "https://www.amazon.com.br/dp/B0FKFW7G4L",
+     "i": "https://m.media-amazon.com/images/I/618zWHXoEcL._AC_SX385_.jpg"
+    },
+    {
+     "num": 18,
+     "asin": "B08BT5M9QC",
+     "n": "Nécessaire Kipling",
+     "p": 280,
+     "r": "4,7",
+     "v": 125,
+     "u": "https://www.amazon.com.br/dp/B08BT5M9QC",
+     "i": "https://m.media-amazon.com/images/I/71FsOam2u2L._AC_UL320_.jpg"
+    },
+    {
+     "num": 19,
+     "asin": "B0BGQL5B3Q",
+     "n": "LEGO Buquê de flores silvestres",
+     "p": 297,
+     "r": "4,9",
+     "v": 8030,
+     "u": "https://www.amazon.com.br/dp/B0BGQL5B3Q",
+     "i": "https://m.media-amazon.com/images/I/818UxJzyshL._AC_UL320_.jpg"
+    },
+    {
+     "num": 20,
+     "asin": "B0GRCKS9Z3",
+     "n": "Escova secadora Taiff Tourmaline",
+     "p": 298,
+     "r": "4,7",
+     "v": 78,
+     "u": "https://www.amazon.com.br/dp/B0GRCKS9Z3",
+     "i": "https://m.media-amazon.com/images/I/515RsWwLpTL._AC_UL320_.jpg"
+    },
+    {
+     "num": 21,
+     "asin": "B07D6K7282",
+     "n": "Rosa encantada da Bela e a Fera na cúpula",
+     "p": 299,
+     "r": "4,6",
+     "v": 3483,
+     "u": "https://www.amazon.com.br/dp/B07D6K7282",
+     "i": "https://m.media-amazon.com/images/I/61XypRvz3aL._AC_UL320_.jpg"
+    },
+    {
+     "num": 22,
+     "asin": "B008SBKTZ4",
+     "n": "Perfume La Vie est Belle",
+     "p": 318,
+     "r": "4,6",
+     "v": 29035,
+     "u": "https://www.amazon.com.br/dp/B008SBKTZ4",
+     "i": "https://m.media-amazon.com/images/I/51Vxh1QRSJL._AC_UL320_.jpg"
+    },
+    {
+     "num": 23,
+     "asin": "B07XDKDV43",
+     "n": "Colar Rommanel",
+     "p": 327,
+     "r": "4,9",
+     "v": 36,
+     "u": "https://www.amazon.com.br/dp/B07XDKDV43",
+     "i": "https://m.media-amazon.com/images/I/41CFoqVjGxS._AC_UL320_.jpg"
+    },
+    {
+     "num": 24,
+     "asin": "B097YTKJG5",
+     "n": "Bolsa tiracolo Calvin Klein",
+     "p": 363,
+     "r": "4,6",
+     "v": 1367,
+     "u": "https://www.amazon.com.br/dp/B097YTKJG5",
+     "i": "https://m.media-amazon.com/images/I/8141VkzXf7L._AC_SX385_.jpg"
+    },
+    {
+     "num": 25,
+     "asin": "B0D2MN6J9B",
+     "n": "Porta-joias Kendal",
+     "p": 412,
+     "r": "4,7",
+     "v": 27,
+     "u": "https://www.amazon.com.br/dp/B0D2MN6J9B",
+     "i": "https://m.media-amazon.com/images/I/71AzoMWPfgL._AC_UL320_.jpg"
+    },
+    {
+     "num": 26,
+     "asin": "B08HZFHGTS",
+     "n": "Óculos de sol Ray-Ban",
+     "p": 438,
+     "r": "4,6",
+     "v": 5791,
+     "u": "https://www.amazon.com.br/dp/B08HZFHGTS",
+     "i": "https://m.media-amazon.com/images/I/51svKL7UrOL._AC_UL320_.jpg"
+    },
+    {
+     "num": 27,
+     "asin": "B08DHW4CT9",
+     "n": "Perfume My Way Giorgio Armani",
+     "p": 441,
+     "r": "4,7",
+     "v": 6241,
+     "u": "https://www.amazon.com.br/dp/B08DHW4CT9",
+     "i": "https://m.media-amazon.com/images/I/61rNxZ4QCrL._AC_UL320_.jpg"
+    },
+    {
+     "num": 28,
+     "asin": "B0H2L7Z279",
+     "n": "Massageador de pescoço e ombros",
+     "p": 446,
+     "r": "4,4",
+     "v": 1741,
+     "u": "https://www.amazon.com.br/dp/B0H2L7Z279",
+     "i": "https://m.media-amazon.com/images/I/71fyCHSOzUL._AC_UL320_.jpg"
+    },
+    {
+     "num": 29,
+     "asin": "B099ZJQXMF",
+     "n": "Cafeteira Nespresso Essenza Mini",
+     "p": 474,
+     "r": "4,8",
+     "v": 2835,
+     "u": "https://www.amazon.com.br/dp/B099ZJQXMF",
+     "i": "https://m.media-amazon.com/images/I/51QP72LhToL._AC_UL320_.jpg"
+    },
+    {
+     "num": 30,
+     "asin": "B081Z6FQSW",
+     "n": "Vitrola Chrome com Bluetooth",
+     "p": 492,
+     "r": "4,7",
+     "v": 4429,
+     "u": "https://www.amazon.com.br/dp/B081Z6FQSW",
+     "i": "https://m.media-amazon.com/images/I/51wiTLTzDpL._AC_UL320_.jpg"
+    },
+    {
+     "num": 31,
+     "asin": "B0BX8V5SDW",
+     "n": "Câmera Instax Mini 12",
+     "p": 493,
+     "r": "4,8",
+     "v": 7717,
+     "u": "https://www.amazon.com.br/dp/B0BX8V5SDW",
+     "i": "https://m.media-amazon.com/images/I/61Aj10ec8KL._AC_UL320_.jpg"
+    }
+   ]
+  ],
+  [
+   "Acima de R$ 500",
+   [
+    {
+     "num": 32,
+     "asin": "B0DJCFZWMB",
+     "n": "Pijama Victoria’s Secret",
+     "p": 512,
+     "r": "4,7",
+     "v": 590,
+     "u": "https://www.amazon.com.br/dp/B0DJCFZWMB",
+     "i": "https://m.media-amazon.com/images/I/71L3Sn+F8sL._AC_UL320_.jpg"
+    },
+    {
+     "num": 33,
+     "asin": "B0F639RXFT",
+     "n": "Pulseira Swarovski",
+     "p": 882,
+     "r": "4,6",
+     "v": 5067,
+     "u": "https://www.amazon.com.br/dp/B0F639RXFT",
+     "i": "https://m.media-amazon.com/images/I/31YMNhee2-L._AC_UL320_.jpg"
+    },
+    {
+     "num": 34,
+     "asin": "B0G4SMGD8C",
+     "n": "Kindle 16 GB",
+     "p": 899,
+     "r": "4,8",
+     "v": 916,
+     "u": "https://www.amazon.com.br/dp/B0G4SMGD8C",
+     "i": "https://m.media-amazon.com/images/I/61lnG129FeL._AC_UL320_.jpg"
+    },
+    {
+     "num": 35,
+     "asin": "B07CJDP3LP",
+     "n": "Relógio Michael Kors feminino",
+     "p": 1592,
+     "r": "4,6",
+     "v": 6561,
+     "u": "https://www.amazon.com.br/dp/B07CJDP3LP",
+     "i": "https://m.media-amazon.com/images/I/61sD+r-tWtL._AC_UL320_.jpg"
+    }
+   ]
+  ]
+ ]
+}
