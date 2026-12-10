@@ -556,3 +556,10 @@ Decisões da A.G.: fotos da Amazon podem ter o fundo retirado; preços atualizad
 - Shopee em 7 dos 33 (`pesquisa-ler-shopee.js`, API do portal com 5 s entre buscas; links pelo "Link personalizado", os 7 conferidos até o produto com `an_18314191071`). Motivos de cada ausente anotados no arquivo.
 - Só Amazon (20): muitos itens são importados ou genéricos sem marca. O Kindle 16 GB do post é o modelo 2026: no ML só revenda com entrega em janeiro, e na Shopee só o modelo 2024.
 - Aplicado em `lojas.ml` e `lojas.shopee` do `post.json` (preço da busca e data 10/12; nota do ML não lida) e o fato "Preços da Amazon" virou "3 lojas comparadas". Conferido numa cópia do site com `OQD_AGORA=2026-12-21T10:00`: 33 presentes, as três lojas na página (12 links meli.la, 7 s.shopee), nenhuma foto quebrada.
+
+## Post "Presente para quem gosta de gatos": Mercado Livre e Shopee (10/12/2026)
+- Oitavo dos 9 posts da auditoria. A pasta do post e as imagens **não** foram para o GitHub (a A.G. avisa quando postar, ver `PAUTA.md`); o `post.json` ficou atualizado no disco.
+- Busca pelo Chrome com as contas da A.G., sem captcha nem verificação. Anúncio mais de ~40% acima da Amazon ficou de fora. Muitos itens não têm marca: esses só entraram quando a foto do anúncio é a mesma do produto (mesmo desenho ou modelo).
+- Mercado Livre em 13 dos 41 (`pesquisa-gatos-ml.js`, links meli.la pelo gerador em lote; os 13 conferidos até o produto na página da etiqueta). Motivos de cada ausente anotados no arquivo.
+- Shopee em 10 dos 41 (`pesquisa-gatos-shopee.js`, API do portal com 5 s entre buscas; links pelo "Link personalizado", os 10 conferidos até o produto com `an_18314191071`). Motivos de cada ausente anotados no arquivo.
+- Aplicado em `lojas.ml` e `lojas.shopee` do `post.json` (preço da busca e data 10/12; nota do ML não lida) e o fato "Preços da Amazon" virou "3 lojas comparadas". Conferido numa cópia do site com `OQD_AGORA=2026-12-22T10:00`: 41 links da Amazon, 13 meli.la e 10 s.shopee na página. Atenção: rodar `monta-gatos.js` de novo regrava o `post.json` sem essas duas lojas.
