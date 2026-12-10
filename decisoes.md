@@ -504,3 +504,9 @@ Decisões da A.G.: fotos da Amazon podem ter o fundo retirado; preços atualizad
 - Amazon buscada e conferida com o Playwright (pedido da A.G.), sem login. Mercado Livre em 13 dos 20 e Shopee em 9, pelo Chrome com as contas dela; parecidos anotados em `pesquisa-professor-ml.js` e `-shopee.js`.
 - Categorias: Profissão, Ocasião e Preço; trilha Profissão > Professor; prefixo "prof-". Links internos: amigo secreto, sugestão de Natal e categoria Profissão; link de volta no post de chefe.
 - Capa: Magnific (stockking), 1400 x 933. Kindle com a foto sem texto de propaganda.
+
+## Auditoria dos links de afiliado (09/12/2026)
+- Amazon: os 668 links de todos os posts usam a etiqueta atual `oquedar09-20` (nenhum com a antiga oquedar-20).
+- Mercado Livre: todos em `meli.la`; amostra de 3 posts conferida no Chrome: abrem o Perfil Social `annayurigheorghiu` com `matt_word=annayurigheorghiu` e o produto certo em destaque ("Ir para produto"). É o formato atual do afiliado do ML.
+- Shopee: todos em `s.shopee.com.br`; um link por post seguido até o destino: todos com `mmp_pid=an_18314191071`.
+- Falta corrigir: os 9 posts de 10 a 24/12 estão só com Amazon (marido, esposa, presente barato, mulheres, casa, sogra, quem gosta de ler, quem gosta de gatos, casamento elegante). O modelo do presente barato saiu sem a etapa de ML e Shopee por engano; a A.G. nunca pediu isso. Completar um post por sessão, na ordem de publicação, seguindo `pesquisa-professor-ml.js` e `pesquisa-professor-shopee.js` como formato dos dados e `aplicar-loja.js` para gravar.
