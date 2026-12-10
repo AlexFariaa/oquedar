@@ -1,0 +1,1297 @@
+{
+  "slug": "presente-para-sogra",
+  "status": "agendado",
+  "data": "2026-12-18",
+  "publicar": "2026-12-18T07:00:00-03:00",
+  "titulo": "Presente para sogra: 37 ideias para aniversário e Natal",
+  "titleTagCompleto": "Presente para sogra: 37 ideias para aniversário e Natal",
+  "desc": "Presente para sogra sem erro: perfumes, semijoias, mimos de autocuidado, chocolates, livros e itens para a casa, a partir de menos de R$ 30.",
+  "palavraChave": "presente para sogra",
+  "categorias": [
+    "relacionamento",
+    "ocasiao"
+  ],
+  "cat": "Relacionamento",
+  "trilha": "relacionamento",
+  "trilhaAtual": "Sogra",
+  "cor": "lavanda",
+  "pre": "sog-",
+  "capa": {
+    "src": "imagens/capa-presente-para-sogra.webp",
+    "alt": "Sogra de cabelo grisalho e colar de pérolas rindo abraçada à nora, ideias de presente para sogra",
+    "largura": 1400,
+    "altura": 933,
+    "credito": "Magnific"
+  },
+  "cartao": {
+    "src": "imagens/capa-presente-para-sogra.webp",
+    "alt": "Sogra de cabelo grisalho e colar de pérolas rindo abraçada à nora, ideias de presente para sogra",
+    "largura": 1400,
+    "altura": 933,
+    "credito": "Magnific"
+  },
+  "fatos": [
+    [
+      "37 ideias",
+      "de presente para sogra, para aniversário e Natal"
+    ],
+    [
+      "3 faixas de preço",
+      "até R$ 80, de R$ 80 a R$ 150 e acima de R$ 150"
+    ],
+    [
+      "3 lojas comparadas",
+      "Amazon, Mercado Livre e Shopee"
+    ]
+  ],
+  "pouco": [
+    [
+      27,
+      "Melhor no geral",
+      "Pashmina elegante, com nota 4,7 em mais de 12 mil avaliações."
+    ],
+    [
+      0,
+      "Melhor custo",
+      "Três sabonetes perfumados em caixa bonita, por menos de R$ 50."
+    ],
+    [
+      32,
+      "Para mimar",
+      "Massagem com aquecimento para ela descansar de verdade."
+    ]
+  ],
+  "posNemTodo": null,
+  "marcas": [
+    "o que mais conta é mostrar que você presta atenção",
+    "um bilhete escrito à mão"
+  ],
+  "links": [
+    [
+      "presente para mulheres",
+      "presente-para-mulheres.html"
+    ],
+    [
+      "presente para casa",
+      "presente-para-casa.html"
+    ],
+    [
+      "sugestão de presente de Natal por faixa de preço",
+      "sugestao-de-presente-de-natal.html"
+    ],
+    [
+      "presente barato",
+      "presente-barato.html"
+    ],
+    [
+      "presente para marido",
+      "presente-para-marido.html"
+    ]
+  ],
+  "produtos": [
+    {
+      "nome": "Kit de sabonetes Giorno Bagno flor de laranjeira e vetiver",
+      "img": "imagens/posts/presente-para-sogra/giorno-bagno-kit-sabonetes-flor-de-laranjeira.webp",
+      "alt": "Kit com três sabonetes em barra Giorno Bagno flor de laranjeira e vetiver, presente para sogra",
+      "cheia": false,
+      "cor": "pessego",
+      "perfil": [
+        "Banho",
+        "Autocuidado"
+      ],
+      "pros": [
+        "Três barras de 100 g",
+        "Nota 4,8 em quase 1.900 avaliações"
+      ],
+      "contras": [
+        "Perfume é gosto pessoal"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B09HD3BYWV?tag=oquedar09-20",
+          "preco": 44.9,
+          "verificado": "2026-12-09",
+          "nota": 4.8,
+          "avaliacoes": 1895
+        },
+        "ml": {
+          "url": "https://meli.la/1huGyMg",
+          "preco": 43.64,
+          "verificado": "2026-12-10"
+        },
+        "shopee": {
+          "url": "https://s.shopee.com.br/80EttYnZHJ",
+          "preco": 41.99,
+          "verificado": "2026-12-10"
+        }
+      }
+    },
+    {
+      "nome": "Devocional Um tempo especial com Deus para Mulheres",
+      "img": "imagens/posts/presente-para-sogra/devocional-um-tempo-especial-com-deus-mulheres.webp",
+      "alt": "Livro devocional Um tempo especial com Deus para Mulheres",
+      "cheia": false,
+      "cor": "lavanda",
+      "perfil": [
+        "Livro",
+        "Fé"
+      ],
+      "pros": [
+        "Preço baixo",
+        "Nota 4,8 em mais de 700 avaliações"
+      ],
+      "contras": [
+        "Só para quem vive a fé"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/8580642337?tag=oquedar09-20",
+          "preco": 29.48,
+          "verificado": "2026-12-09",
+          "nota": 4.8,
+          "avaliacoes": 733
+        },
+        "ml": {
+          "url": "https://meli.la/1J32P5u",
+          "preco": 21,
+          "verificado": "2026-12-10"
+        },
+        "shopee": {
+          "url": "https://s.shopee.com.br/8VBAUTlfGQ",
+          "preco": 23.99,
+          "verificado": "2026-12-10"
+        }
+      }
+    },
+    {
+      "nome": "Carteira pequena de couro legítimo Mariart",
+      "img": "imagens/posts/presente-para-sogra/mariart-carteira-couro-porta-cartao.webp",
+      "alt": "Carteira feminina Mariart de couro legítimo com porta cartão e CNH",
+      "cheia": false,
+      "cor": "rosa",
+      "perfil": [
+        "Acessório",
+        "Couro"
+      ],
+      "pros": [
+        "Couro legítimo",
+        "Compacta, leva CNH e cartões"
+      ],
+      "contras": [
+        "Não cabe muita coisa"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B09HKW1NTP?tag=oquedar09-20",
+          "preco": 59.75,
+          "verificado": "2026-12-09",
+          "nota": 4.7,
+          "avaliacoes": 888
+        },
+        "ml": {
+          "url": "https://meli.la/1BDVXFR",
+          "preco": 62,
+          "verificado": "2026-12-10"
+        },
+        "shopee": {
+          "url": "https://s.shopee.com.br/8KrkIAmIbP",
+          "preco": 62.9,
+          "verificado": "2026-12-10"
+        }
+      }
+    },
+    {
+      "nome": "Difusor de varetas Giorno Casa flor de laranjeira",
+      "img": "imagens/posts/presente-para-sogra/giorno-casa-difusor-flor-de-laranjeira.webp",
+      "alt": "Difusor de varetas Giorno Casa com aroma de flor de laranjeira, 150 ml",
+      "cheia": false,
+      "cor": "pessego",
+      "perfil": [
+        "Aroma",
+        "Casa cheirosa"
+      ],
+      "pros": [
+        "Frasco de 150 ml",
+        "Sem chama nem tomada"
+      ],
+      "contras": [
+        "Cheiro é gosto pessoal"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B08KFQBGKB?tag=oquedar09-20",
+          "preco": 45.55,
+          "verificado": "2026-12-09",
+          "nota": 4.6,
+          "avaliacoes": 338
+        },
+        "ml": {
+          "url": "https://meli.la/2y8fTEY",
+          "preco": 40,
+          "verificado": "2026-12-10"
+        },
+        "shopee": {
+          "url": "https://s.shopee.com.br/9pgXXpiLDp",
+          "preco": 55.92,
+          "verificado": "2026-12-10"
+        }
+      }
+    },
+    {
+      "nome": "Colar de Nossa Senhora Aparecida banhado a ouro",
+      "img": "imagens/posts/presente-para-sogra/stella-vilela-colar-nossa-senhora-aparecida.webp",
+      "alt": "Colar de Nossa Senhora Aparecida semijoia banhada a ouro 18k com zircônias",
+      "cheia": false,
+      "cor": "lavanda",
+      "perfil": [
+        "Semijoia",
+        "Fé"
+      ],
+      "pros": [
+        "Banhado a ouro 18k com zircônias",
+        "Corrente de 45 cm"
+      ],
+      "contras": [
+        "Presente religioso, não serve para todas"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0CD2V67PL?tag=oquedar09-20",
+          "preco": 66.55,
+          "verificado": "2026-12-09",
+          "nota": 4.7,
+          "avaliacoes": 77
+        },
+        "ml": {
+          "url": "https://meli.la/2VAedek",
+          "preco": 83,
+          "verificado": "2026-12-10"
+        }
+      }
+    },
+    {
+      "nome": "Caixa organizadora de chá Geguton",
+      "img": "imagens/posts/presente-para-sogra/geguton-caixa-organizadora-cha.webp",
+      "alt": "Caixa organizadora de chá Geguton em aço preto fosco com três divisórias",
+      "cheia": false,
+      "cor": "rosa",
+      "perfil": [
+        "Chá",
+        "Organização"
+      ],
+      "pros": [
+        "Três divisórias com visor",
+        "Nota 4,9"
+      ],
+      "contras": [
+        "Os sachês vêm à parte"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B07BFVS885?tag=oquedar09-20",
+          "preco": 65.9,
+          "verificado": "2026-12-09",
+          "nota": 4.9,
+          "avaliacoes": 561
+        }
+      }
+    },
+    {
+      "nome": "Manta de algodão piquet Formah palha",
+      "img": "imagens/posts/presente-para-sogra/formah-manta-algodao-piquet-palha.webp",
+      "alt": "Manta decorativa Formah de algodão piquet na cor palha, 1,60 x 2,00 m",
+      "cheia": false,
+      "cor": "pessego",
+      "perfil": [
+        "Manta",
+        "Descanso"
+      ],
+      "pros": [
+        "100% algodão",
+        "Cor neutra, 1,60 x 2,00 m"
+      ],
+      "contras": [
+        "Não cobre sofá muito grande"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0G2KSX9H8?tag=oquedar09-20",
+          "preco": 65.5,
+          "verificado": "2026-12-09",
+          "nota": 4.7,
+          "avaliacoes": 123
+        },
+        "shopee": {
+          "url": "https://s.shopee.com.br/AAJOTXfJsm",
+          "preco": 78.99,
+          "verificado": "2026-12-10"
+        }
+      }
+    },
+    {
+      "nome": "Kit aromatizador elétrico com essências",
+      "img": "imagens/posts/presente-para-sogra/kit-aromatizador-eletrico-com-essencias.webp",
+      "alt": "Kit presente com aromatizador elétrico de ambiente e duas essências",
+      "cheia": false,
+      "cor": "lavanda",
+      "perfil": [
+        "Aroma",
+        "Kit presente"
+      ],
+      "pros": [
+        "Vem em caixa de presente",
+        "Duas essências inclusas"
+      ],
+      "contras": [
+        "Confira a voltagem"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B07ST327TG?tag=oquedar09-20",
+          "preco": 64.5,
+          "verificado": "2026-12-09",
+          "nota": 4.7,
+          "avaliacoes": 779
+        }
+      }
+    },
+    {
+      "nome": "Kit com 6 jogos americanos redondos marrom",
+      "img": "imagens/posts/presente-para-sogra/upshop-jogo-americano-redondo-marrom-6-pecas.webp",
+      "alt": "Kit com seis jogos americanos redondos marrom para mesa posta",
+      "cheia": false,
+      "cor": "rosa",
+      "perfil": [
+        "Mesa posta",
+        "Receber"
+      ],
+      "pros": [
+        "Seis peças de 38 cm",
+        "Limpa com pano"
+      ],
+      "contras": [
+        "Só faz sentido para quem gosta de receber"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0FBHD48TG?tag=oquedar09-20",
+          "preco": 55,
+          "verificado": "2026-12-09",
+          "nota": 4.8,
+          "avaliacoes": 579
+        }
+      }
+    },
+    {
+      "nome": "Porta-retrato Wolff prata com bambu 10 x 15 cm",
+      "img": "imagens/posts/presente-para-sogra/wolff-porta-retrato-aco-bambu-10x15.webp",
+      "alt": "Porta-retrato Wolff de aço inox prata com detalhe de bambu para foto 10 x 15 cm",
+      "cheia": false,
+      "cor": "pessego",
+      "perfil": [
+        "Foto",
+        "Lembrança afetiva"
+      ],
+      "pros": [
+        "Aço inox",
+        "Preço baixo"
+      ],
+      "contras": [
+        "A foto vem à parte"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B079T3663G?tag=oquedar09-20",
+          "preco": 36.38,
+          "verificado": "2026-12-09",
+          "nota": 4.7,
+          "avaliacoes": 317
+        },
+        "ml": {
+          "url": "https://meli.la/1zHQMjZ",
+          "preco": 37,
+          "verificado": "2026-12-10"
+        },
+        "shopee": {
+          "url": "https://s.shopee.com.br/9zzyHEfxDl",
+          "preco": 40.3,
+          "verificado": "2026-12-10"
+        }
+      }
+    },
+    {
+      "nome": "Conjunto de 6 copos Wolff Mauve 350 ml",
+      "img": "imagens/posts/presente-para-sogra/wolff-conjunto-6-copos-mauve-350ml.webp",
+      "alt": "Conjunto de seis copos de vidro Wolff Mauve de 350 ml",
+      "cheia": false,
+      "cor": "lavanda",
+      "perfil": [
+        "Copos",
+        "Receber"
+      ],
+      "pros": [
+        "Seis copos trabalhados em relevo",
+        "Visual retrô"
+      ],
+      "contras": [
+        "Vidro pede cuidado"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0DP83G4BC?tag=oquedar09-20",
+          "preco": 68.74,
+          "verificado": "2026-12-09",
+          "nota": 4.6,
+          "avaliacoes": 69
+        },
+        "ml": {
+          "url": "https://meli.la/2bsuK4y",
+          "preco": 91,
+          "verificado": "2026-12-10"
+        }
+      }
+    },
+    {
+      "nome": "Brinco de pérola Rommanel folheado a ouro",
+      "img": "imagens/posts/presente-para-sogra/rommanel-brinco-perola-folheado-ouro.webp",
+      "alt": "Brinco Rommanel folheado a ouro com pérola, presente de aniversário para sogra",
+      "cheia": false,
+      "cor": "rosa",
+      "perfil": [
+        "Semijoia",
+        "Elegância"
+      ],
+      "pros": [
+        "Clássico que combina com tudo",
+        "Marca conhecida"
+      ],
+      "contras": [
+        "Só para orelha furada"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B07XYCSFNM?tag=oquedar09-20",
+          "preco": 93.1,
+          "verificado": "2026-12-09",
+          "nota": 4.7,
+          "avaliacoes": 188
+        },
+        "ml": {
+          "url": "https://meli.la/2nXeKSN",
+          "preco": 97,
+          "verificado": "2026-12-10"
+        },
+        "shopee": {
+          "url": "https://s.shopee.com.br/7pvThHN40y",
+          "preco": 81,
+          "verificado": "2026-12-10"
+        }
+      }
+    },
+    {
+      "nome": "Conjunto de 6 xícaras de chá Porto Brasil Roma",
+      "img": "imagens/posts/presente-para-sogra/porto-brasil-6-xicaras-cha-roma-branco.webp",
+      "alt": "Conjunto Porto Brasil Roma com seis xícaras de chá brancas e pires",
+      "cheia": false,
+      "cor": "pessego",
+      "perfil": [
+        "Chá",
+        "Café com as amigas"
+      ],
+      "pros": [
+        "Seis xícaras com pires",
+        "Vai ao micro-ondas e à lava-louças"
+      ],
+      "contras": [
+        "Branco liso, sem cor"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B076VWDMQW?tag=oquedar09-20",
+          "preco": 119.41,
+          "verificado": "2026-12-09",
+          "nota": 4.5,
+          "avaliacoes": 1943
+        },
+        "ml": {
+          "url": "https://meli.la/32jxiHc",
+          "preco": 120,
+          "verificado": "2026-12-10"
+        }
+      }
+    },
+    {
+      "nome": "Hidratante e sabonetes Natura cereja e avelã",
+      "img": "imagens/posts/presente-para-sogra/natura-tododia-cereja-avela-hidratante-sabonetes.webp",
+      "alt": "Hidratante Natura cereja e avelã 400 ml com caixa de cinco sabonetes",
+      "cheia": false,
+      "cor": "lavanda",
+      "perfil": [
+        "Banho",
+        "Autocuidado"
+      ],
+      "pros": [
+        "Hidratante de 400 ml e cinco sabonetes",
+        "Produtos veganos"
+      ],
+      "contras": [
+        "Fragrância sazonal"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0888QVL22?tag=oquedar09-20",
+          "preco": 94.9,
+          "verificado": "2026-12-09",
+          "nota": 4.8,
+          "avaliacoes": 137
+        },
+        "ml": {
+          "url": "https://meli.la/2WuWuJY",
+          "preco": 88,
+          "verificado": "2026-12-10"
+        }
+      }
+    },
+    {
+      "nome": "Bule de vidro com infusor Tramontina 600 ml",
+      "img": "imagens/posts/presente-para-sogra/tramontina-bule-vidro-infusor-600ml.webp",
+      "alt": "Bule quadrado de vidro Tramontina com infusor, 600 ml",
+      "cheia": false,
+      "cor": "rosa",
+      "perfil": [
+        "Chá",
+        "Vidro"
+      ],
+      "pros": [
+        "Vidro borossilicato",
+        "Infusor incluso"
+      ],
+      "contras": [
+        "Vidro pede cuidado"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B086YGJPFC?tag=oquedar09-20",
+          "preco": 99,
+          "verificado": "2026-12-09",
+          "nota": 4.6,
+          "avaliacoes": 559
+        },
+        "ml": {
+          "url": "https://meli.la/1htdwjS",
+          "preco": 115,
+          "verificado": "2026-12-10"
+        }
+      }
+    },
+    {
+      "nome": "Livro Panelinha, de Rita Lobo",
+      "img": "imagens/posts/presente-para-sogra/livro-panelinha-receitas-que-funcionam-rita-lobo.webp",
+      "alt": "Livro Panelinha receitas que funcionam, de Rita Lobo",
+      "cheia": false,
+      "cor": "pessego",
+      "perfil": [
+        "Livro",
+        "Cozinhar por prazer"
+      ],
+      "pros": [
+        "Nota 4,9 em mais de 2 mil avaliações",
+        "Edição bonita"
+      ],
+      "contras": [
+        "Só para quem gosta de cozinhar"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/8539638517?tag=oquedar09-20",
+          "preco": 121.74,
+          "verificado": "2026-12-09",
+          "nota": 4.9,
+          "avaliacoes": 2181
+        },
+        "ml": {
+          "url": "https://meli.la/2AnSXX6",
+          "preco": 153,
+          "verificado": "2026-12-10"
+        },
+        "shopee": {
+          "url": "https://s.shopee.com.br/7fc3UyNhLx",
+          "preco": 163.26,
+          "verificado": "2026-12-10"
+        }
+      }
+    },
+    {
+      "nome": "Par de baixelas de porcelana Oxford Ryo Maresias",
+      "img": "imagens/posts/presente-para-sogra/oxford-ryo-maresias-baixelas-2-pecas.webp",
+      "alt": "Conjunto de duas baixelas de porcelana Oxford Ryo Maresias",
+      "cheia": false,
+      "cor": "lavanda",
+      "perfil": [
+        "Porcelana",
+        "Servir"
+      ],
+      "pros": [
+        "Duas peças",
+        "Visual artesanal"
+      ],
+      "contras": [
+        "Ocupa espaço no armário"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0968V3Y1K?tag=oquedar09-20",
+          "preco": 132.05,
+          "verificado": "2026-12-09",
+          "nota": 4.6,
+          "avaliacoes": 175
+        },
+        "ml": {
+          "url": "https://meli.la/1JZdM3z",
+          "preco": 97,
+          "verificado": "2026-12-10"
+        },
+        "shopee": {
+          "url": "https://s.shopee.com.br/7VIdIfOKgw",
+          "preco": 129.9,
+          "verificado": "2026-12-10"
+        }
+      }
+    },
+    {
+      "nome": "Porta-joias Songmics branco de 2 camadas",
+      "img": "imagens/posts/presente-para-sogra/songmics-porta-joias-2-camadas-branco.webp",
+      "alt": "Porta-joias Songmics branco de duas camadas com bandeja removível",
+      "cheia": false,
+      "cor": "rosa",
+      "perfil": [
+        "Joias",
+        "Organização"
+      ],
+      "pros": [
+        "Bandeja removível e forro de veludo",
+        "Nota 4,7 em quase 2.900 avaliações"
+      ],
+      "contras": [
+        "Ocupa um canto da penteadeira"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0BWJ48MDK?tag=oquedar09-20",
+          "preco": 91.47,
+          "verificado": "2026-12-09",
+          "nota": 4.7,
+          "avaliacoes": 2898
+        }
+      }
+    },
+    {
+      "nome": "Conjunto de 6 xícaras de chá Oxford Pink Sand",
+      "img": "imagens/posts/presente-para-sogra/oxford-ryo-pink-sand-6-xicaras-cha.webp",
+      "alt": "Conjunto de seis xícaras de chá com pires Oxford Ryo Pink Sand de 220 ml",
+      "cheia": false,
+      "cor": "pessego",
+      "perfil": [
+        "Chá",
+        "Porcelana"
+      ],
+      "pros": [
+        "Cor rosa delicada",
+        "Nota 4,9"
+      ],
+      "contras": [
+        "A cor não combina com toda louça"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B07T39LN9D?tag=oquedar09-20",
+          "preco": 130.1,
+          "verificado": "2026-12-09",
+          "nota": 4.9,
+          "avaliacoes": 298
+        },
+        "ml": {
+          "url": "https://meli.la/2N2RbiA",
+          "preco": 124,
+          "verificado": "2026-12-10"
+        }
+      }
+    },
+    {
+      "nome": "Kit banho spa chá branco e gengibre",
+      "img": "imagens/posts/presente-para-sogra/kit-banho-spa-cha-branco-gengibre.webp",
+      "alt": "Kit de banho spa chá branco e gengibre em caixa de madeira, presente para sogra",
+      "cheia": false,
+      "cor": "lavanda",
+      "perfil": [
+        "Spa",
+        "Autocuidado"
+      ],
+      "pros": [
+        "Chega montado em caixa",
+        "Nota 4,9"
+      ],
+      "contras": [
+        "Poucas avaliações ainda"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0DDTYSNDJ?tag=oquedar09-20",
+          "preco": 89.99,
+          "verificado": "2026-12-09",
+          "nota": 4.9,
+          "avaliacoes": 83
+        }
+      }
+    },
+    {
+      "nome": "Boleira de cristal com tampa Wolff Pearl",
+      "img": "imagens/posts/presente-para-sogra/wolff-boleira-cristal-com-tampa-pearl.webp",
+      "alt": "Prato para bolo Wolff linha Pearl com pé e tampa de cristal",
+      "cheia": false,
+      "cor": "rosa",
+      "perfil": [
+        "Sobremesa",
+        "Cristal"
+      ],
+      "pros": [
+        "Pé e tampa",
+        "Também decora a bancada"
+      ],
+      "contras": [
+        "Peça grande e delicada"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B076Z41X98?tag=oquedar09-20",
+          "preco": 147.74,
+          "verificado": "2026-12-09",
+          "nota": 4.7,
+          "avaliacoes": 791
+        },
+        "ml": {
+          "url": "https://meli.la/1Qnzq7u",
+          "preco": 179,
+          "verificado": "2026-12-10"
+        }
+      }
+    },
+    {
+      "nome": "Kit de jardinagem Tramontina 8 peças",
+      "img": "imagens/posts/presente-para-sogra/tramontina-kit-jardinagem-8-pecas.webp",
+      "alt": "Kit de jardinagem Tramontina com oito peças e bolsa verde",
+      "cheia": false,
+      "cor": "pessego",
+      "perfil": [
+        "Jardim",
+        "Passatempo"
+      ],
+      "pros": [
+        "Vem com bolsa",
+        "Nota 4,8"
+      ],
+      "contras": [
+        "Só para quem curte plantas"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B076MFFWPK?tag=oquedar09-20",
+          "preco": 128.8,
+          "verificado": "2026-12-09",
+          "nota": 4.8,
+          "avaliacoes": 870
+        },
+        "ml": {
+          "url": "https://meli.la/1VSw2Vu",
+          "preco": 152,
+          "verificado": "2026-12-10"
+        }
+      }
+    },
+    {
+      "nome": "Trio de petisqueiras LYOR com bandeja de bambu",
+      "img": "imagens/posts/presente-para-sogra/lyor-3-petisqueiras-ceramica-bandeja-bambu.webp",
+      "alt": "Conjunto LYOR com três petisqueiras de cerâmica e bandeja de bambu",
+      "cheia": false,
+      "cor": "lavanda",
+      "perfil": [
+        "Petiscos",
+        "Receber"
+      ],
+      "pros": [
+        "Cerâmica em três cores",
+        "Bandeja de bambu"
+      ],
+      "contras": [
+        "Porções pequenas"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0B623JXVS?tag=oquedar09-20",
+          "preco": 96.9,
+          "verificado": "2026-12-09",
+          "nota": 4.7,
+          "avaliacoes": 93
+        },
+        "shopee": {
+          "url": "https://s.shopee.com.br/7KzD6MOy1v",
+          "preco": 79.8,
+          "verificado": "2026-12-10"
+        }
+      }
+    },
+    {
+      "nome": "Vaso de vidro com dourado Wolff Italy",
+      "img": "imagens/posts/presente-para-sogra/wolff-vaso-vidro-italy-dourado.webp",
+      "alt": "Vaso de vidro Wolff Italy transparente com detalhes dourados",
+      "cheia": false,
+      "cor": "rosa",
+      "perfil": [
+        "Vaso",
+        "Decoração"
+      ],
+      "pros": [
+        "Detalhes dourados",
+        "Cabe em qualquer canto"
+      ],
+      "contras": [
+        "Pequeno, para poucas flores"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0B4Z21Q9B?tag=oquedar09-20",
+          "preco": 101.92,
+          "verificado": "2026-12-09",
+          "nota": 4.6,
+          "avaliacoes": 347
+        }
+      }
+    },
+    {
+      "nome": "Estojo com 6 xícaras de café Schmidt Pomerode",
+      "img": "imagens/posts/presente-para-sogra/schmidt-pomerode-6-xicaras-cafe-porcelana.webp",
+      "alt": "Estojo Porcelana Schmidt Pomerode com seis xícaras de café brancas e pires",
+      "cheia": false,
+      "cor": "pessego",
+      "perfil": [
+        "Café",
+        "Porcelana"
+      ],
+      "pros": [
+        "Porcelana com relevo",
+        "Vem em estojo"
+      ],
+      "contras": [
+        "Xícaras pequenas, de cafezinho"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B07P9VXS8C?tag=oquedar09-20",
+          "preco": 118.08,
+          "verificado": "2026-12-09",
+          "nota": 4.7,
+          "avaliacoes": 342
+        },
+        "ml": {
+          "url": "https://meli.la/1imJAFv",
+          "preco": 149,
+          "verificado": "2026-12-10"
+        },
+        "shopee": {
+          "url": "https://s.shopee.com.br/5qAPJbUg4e",
+          "preco": 153.9,
+          "verificado": "2026-12-10"
+        }
+      }
+    },
+    {
+      "nome": "Perfume Cacharel Anaïs Anaïs 100 ml",
+      "img": "imagens/posts/presente-para-sogra/cacharel-anais-anais-perfume-100ml.webp",
+      "alt": "Perfume feminino Cacharel Anaïs Anaïs eau de toilette 100 ml",
+      "cheia": false,
+      "cor": "lavanda",
+      "perfil": [
+        "Perfume",
+        "Floral"
+      ],
+      "pros": [
+        "Clássico suave",
+        "100 ml"
+      ],
+      "contras": [
+        "Estilo mais romântico"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B01F2LB4NS?tag=oquedar09-20",
+          "preco": 157.03,
+          "verificado": "2026-12-09",
+          "nota": 4.7,
+          "avaliacoes": 838
+        }
+      }
+    },
+    {
+      "nome": "Caixa com 48 bombons Ferrero Rocher",
+      "img": "imagens/posts/presente-para-sogra/ferrero-rocher-caixa-48-bombons.webp",
+      "alt": "Caixa de bombons Ferrero Rocher com 48 unidades",
+      "cheia": false,
+      "cor": "rosa",
+      "perfil": [
+        "Chocolate",
+        "Natal"
+      ],
+      "pros": [
+        "Rende para a família",
+        "Embalagens de três unidades"
+      ],
+      "contras": [
+        "Contém avelã, leite e glúten"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B09P8WS97D?tag=oquedar09-20",
+          "preco": 154.63,
+          "verificado": "2026-12-09",
+          "nota": 4.8,
+          "avaliacoes": 553
+        },
+        "ml": {
+          "url": "https://meli.la/1NuJxAU",
+          "preco": 154,
+          "verificado": "2026-12-10"
+        },
+        "shopee": {
+          "url": "https://s.shopee.com.br/1qeGYHRV0F",
+          "preco": 169.99,
+          "verificado": "2026-12-10"
+        }
+      }
+    },
+    {
+      "nome": "Pashmina estampada Achillea com franjas",
+      "img": "imagens/posts/presente-para-sogra/achillea-pashmina-estampada-com-franjas.webp",
+      "alt": "Pashmina feminina Achillea estampada com franjas, presente para sogra elegante",
+      "cheia": false,
+      "cor": "pessego",
+      "perfil": [
+        "Moda",
+        "Elegância"
+      ],
+      "pros": [
+        "Mais de 12 mil avaliações",
+        "Não depende de tamanho"
+      ],
+      "contras": [
+        "Estampa é gosto pessoal"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B07K6RHNCN?tag=oquedar09-20",
+          "preco": 164.31,
+          "verificado": "2026-12-09",
+          "nota": 4.7,
+          "avaliacoes": 12520
+        }
+      }
+    },
+    {
+      "nome": "Kit de chá Twinings com 100 sachês",
+      "img": "imagens/posts/presente-para-sogra/twinings-kit-cha-100-saches.webp",
+      "alt": "Kit de chá Twinings com 100 sachês de sabores variados",
+      "cheia": false,
+      "cor": "lavanda",
+      "perfil": [
+        "Chá",
+        "Sabores"
+      ],
+      "pros": [
+        "Vários sabores",
+        "Marca tradicional"
+      ],
+      "contras": [
+        "Só para quem gosta de chá"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B082MT1WX6?tag=oquedar09-20",
+          "preco": 160.45,
+          "verificado": "2026-12-09",
+          "nota": 4.8,
+          "avaliacoes": 380
+        },
+        "ml": {
+          "url": "https://meli.la/2DMKnbB",
+          "preco": 169,
+          "verificado": "2026-12-10"
+        },
+        "shopee": {
+          "url": "https://s.shopee.com.br/20xgkaQrfI",
+          "preco": 179.9,
+          "verificado": "2026-12-10"
+        }
+      }
+    },
+    {
+      "nome": "Bolsa transversal de couro legítimo Lezard",
+      "img": "imagens/posts/presente-para-sogra/bolsa-transversal-couro-legitimo-lezard.webp",
+      "alt": "Bolsa feminina transversal de couro legítimo marrom com textura lezard",
+      "cheia": false,
+      "cor": "rosa",
+      "perfil": [
+        "Bolsa",
+        "Couro"
+      ],
+      "pros": [
+        "Couro legítimo",
+        "Alça longa e zíper"
+      ],
+      "contras": [
+        "Tamanho pequeno"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B08KTG9MN5?tag=oquedar09-20",
+          "preco": 185.1,
+          "verificado": "2026-12-09",
+          "nota": 4.7,
+          "avaliacoes": 361
+        }
+      }
+    },
+    {
+      "nome": "Chaleira elétrica retrô Arno Soleil marfim",
+      "img": "imagens/posts/presente-para-sogra/arno-soleil-chaleira-eletrica-retro-marfim.webp",
+      "alt": "Chaleira elétrica Arno Soleil retrô na cor marfim, 1,7 litro",
+      "cheia": false,
+      "cor": "pessego",
+      "perfil": [
+        "Chá",
+        "Praticidade"
+      ],
+      "pros": [
+        "1,7 litro",
+        "Nota 4,9"
+      ],
+      "contras": [
+        "Confira a voltagem (110V)"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B08NXMQV5S?tag=oquedar09-20",
+          "preco": 199,
+          "verificado": "2026-12-09",
+          "nota": 4.9,
+          "avaliacoes": 420
+        },
+        "shopee": {
+          "url": "https://s.shopee.com.br/2BH6wtQEKL",
+          "preco": 169,
+          "verificado": "2026-12-10"
+        }
+      }
+    },
+    {
+      "nome": "Trufas sortidas Lindt Lindor 337 g",
+      "img": "imagens/posts/presente-para-sogra/lindt-lindor-trufas-sortidas-337g.webp",
+      "alt": "Caixa de trufas de chocolate suíço Lindt Lindor sortidas, 337 g",
+      "cheia": false,
+      "cor": "lavanda",
+      "perfil": [
+        "Chocolate",
+        "Mimo"
+      ],
+      "pros": [
+        "Embalagem elegante",
+        "Sabores variados"
+      ],
+      "contras": [
+        "Sensível ao calor"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B005SOJBUI?tag=oquedar09-20",
+          "preco": 179.55,
+          "verificado": "2026-12-09",
+          "nota": 4.4,
+          "avaliacoes": 238
+        }
+      }
+    },
+    {
+      "nome": "Almofada massageadora shiatsu Viktor Jurgen",
+      "img": "imagens/posts/presente-para-sogra/viktor-jurgen-almofada-massageadora-shiatsu.webp",
+      "alt": "Almofada massageadora shiatsu Viktor Jurgen com aquecimento para pescoço e ombros",
+      "cheia": false,
+      "cor": "rosa",
+      "perfil": [
+        "Massagem",
+        "Descanso"
+      ],
+      "pros": [
+        "Massagem com aquecimento",
+        "Mais de 18 mil avaliações"
+      ],
+      "contras": [
+        "Nota 4,4"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B01DWH11L4?tag=oquedar09-20",
+          "preco": 407.2,
+          "verificado": "2026-12-09",
+          "nota": 4.4,
+          "avaliacoes": 18296
+        }
+      }
+    },
+    {
+      "nome": "Cafeteira italiana Bialetti Venus inox",
+      "img": "imagens/posts/presente-para-sogra/bialetti-venus-cafeteira-italiana-inox.webp",
+      "alt": "Cafeteira italiana Bialetti Venus em aço inox para seis xícaras",
+      "cheia": false,
+      "cor": "pessego",
+      "perfil": [
+        "Café",
+        "Inox"
+      ],
+      "pros": [
+        "Funciona em indução",
+        "Nota 4,7 em quase 19 mil avaliações"
+      ],
+      "contras": [
+        "Preço mais alto"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B07ZKZXM4B?tag=oquedar09-20",
+          "preco": 326.7,
+          "verificado": "2026-12-09",
+          "nota": 4.7,
+          "avaliacoes": 18768
+        },
+        "ml": {
+          "url": "https://meli.la/24wrLEU",
+          "preco": 369,
+          "verificado": "2026-12-10"
+        },
+        "shopee": {
+          "url": "https://s.shopee.com.br/2LaX9CPazO",
+          "preco": 367,
+          "verificado": "2026-12-10"
+        }
+      }
+    },
+    {
+      "nome": "Perfume Calvin Klein Eternity feminino",
+      "img": "imagens/posts/presente-para-sogra/calvin-klein-eternity-feminino-perfume.webp",
+      "alt": "Perfume feminino Calvin Klein Eternity eau de parfum",
+      "cheia": false,
+      "cor": "lavanda",
+      "perfil": [
+        "Perfume",
+        "Clássico"
+      ],
+      "pros": [
+        "Elegante e discreto",
+        "Mais de 11 mil avaliações"
+      ],
+      "contras": [
+        "Preço alto"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B00021AJ5I?tag=oquedar09-20",
+          "preco": 573.99,
+          "verificado": "2026-12-09",
+          "nota": 4.6,
+          "avaliacoes": 11482
+        },
+        "ml": {
+          "url": "https://meli.la/1Zgg7kh",
+          "preco": 512,
+          "verificado": "2026-12-10"
+        },
+        "shopee": {
+          "url": "https://s.shopee.com.br/2VtxLVOxeR",
+          "preco": 689,
+          "verificado": "2026-12-10"
+        }
+      }
+    },
+    {
+      "nome": "Aparelho de jantar e chá Schmidt 20 peças",
+      "img": "imagens/posts/presente-para-sogra/schmidt-pomerode-aparelho-jantar-cha-20-pecas.webp",
+      "alt": "Aparelho de jantar e chá Porcelana Schmidt Pomerode branco com 20 peças",
+      "cheia": false,
+      "cor": "rosa",
+      "perfil": [
+        "Porcelana",
+        "Presente coletivo"
+      ],
+      "pros": [
+        "20 peças em porcelana",
+        "Nota 4,8"
+      ],
+      "contras": [
+        "Caro e volumoso"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B07CMWPDTY?tag=oquedar09-20",
+          "preco": 345.67,
+          "verificado": "2026-12-09",
+          "nota": 4.8,
+          "avaliacoes": 1441
+        },
+        "ml": {
+          "url": "https://meli.la/1gRY6sp",
+          "preco": 399,
+          "verificado": "2026-12-10"
+        },
+        "shopee": {
+          "url": "https://s.shopee.com.br/5qAPJeBnZv",
+          "preco": 399.8,
+          "verificado": "2026-12-10"
+        }
+      }
+    },
+    {
+      "nome": "Perfume Lancôme La Vie Est Belle",
+      "img": "imagens/posts/presente-para-sogra/lancome-la-vie-est-belle-perfume.webp",
+      "alt": "Perfume feminino Lancôme La Vie Est Belle, presente de Natal para sogra",
+      "cheia": false,
+      "cor": "pessego",
+      "perfil": [
+        "Perfume",
+        "Luxo"
+      ],
+      "pros": [
+        "Fragrância famosa",
+        "Mais de 29 mil avaliações"
+      ],
+      "contras": [
+        "O mais caro da lista"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B00I7PK3GQ?tag=oquedar09-20",
+          "preco": 664.2,
+          "verificado": "2026-12-09",
+          "nota": 4.6,
+          "avaliacoes": 29059
+        },
+        "ml": {
+          "url": "https://meli.la/1fvWHRa",
+          "preco": 664,
+          "verificado": "2026-12-10"
+        },
+        "shopee": {
+          "url": "https://s.shopee.com.br/5AuiWQEKvo",
+          "preco": 649.9,
+          "verificado": "2026-12-10"
+        }
+      }
+    }
+  ]
+}
