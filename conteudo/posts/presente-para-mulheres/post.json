@@ -41,8 +41,8 @@
       "até R$ 60 e de R$ 60 a R$ 100"
     ],
     [
-      "Preços da Amazon",
-      "conferidos em 09/12/2026"
+      "3 lojas comparadas",
+      "Amazon, Mercado Livre e Shopee"
     ]
   ],
   "pouco": [
@@ -91,6 +91,10 @@
     [
       "presente para professor",
       "presente-para-professor.html"
+    ],
+    [
+      "presente para sogra",
+      "presente-para-sogra.html"
     ]
   ],
   "produtos": [
@@ -253,6 +257,11 @@
           "verificado": "2026-12-09",
           "nota": 4.8,
           "avaliacoes": 31
+        },
+        "ml": {
+          "url": "https://meli.la/1ti1Vnp",
+          "preco": 31,
+          "verificado": "2026-12-10"
         }
       }
     },
@@ -307,6 +316,16 @@
           "verificado": "2026-12-09",
           "nota": 4.5,
           "avaliacoes": 136
+        },
+        "ml": {
+          "url": "https://meli.la/1dnpto3",
+          "preco": 46.9,
+          "verificado": "2026-12-10"
+        },
+        "shopee": {
+          "url": "https://s.shopee.com.br/9fN7LWiyYm",
+          "preco": 37.85,
+          "verificado": "2026-12-10"
         }
       }
     },
@@ -334,6 +353,16 @@
           "verificado": "2026-12-09",
           "nota": 4.6,
           "avaliacoes": 338
+        },
+        "ml": {
+          "url": "https://meli.la/2y8fTEY",
+          "preco": 40,
+          "verificado": "2026-12-10"
+        },
+        "shopee": {
+          "url": "https://s.shopee.com.br/9pgXXpiLDp",
+          "preco": 55.92,
+          "verificado": "2026-12-10"
         }
       }
     },
@@ -361,6 +390,11 @@
           "verificado": "2026-12-09",
           "nota": 4.5,
           "avaliacoes": 4188
+        },
+        "ml": {
+          "url": "https://meli.la/22y89YA",
+          "preco": 46,
+          "verificado": "2026-12-10"
         }
       }
     },
@@ -523,6 +557,16 @@
           "verificado": "2026-12-09",
           "nota": 4.5,
           "avaliacoes": 729
+        },
+        "ml": {
+          "url": "https://meli.la/2F6JCkD",
+          "preco": 54,
+          "verificado": "2026-12-10"
+        },
+        "shopee": {
+          "url": "https://s.shopee.com.br/9KkGwukFEk",
+          "preco": 59.9,
+          "verificado": "2026-12-10"
         }
       }
     },
@@ -604,6 +648,16 @@
           "verificado": "2026-12-09",
           "nota": 4.6,
           "avaliacoes": 690
+        },
+        "ml": {
+          "url": "https://meli.la/1ygsgzu",
+          "preco": 59,
+          "verificado": "2026-12-10"
+        },
+        "shopee": {
+          "url": "https://s.shopee.com.br/9V3h9Djbtn",
+          "preco": 67,
+          "verificado": "2026-12-10"
         }
       }
     },
@@ -631,6 +685,11 @@
           "verificado": "2026-12-09",
           "nota": 4.5,
           "avaliacoes": 1359
+        },
+        "ml": {
+          "url": "https://meli.la/2L4QTwk",
+          "preco": 53,
+          "verificado": "2026-12-10"
         }
       }
     },
@@ -658,6 +717,11 @@
           "verificado": "2026-12-09",
           "nota": 4.7,
           "avaliacoes": 155
+        },
+        "shopee": {
+          "url": "https://s.shopee.com.br/11591bFy9A",
+          "preco": 57.8,
+          "verificado": "2026-12-10"
         }
       }
     },
@@ -737,6 +801,11 @@
           "verificado": "2026-12-09",
           "nota": 4.4,
           "avaliacoes": 200
+        },
+        "ml": {
+          "url": "https://meli.la/1oFxdDZ",
+          "preco": 62,
+          "verificado": "2026-12-10"
         }
       }
     },
@@ -764,6 +833,11 @@
           "verificado": "2026-12-09",
           "nota": 4.8,
           "avaliacoes": 250
+        },
+        "shopee": {
+          "url": "https://s.shopee.com.br/6L6fNRCSNT",
+          "preco": 69.5,
+          "verificado": "2026-12-10"
         }
       }
     },
@@ -926,6 +1000,11 @@
           "verificado": "2026-12-09",
           "nota": 4.6,
           "avaliacoes": 8647
+        },
+        "ml": {
+          "url": "https://meli.la/1t1Q28y",
+          "preco": 93,
+          "verificado": "2026-12-10"
         }
       }
     },
@@ -953,6 +1032,11 @@
           "verificado": "2026-12-09",
           "nota": 4.9,
           "avaliacoes": 637
+        },
+        "ml": {
+          "url": "https://meli.la/1j2T2q2",
+          "preco": 89.9,
+          "verificado": "2026-12-10"
         }
       }
     },
@@ -1088,6 +1172,16 @@
           "verificado": "2026-12-09",
           "nota": 4.6,
           "avaliacoes": 4091
+        },
+        "ml": {
+          "url": "https://meli.la/12iU1rY",
+          "preco": 83,
+          "verificado": "2026-12-10"
+        },
+        "shopee": {
+          "url": "https://s.shopee.com.br/9V3h9G0Ox6",
+          "preco": 99.99,
+          "verificado": "2026-12-10"
         }
       }
     },
