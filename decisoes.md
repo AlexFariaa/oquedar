@@ -548,3 +548,11 @@ Decisões da A.G.: fotos da Amazon podem ter o fundo retirado; preços atualizad
 - Shopee em 18 dos 37 (`pesquisa-sogra-shopee.js`, API do portal com 5 s entre buscas; links pelo "Link personalizado", os 18 conferidos até o produto com `an_18314191071`). Motivos de cada ausente anotados no arquivo.
 - Só Amazon (11): Geguton, aromatizador, jogo americano UpShop, porta-joias Songmics, kit banho spa, vaso Wolff Italy, Cacharel Anaïs Anaïs, pashmina Achillea, bolsa Lezard, Lindt Lindor sortido e massageador Viktor Jurgen.
 - Aplicado em `lojas.ml` e `lojas.shopee` do `post.json` (preço da busca e data 10/12; nota do ML não lida) e o fato "Preços da Amazon" virou "3 lojas comparadas". Em `categorias.js` foi só o assunto Natal da sogra. Conferido numa cópia do site com `OQD_AGORA=2026-12-18T10:00`: 37 presentes, as três lojas na página (23 links meli.la, 18 s.shopee), nenhuma foto quebrada.
+
+## Post "Presente para quem gosta de ler": Mercado Livre e Shopee (10/12/2026)
+- Sétimo dos 9 posts da auditoria. A pasta do post e as imagens **não** foram para o GitHub (a A.G. avisa quando postar, ver `PAUTA.md`); o `post.json` ficou atualizado no disco.
+- Busca pelo Chrome com as contas da A.G., uma por vez, sem captcha nem verificação. Anúncio mais de ~40% acima da Amazon ficou de fora.
+- Mercado Livre em 12 dos 33 (`pesquisa-ler-ml.js`, links meli.la pelo gerador em lote; os 12 conferidos até o produto na página da etiqueta). Motivos de cada ausente anotados no arquivo.
+- Shopee em 7 dos 33 (`pesquisa-ler-shopee.js`, API do portal com 5 s entre buscas; links pelo "Link personalizado", os 7 conferidos até o produto com `an_18314191071`). Motivos de cada ausente anotados no arquivo.
+- Só Amazon (20): muitos itens são importados ou genéricos sem marca. O Kindle 16 GB do post é o modelo 2026: no ML só revenda com entrega em janeiro, e na Shopee só o modelo 2024.
+- Aplicado em `lojas.ml` e `lojas.shopee` do `post.json` (preço da busca e data 10/12; nota do ML não lida) e o fato "Preços da Amazon" virou "3 lojas comparadas". Conferido numa cópia do site com `OQD_AGORA=2026-12-21T10:00`: 33 presentes, as três lojas na página (12 links meli.la, 7 s.shopee), nenhuma foto quebrada.
