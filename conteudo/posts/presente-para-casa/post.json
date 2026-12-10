@@ -40,8 +40,8 @@
       "até R$ 60, de R$ 60 a R$ 120 e acima de R$ 120"
     ],
     [
-      "Preços da Amazon",
-      "conferidos em 09/12/2026"
+      "3 lojas comparadas",
+      "Amazon, Mercado Livre e Shopee"
     ]
   ],
   "pouco": [
@@ -90,6 +90,10 @@
     [
       "presente para chefe",
       "presente-para-chefe.html"
+    ],
+    [
+      "ideias de presente para sogra",
+      "presente-para-sogra.html"
     ]
   ],
   "produtos": [
@@ -117,6 +121,16 @@
           "verificado": "2026-12-09",
           "nota": 4.7,
           "avaliacoes": 3008
+        },
+        "ml": {
+          "url": "https://meli.la/1yb1jTS",
+          "preco": 20.93,
+          "verificado": "2026-12-10"
+        },
+        "shopee": {
+          "url": "https://s.shopee.com.br/4B2BJA5IH0",
+          "preco": 29.9,
+          "verificado": "2026-12-10"
         }
       }
     },
@@ -144,6 +158,11 @@
           "verificado": "2026-12-09",
           "nota": 4.8,
           "avaliacoes": 1617
+        },
+        "shopee": {
+          "url": "https://s.shopee.com.br/40il6r5vbz",
+          "preco": 47.49,
+          "verificado": "2026-12-10"
         }
       }
     },
@@ -198,6 +217,11 @@
           "verificado": "2026-12-09",
           "nota": 4.8,
           "avaliacoes": 313
+        },
+        "ml": {
+          "url": "https://meli.la/1hVT9U3",
+          "preco": 42,
+          "verificado": "2026-12-10"
         }
       }
     },
@@ -252,6 +276,16 @@
           "verificado": "2026-12-09",
           "nota": 4.8,
           "avaliacoes": 354
+        },
+        "ml": {
+          "url": "https://meli.la/2C3SdNb",
+          "preco": 48,
+          "verificado": "2026-12-10"
+        },
+        "shopee": {
+          "url": "https://s.shopee.com.br/6L6ft8x2sS",
+          "preco": 47.9,
+          "verificado": "2026-12-10"
         }
       }
     },
@@ -306,6 +340,16 @@
           "verificado": "2026-12-09",
           "nota": 4.6,
           "avaliacoes": 338
+        },
+        "ml": {
+          "url": "https://meli.la/2y8fTEY",
+          "preco": 40,
+          "verificado": "2026-12-10"
+        },
+        "shopee": {
+          "url": "https://s.shopee.com.br/9pgXXpiLDp",
+          "preco": 55.92,
+          "verificado": "2026-12-10"
         }
       }
     },
@@ -360,6 +404,11 @@
           "verificado": "2026-12-09",
           "nota": 4.7,
           "avaliacoes": 326
+        },
+        "ml": {
+          "url": "https://meli.la/1hRDkAi",
+          "preco": 61,
+          "verificado": "2026-12-10"
         }
       }
     },
@@ -520,6 +569,11 @@
           "verificado": "2026-12-09",
           "nota": 4.7,
           "avaliacoes": 123
+        },
+        "shopee": {
+          "url": "https://s.shopee.com.br/6VQ65RwPXV",
+          "preco": 78.99,
+          "verificado": "2026-12-10"
         }
       }
     },
@@ -547,6 +601,11 @@
           "verificado": "2026-12-09",
           "nota": 4.4,
           "avaliacoes": 91
+        },
+        "ml": {
+          "url": "https://meli.la/2XVG1dj",
+          "preco": 62,
+          "verificado": "2026-12-10"
         }
       }
     },
@@ -628,6 +687,11 @@
           "verificado": "2026-12-09",
           "nota": 4.6,
           "avaliacoes": 14
+        },
+        "ml": {
+          "url": "https://meli.la/1sN9iNJ",
+          "preco": 93,
+          "verificado": "2026-12-10"
         }
       }
     },
@@ -655,6 +719,11 @@
           "verificado": "2026-12-09",
           "nota": 4.5,
           "avaliacoes": 129
+        },
+        "ml": {
+          "url": "https://meli.la/288YP8y",
+          "preco": 59,
+          "verificado": "2026-12-10"
         }
       }
     },
@@ -736,6 +805,11 @@
           "verificado": "2026-12-09",
           "nota": 4.6,
           "avaliacoes": 682
+        },
+        "ml": {
+          "url": "https://meli.la/1kCopu1",
+          "preco": 70,
+          "verificado": "2026-12-10"
         }
       }
     },
@@ -763,6 +837,11 @@
           "verificado": "2026-12-09",
           "nota": 5,
           "avaliacoes": 3
+        },
+        "shopee": {
+          "url": "https://s.shopee.com.br/60TpUWyJYQ",
+          "preco": 89.99,
+          "verificado": "2026-12-10"
         }
       }
     },
@@ -817,6 +896,16 @@
           "verificado": "2026-12-09",
           "nota": 4.8,
           "avaliacoes": 510
+        },
+        "ml": {
+          "url": "https://meli.la/1UvnTKx",
+          "preco": 94,
+          "verificado": "2026-12-10"
+        },
+        "shopee": {
+          "url": "https://s.shopee.com.br/1BOZjftuPM",
+          "preco": 99.9,
+          "verificado": "2026-12-10"
         }
       }
     },
@@ -898,6 +987,11 @@
           "verificado": "2026-12-09",
           "nota": 4.6,
           "avaliacoes": 521
+        },
+        "ml": {
+          "url": "https://meli.la/1D6PSMT",
+          "preco": 122,
+          "verificado": "2026-12-10"
         }
       }
     },
@@ -925,6 +1019,16 @@
           "verificado": "2026-12-09",
           "nota": 4.8,
           "avaliacoes": 266
+        },
+        "ml": {
+          "url": "https://meli.la/1RXQfjE",
+          "preco": 140,
+          "verificado": "2026-12-10"
+        },
+        "shopee": {
+          "url": "https://s.shopee.com.br/1159XMuXkL",
+          "preco": 155.2,
+          "verificado": "2026-12-10"
         }
       }
     },
@@ -979,6 +1083,16 @@
           "verificado": "2026-12-09",
           "nota": 4.8,
           "avaliacoes": 1168
+        },
+        "ml": {
+          "url": "https://meli.la/2RiMtqR",
+          "preco": 173,
+          "verificado": "2026-12-10"
+        },
+        "shopee": {
+          "url": "https://s.shopee.com.br/qljL3vB5K",
+          "preco": 170.7,
+          "verificado": "2026-12-10"
         }
       }
     },
@@ -1058,6 +1172,11 @@
           "verificado": "2026-12-09",
           "nota": 4.6,
           "avaliacoes": 3637
+        },
+        "ml": {
+          "url": "https://meli.la/232skiq",
+          "preco": 170,
+          "verificado": "2026-12-10"
         }
       }
     },
