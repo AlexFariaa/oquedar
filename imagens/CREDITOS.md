@@ -34,3 +34,7 @@ Fotos do Magnific baixadas com a conta da A.G. em 19/11/2026 (licença gratuita:
 | capa-presente-para-professor.webp | magnific (stockking), licença gratuita com crédito | https://www.magnific.com/br/fotos-gratis/sorridente-jovem-professora-segurando-flores-com-presente-sentado-na-mesa-com-ferramentas-escolares-em-sala-de-aula_28148208.htm |
 | capa-presentes-tecnologicos-para-homens.webp | magnific, licença gratuita com crédito | https://www.magnific.com/br/fotos-gratis/pessoa-em-um-encontro-virtual_23370259.htm |
 | capa-presente-para-esposa.webp | Lummi, licença gratuita | https://www.lummi.ai/photo/sunlit-joyful-moment-gbv_i |
+| capa-presente-para-quem-gosta-de-ler.webp | Lummi, licença gratuita | https://www.lummi.ai/photo/woman-reading-with-poodle-er1ff |
+| capa-presente-para-quem-gosta-de-gatos.webp | Lummi, licença gratuita | https://www.lummi.ai/photo/woman-with-cat-portrait-p2ved |
+| capa-presente-de-casamento-elegante.webp | Lummi, licença gratuita | https://www.lummi.ai/photo/bride-and-groom-on-a-cliff-uwn9x |
+| capa-presente-de-batizado.webp | magnific (Magnific), licença gratuita com crédito | https://www.magnific.com/br/fotos-gratis/vista-superior-maos-segurando-o-pe-do-bebe_28285307.htm |

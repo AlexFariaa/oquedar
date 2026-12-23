@@ -552,4 +552,4 @@ No fim das contas, o que torna um presente especial é a atenção por trás del
 
 Entre as ideias desta lista, com certeza existe alguma que combina com a casa e com a pessoa que você quer presentear. E, se faltar tempo, lembre-se: um bilhete escrito à mão deixa qualquer escolha ainda melhor.
 
-Se quiser mais inspiração, veja o nosso guia de presente barato com 34 ideias até R$ 100, a sugestão de presente de Natal por faixa de preço, o presente de Natal para amiga e as ideias de presente para esposa. Para o amigo secreto, temos o presente para amigo secreto criativo e o presente para chefe.
+Se quiser mais inspiração, veja o nosso guia de presente barato com 34 ideias até R$ 100, a sugestão de presente de Natal por faixa de preço, o presente de Natal para amiga e as ideias de presente para esposa. Para o amigo secreto, temos o presente para amigo secreto criativo e o presente para chefe. E, para a mãe do seu par, veja as ideias de presente para sogra.

@@ -1,0 +1,1310 @@
+{
+  "slug": "presente-para-quem-gosta-de-gatos",
+  "status": "agendado",
+  "data": "2026-12-22",
+  "publicar": "2026-12-22T07:00:00-03:00",
+  "titulo": "Presente para quem gosta de gatos: 41 ideias fofas e úteis",
+  "titleTagCompleto": "Presente para quem gosta de gatos: 41 ideias fofas e úteis",
+  "desc": "Presente para quem gosta de gatos: 41 ideias a partir de R$ 20, de canecas, livros e meias a fonte de água e arranhador para o bichano.",
+  "palavraChave": "presente para quem gosta de gatos",
+  "categorias": [
+    "interesse"
+  ],
+  "cat": "Interesse",
+  "trilha": "interesse",
+  "trilhaAtual": "Gatos",
+  "cor": "pessego",
+  "pre": "gatos-",
+  "capa": {
+    "src": "imagens/capa-presente-para-quem-gosta-de-gatos.webp",
+    "alt": "Mulher de blazer rosa abraçando um gato peludo de olhos azuis, ideias de presente para quem gosta de gatos",
+    "largura": 1400,
+    "altura": 933,
+    "credito": "Lummi"
+  },
+  "cartao": {
+    "src": "imagens/capa-presente-para-quem-gosta-de-gatos.webp",
+    "alt": "Mulher de blazer rosa abraçando um gato peludo de olhos azuis, ideias de presente para quem gosta de gatos",
+    "largura": 1400,
+    "altura": 933,
+    "credito": "Lummi"
+  },
+  "fatos": [
+    [
+      "41 ideias",
+      "de presente para quem gosta de gatos, para a pessoa e para o bichano"
+    ],
+    [
+      "3 faixas de preço",
+      "até R$ 80, de R$ 80 a R$ 150 e acima de R$ 150"
+    ],
+    [
+      "3 lojas comparadas",
+      "Amazon, Mercado Livre e Shopee"
+    ]
+  ],
+  "pouco": [
+    [
+      26,
+      "Melhor no geral",
+      "O gato bebe mais água e o dono fica tranquilo."
+    ],
+    [
+      9,
+      "Melhor custo",
+      "Caneca bem-humorada por cerca de R$ 20."
+    ],
+    [
+      40,
+      "Para impressionar",
+      "Um frajola de LEGO para exibir na estante."
+    ]
+  ],
+  "posNemTodo": null,
+  "marcas": [
+    "o caminho já está dado",
+    "um bilhete escrito como se fosse do gato"
+  ],
+  "links": [
+    [
+      "presente para quem gosta de ler",
+      "presente-para-quem-gosta-de-ler.html"
+    ],
+    [
+      "presente para casa",
+      "presente-para-casa.html"
+    ],
+    [
+      "presente para amigo secreto criativo",
+      "presente-para-amigo-secreto-criativo.html"
+    ],
+    [
+      "presente barato",
+      "presente-barato.html"
+    ]
+  ],
+  "produtos": [
+    {
+      "nome": "Caneca Livros, Café e Gatos",
+      "img": "imagens/posts/presente-para-quem-gosta-de-gatos/caneca-livros-cafe-e-gatos.webp",
+      "alt": "Caneca Livros, Café e Gatos com gatinho de óculos lendo, presente para quem gosta de gatos",
+      "cheia": false,
+      "cor": "pessego",
+      "perfil": [
+        "Caneca",
+        "Leitura"
+      ],
+      "pros": [
+        "Desenho encantador",
+        "Em conta"
+      ],
+      "contras": [
+        "Estampa bem específica para quem lê"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0F2WPFWW9?tag=oquedar09-20",
+          "preco": 38.39,
+          "verificado": "2026-12-09",
+          "nota": 4.8,
+          "avaliacoes": 41
+        },
+        "ml": {
+          "url": "https://meli.la/1TQAFS8",
+          "preco": 39.67,
+          "verificado": "2026-12-10"
+        }
+      }
+    },
+    {
+      "nome": "Capacho Gato Preto",
+      "img": "imagens/posts/presente-para-quem-gosta-de-gatos/capacho-gato-preto.webp",
+      "alt": "Capacho preto com rosto de gato para porta de entrada",
+      "cheia": false,
+      "cor": "lavanda",
+      "perfil": [
+        "Casa nova",
+        "Entrada"
+      ],
+      "pros": [
+        "Simpático",
+        "Fácil de limpar"
+      ],
+      "contras": [
+        "Fundo escuro mostra poeira clara"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B07LFVWTC2?tag=oquedar09-20",
+          "preco": 75.99,
+          "verificado": "2026-12-09",
+          "nota": 4.8,
+          "avaliacoes": 101
+        },
+        "ml": {
+          "url": "https://meli.la/2y3jqE5",
+          "preco": 67,
+          "verificado": "2026-12-10"
+        },
+        "shopee": {
+          "url": "https://s.shopee.com.br/5AuiZZncFx",
+          "preco": 52.11,
+          "verificado": "2026-12-10"
+        }
+      }
+    },
+    {
+      "nome": "Livro Vou te receitar um gato",
+      "img": "imagens/posts/presente-para-quem-gosta-de-gatos/livro-vou-te-receitar-um-gato.webp",
+      "alt": "Capa do livro Vou te receitar um gato, de Syou Ishida",
+      "cheia": false,
+      "cor": "rosa",
+      "perfil": [
+        "Livro",
+        "Aconchego"
+      ],
+      "pros": [
+        "Leve e acolhedor",
+        "Fácil de ler"
+      ],
+      "contras": [
+        "Ritmo tranquilo"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/8551009842?tag=oquedar09-20",
+          "preco": 39.8,
+          "verificado": "2026-12-09",
+          "nota": 4.7,
+          "avaliacoes": 3115
+        },
+        "ml": {
+          "url": "https://meli.la/1Pj548r",
+          "preco": 40,
+          "verificado": "2026-12-10"
+        },
+        "shopee": {
+          "url": "https://s.shopee.com.br/4fyRyepWGs",
+          "preco": 50.92,
+          "verificado": "2026-12-10"
+        }
+      }
+    },
+    {
+      "nome": "Kit 5 pares de meias de gatinhos",
+      "img": "imagens/posts/presente-para-quem-gosta-de-gatos/kit-5-meias-de-gatinhos.webp",
+      "alt": "Kit com cinco pares de meias soquete com carinhas de gatinhos",
+      "cheia": false,
+      "cor": "pessego",
+      "perfil": [
+        "Meias",
+        "Mimo"
+      ],
+      "pros": [
+        "Cinco estampas",
+        "Rende várias lembrancinhas"
+      ],
+      "contras": [
+        "Confira a numeração"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0DT7CP2NK?tag=oquedar09-20",
+          "preco": 49.89,
+          "verificado": "2026-12-09",
+          "nota": 4.8,
+          "avaliacoes": 42
+        },
+        "shopee": {
+          "url": "https://s.shopee.com.br/4qHsAxosvv",
+          "preco": 40,
+          "verificado": "2026-12-10"
+        }
+      }
+    },
+    {
+      "nome": "Porta-anéis de gato Lependor",
+      "img": "imagens/posts/presente-para-quem-gosta-de-gatos/lependor-porta-aneis-de-gato.webp",
+      "alt": "Porta-anéis Lependor de cerâmica com gato prateado sobre pratinho branco",
+      "cheia": false,
+      "cor": "lavanda",
+      "perfil": [
+        "Joias",
+        "Penteadeira"
+      ],
+      "pros": [
+        "Útil e decorativo",
+        "Delicado"
+      ],
+      "contras": [
+        "Cerâmica pede cuidado com patadas"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B07W76BV7Y?tag=oquedar09-20",
+          "preco": 76.69,
+          "verificado": "2026-12-09",
+          "nota": 4.7,
+          "avaliacoes": 1834
+        }
+      }
+    },
+    {
+      "nome": "Jogo Taco Gato Cabra Queijo Pizza",
+      "img": "imagens/posts/presente-para-quem-gosta-de-gatos/jogo-taco-gato-cabra-queijo-pizza.webp",
+      "alt": "Caixa do jogo de cartas Taco Gato Cabra Queijo Pizza da PaperGames",
+      "cheia": false,
+      "cor": "rosa",
+      "perfil": [
+        "Jogo",
+        "Família"
+      ],
+      "pros": [
+        "Aprende em um minuto",
+        "Diverte todas as idades"
+      ],
+      "contras": [
+        "Faz barulho na mesa"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B085N8W621?tag=oquedar09-20",
+          "preco": 59.99,
+          "verificado": "2026-12-09",
+          "nota": 4.9,
+          "avaliacoes": 10217
+        },
+        "ml": {
+          "url": "https://meli.la/2wXBW8a",
+          "preco": 74,
+          "verificado": "2026-12-10"
+        },
+        "shopee": {
+          "url": "https://s.shopee.com.br/5qAPMnl4u8",
+          "preco": 69.9,
+          "verificado": "2026-12-10"
+        }
+      }
+    },
+    {
+      "nome": "Mochila de transporte com visor",
+      "img": "imagens/posts/presente-para-quem-gosta-de-gatos/mochila-transporte-de-gato-com-visor.webp",
+      "alt": "Mochila de transporte para gato com janela redonda transparente",
+      "cheia": false,
+      "cor": "pessego",
+      "perfil": [
+        "Para o gato",
+        "Passeio"
+      ],
+      "pros": [
+        "Mãos livres",
+        "O gato vê o caminho"
+      ],
+      "contras": [
+        "Só para gatos pequenos"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0CBNS31Z5?tag=oquedar09-20",
+          "preco": 66.49,
+          "verificado": "2026-12-09",
+          "nota": 4.5,
+          "avaliacoes": 370
+        },
+        "ml": {
+          "url": "https://meli.la/1CbZxBn",
+          "preco": 72.99,
+          "verificado": "2026-12-10"
+        },
+        "shopee": {
+          "url": "https://s.shopee.com.br/5fqzAUliF7",
+          "preco": 66.9,
+          "verificado": "2026-12-10"
+        }
+      }
+    },
+    {
+      "nome": "Aparador de livros de gato",
+      "img": "imagens/posts/presente-para-quem-gosta-de-gatos/aparador-de-livros-de-gato.webp",
+      "alt": "Aparador de livros com dois gatos pretos segurando uma fileira de livros",
+      "cheia": false,
+      "cor": "lavanda",
+      "perfil": [
+        "Estante",
+        "Decoração"
+      ],
+      "pros": [
+        "Segura os livros em pé",
+        "Charmoso"
+      ],
+      "contras": [
+        "Não indicado para livros muito pesados"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0D5H37977?tag=oquedar09-20",
+          "preco": 35.9,
+          "verificado": "2026-12-09",
+          "nota": 4.5,
+          "avaliacoes": 99
+        },
+        "ml": {
+          "url": "https://meli.la/1SStNrE",
+          "preco": 37,
+          "verificado": "2026-12-10"
+        },
+        "shopee": {
+          "url": "https://s.shopee.com.br/5LE8luYyVK",
+          "preco": 34.9,
+          "verificado": "2026-12-10"
+        }
+      }
+    },
+    {
+      "nome": "Colar com pingente de gatinho",
+      "img": "imagens/posts/presente-para-quem-gosta-de-gatos/colar-pingente-de-gatinho.webp",
+      "alt": "Colar prateado com pingente em formato de gatinho e peixinho",
+      "cheia": false,
+      "cor": "rosa",
+      "perfil": [
+        "Joia",
+        "Delicado"
+      ],
+      "pros": [
+        "Discreto",
+        "Combina com tudo"
+      ],
+      "contras": [
+        "Poucas unidades à venda"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0FXWDHTN7?tag=oquedar09-20",
+          "preco": 69.32,
+          "verificado": "2026-12-09",
+          "nota": 5,
+          "avaliacoes": 10
+        }
+      }
+    },
+    {
+      "nome": "Caneca \"Gente legal tem gato\"",
+      "img": "imagens/posts/presente-para-quem-gosta-de-gatos/caneca-gente-legal-tem-gato.webp",
+      "alt": "Caneca de porcelana com a frase Gente legal tem gato",
+      "cheia": false,
+      "cor": "pessego",
+      "perfil": [
+        "Caneca",
+        "Mimo"
+      ],
+      "pros": [
+        "Baratinha",
+        "Bem-humorada"
+      ],
+      "contras": [
+        "Modelo simples"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0B16N8MYZ?tag=oquedar09-20",
+          "preco": 20,
+          "verificado": "2026-12-09",
+          "nota": 4.7,
+          "avaliacoes": 405
+        },
+        "shopee": {
+          "url": "https://s.shopee.com.br/5VXYyDYLAN",
+          "preco": 28.17,
+          "verificado": "2026-12-10"
+        }
+      }
+    },
+    {
+      "nome": "Capa de almofada de gato",
+      "img": "imagens/posts/presente-para-quem-gosta-de-gatos/capa-de-almofada-gato.webp",
+      "alt": "Capa de almofada com silhueta de gato preto em estampa abstrata",
+      "cheia": false,
+      "cor": "lavanda",
+      "perfil": [
+        "Decoração",
+        "Sofá"
+      ],
+      "pros": [
+        "Discreta e moderna",
+        "Em conta"
+      ],
+      "contras": [
+        "Não vem com enchimento"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B09FHX71SQ?tag=oquedar09-20",
+          "preco": 29.9,
+          "verificado": "2026-12-09",
+          "nota": 4.9,
+          "avaliacoes": 51
+        }
+      }
+    },
+    {
+      "nome": "Livro Relatos de um gato viajante",
+      "img": "imagens/posts/presente-para-quem-gosta-de-gatos/livro-relatos-de-um-gato-viajante.webp",
+      "alt": "Capa do livro Relatos de um gato viajante, de Hiro Arikawa",
+      "cheia": false,
+      "cor": "rosa",
+      "perfil": [
+        "Livro",
+        "Emoção"
+      ],
+      "pros": [
+        "História linda",
+        "Narrada pelo gato"
+      ],
+      "contras": [
+        "Faz chorar"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/8556520480?tag=oquedar09-20",
+          "preco": 55.9,
+          "verificado": "2026-12-09",
+          "nota": 4.8,
+          "avaliacoes": 5781
+        },
+        "ml": {
+          "url": "https://meli.la/1o2611B",
+          "preco": 53,
+          "verificado": "2026-12-10"
+        },
+        "shopee": {
+          "url": "https://s.shopee.com.br/7fc3YCQ5lo",
+          "preco": 71.03,
+          "verificado": "2026-12-10"
+        }
+      }
+    },
+    {
+      "nome": "Jogo Exploding Kittens",
+      "img": "imagens/posts/presente-para-quem-gosta-de-gatos/jogo-exploding-kittens.webp",
+      "alt": "Caixa do jogo de cartas Exploding Kittens em português",
+      "cheia": false,
+      "cor": "pessego",
+      "perfil": [
+        "Jogo",
+        "Amigos"
+      ],
+      "pros": [
+        "Partidas rápidas",
+        "Muita risada"
+      ],
+      "contras": [
+        "Tem sabotagem entre os jogadores"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0CYHHSVKN?tag=oquedar09-20",
+          "preco": 71.92,
+          "verificado": "2026-12-09",
+          "nota": 4.8,
+          "avaliacoes": 846
+        },
+        "ml": {
+          "url": "https://meli.la/2UasntP",
+          "preco": 71,
+          "verificado": "2026-12-10"
+        }
+      }
+    },
+    {
+      "nome": "Kit 4 quadrinhos de gatos",
+      "img": "imagens/posts/presente-para-quem-gosta-de-gatos/kit-4-quadros-de-gatos.webp",
+      "alt": "Kit com quatro quadros de gatos coloridos em estilo de arte urbana",
+      "cheia": false,
+      "cor": "lavanda",
+      "perfil": [
+        "Parede",
+        "Arte"
+      ],
+      "pros": [
+        "Já vêm emoldurados",
+        "Muito coloridos"
+      ],
+      "contras": [
+        "Estilo marcante não agrada a todos"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0CCSXWB47?tag=oquedar09-20",
+          "preco": 74.95,
+          "verificado": "2026-12-09",
+          "nota": 4.9,
+          "avaliacoes": 74
+        }
+      }
+    },
+    {
+      "nome": "Livro O encantador de gatos",
+      "img": "imagens/posts/presente-para-quem-gosta-de-gatos/livro-o-encantador-de-gatos.webp",
+      "alt": "Capa do livro O encantador de gatos, de Jackson Galaxy",
+      "cheia": false,
+      "cor": "rosa",
+      "perfil": [
+        "Livro",
+        "Cuidado"
+      ],
+      "pros": [
+        "Ajuda a entender o bichano",
+        "Ótimo para quem adotou"
+      ],
+      "contras": [
+        "Não é um romance"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/8546501149?tag=oquedar09-20",
+          "preco": 55.04,
+          "verificado": "2026-12-09",
+          "nota": 4.8,
+          "avaliacoes": 727
+        },
+        "ml": {
+          "url": "https://meli.la/18CyPf8",
+          "preco": 69,
+          "verificado": "2026-12-10"
+        }
+      }
+    },
+    {
+      "nome": "Caixa presente para amantes de gatos",
+      "img": "imagens/posts/presente-para-quem-gosta-de-gatos/caixa-presente-para-amantes-de-gatos.webp",
+      "alt": "Caixa de presente com copo, meias, vela e sacola com tema de gato",
+      "cheia": false,
+      "cor": "pessego",
+      "perfil": [
+        "Kit",
+        "Aniversário"
+      ],
+      "pros": [
+        "Já vem montada",
+        "Vários mimos"
+      ],
+      "contras": [
+        "Vela pede cuidado perto do gato"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0FRM7MQGQ?tag=oquedar09-20",
+          "preco": 124.08,
+          "verificado": "2026-12-09",
+          "nota": 4.8,
+          "avaliacoes": 30
+        }
+      }
+    },
+    {
+      "nome": "Varinha automática com pena NEWPET",
+      "img": "imagens/posts/presente-para-quem-gosta-de-gatos/newpet-varinha-automatica-para-gatos.webp",
+      "alt": "Brinquedo automático NEWPET com pena giratória para gatos preso na porta",
+      "cheia": false,
+      "cor": "lavanda",
+      "perfil": [
+        "Para o gato",
+        "Brinquedo"
+      ],
+      "pros": [
+        "Brinca sozinha",
+        "Boa para apartamento"
+      ],
+      "contras": [
+        "Precisa recarregar"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0HBQYTB6V?tag=oquedar09-20",
+          "preco": 98.34,
+          "verificado": "2026-12-09",
+          "nota": 4.8,
+          "avaliacoes": 32
+        },
+        "ml": {
+          "url": "https://meli.la/1sgxPQk",
+          "preco": 78,
+          "verificado": "2026-12-10"
+        },
+        "shopee": {
+          "url": "https://s.shopee.com.br/7pvTkVPSQr",
+          "preco": 99.95,
+          "verificado": "2026-12-10"
+        }
+      }
+    },
+    {
+      "nome": "Bolsa de lona com gatinhos",
+      "img": "imagens/posts/presente-para-quem-gosta-de-gatos/bolsa-de-lona-com-gatinhos.webp",
+      "alt": "Bolsa de lona com estampa de três gatinhos dormindo, presente para quem ama gatos",
+      "cheia": false,
+      "cor": "rosa",
+      "perfil": [
+        "Bolsa",
+        "Passeio"
+      ],
+      "pros": [
+        "Estampa linda",
+        "Cabe bastante coisa"
+      ],
+      "contras": [
+        "Tecido claro suja mais"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0FCYCYDPX?tag=oquedar09-20",
+          "preco": 104.67,
+          "verificado": "2026-12-09",
+          "nota": 4.7,
+          "avaliacoes": 50
+        }
+      }
+    },
+    {
+      "nome": "Luminária gato de silicone",
+      "img": "imagens/posts/presente-para-quem-gosta-de-gatos/luminaria-gato-de-silicone.webp",
+      "alt": "Luminária noturna em formato de gato deitado de silicone macio",
+      "cheia": false,
+      "cor": "pessego",
+      "perfil": [
+        "Quarto",
+        "Luz"
+      ],
+      "pros": [
+        "Acende com um toque",
+        "Funciona sem fio"
+      ],
+      "contras": [
+        "Precisa recarregar"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0D95YRFGQ?tag=oquedar09-20",
+          "preco": 113.95,
+          "verificado": "2026-12-09",
+          "nota": 4.5,
+          "avaliacoes": 227
+        }
+      }
+    },
+    {
+      "nome": "Mousepad de gato com apoio de pulso",
+      "img": "imagens/posts/presente-para-quem-gosta-de-gatos/britimes-mousepad-de-gato.webp",
+      "alt": "Mousepad Britimes preto com desenho de gato e apoio de pulso",
+      "cheia": false,
+      "cor": "lavanda",
+      "perfil": [
+        "Escritório",
+        "Útil"
+      ],
+      "pros": [
+        "Descansa o pulso",
+        "Divertido"
+      ],
+      "contras": [
+        "Frase em inglês"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0CQVHV7KB?tag=oquedar09-20",
+          "preco": 121.45,
+          "verificado": "2026-12-09",
+          "nota": 4.8,
+          "avaliacoes": 6874
+        }
+      }
+    },
+    {
+      "nome": "Pijama com estampa de gato",
+      "img": "imagens/posts/presente-para-quem-gosta-de-gatos/pijama-com-estampa-de-gato.webp",
+      "alt": "Pijama feminino lilás de short e blusa com carinha de gato",
+      "cheia": false,
+      "cor": "rosa",
+      "perfil": [
+        "Roupa",
+        "Conforto"
+      ],
+      "pros": [
+        "Fresco para o verão",
+        "Fofo na medida"
+      ],
+      "contras": [
+        "Confira a tabela de tamanhos"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0F1ZZL2W8?tag=oquedar09-20",
+          "preco": 107.92,
+          "verificado": "2026-12-09",
+          "nota": 4.6,
+          "avaliacoes": 35
+        }
+      }
+    },
+    {
+      "nome": "Vaso gatinho para suculenta",
+      "img": "imagens/posts/presente-para-quem-gosta-de-gatos/vaso-gato-para-suculenta.webp",
+      "alt": "Vaso de cerâmica em formato de gato se espreguiçando com suculenta no rabo",
+      "cheia": false,
+      "cor": "pessego",
+      "perfil": [
+        "Plantas",
+        "Decoração"
+      ],
+      "pros": [
+        "Criativo",
+        "A planta vira o rabo"
+      ],
+      "contras": [
+        "A planta não vem junto"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0CXXZVWQC?tag=oquedar09-20",
+          "preco": 118.32,
+          "verificado": "2026-12-09",
+          "nota": 4.8,
+          "avaliacoes": 155
+        }
+      }
+    },
+    {
+      "nome": "Pulseira com gato preto",
+      "img": "imagens/posts/presente-para-quem-gosta-de-gatos/pulseira-com-pingente-de-gato-preto.webp",
+      "alt": "Pulseira de contas prateadas com pingente de gato preto",
+      "cheia": false,
+      "cor": "lavanda",
+      "perfil": [
+        "Joia",
+        "Mimo"
+      ],
+      "pros": [
+        "Delicada",
+        "Vai com tudo"
+      ],
+      "contras": [
+        "Pingente pequeno"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0F6YKB6MJ?tag=oquedar09-20",
+          "preco": 116.36,
+          "verificado": "2026-12-09",
+          "nota": 4.5,
+          "avaliacoes": 27
+        }
+      }
+    },
+    {
+      "nome": "Pantufa pata de gato",
+      "img": "imagens/posts/presente-para-quem-gosta-de-gatos/pantufa-pata-de-gato.webp",
+      "alt": "Pantufa felpuda em formato de pata de gato",
+      "cheia": false,
+      "cor": "rosa",
+      "perfil": [
+        "Conforto",
+        "Frio"
+      ],
+      "pros": [
+        "Quentinha",
+        "Muito divertida"
+      ],
+      "contras": [
+        "Quente demais para dias de calor"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0FGJCWP6N?tag=oquedar09-20",
+          "preco": 141.31,
+          "verificado": "2026-12-09",
+          "nota": 4.8,
+          "avaliacoes": 68
+        }
+      }
+    },
+    {
+      "nome": "Porta-joias gato branco",
+      "img": "imagens/posts/presente-para-quem-gosta-de-gatos/porta-joias-gato-branco.webp",
+      "alt": "Porta-joias de cerâmica branca em formato de gato com anéis no rabo",
+      "cheia": false,
+      "cor": "pessego",
+      "perfil": [
+        "Joias",
+        "Decoração"
+      ],
+      "pros": [
+        "Elegante",
+        "Organiza anéis e brincos"
+      ],
+      "contras": [
+        "Guarda poucas peças"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0GJ4Q9NYL?tag=oquedar09-20",
+          "preco": 104.94,
+          "verificado": "2026-12-09",
+          "nota": 4.8,
+          "avaliacoes": 678
+        }
+      }
+    },
+    {
+      "nome": "Nécessaire de gato preto",
+      "img": "imagens/posts/presente-para-quem-gosta-de-gatos/necessaire-de-gato-preto.webp",
+      "alt": "Nécessaire com zíper e estampa de gato preto arranhando",
+      "cheia": false,
+      "cor": "lavanda",
+      "perfil": [
+        "Bolsa",
+        "Maquiagem"
+      ],
+      "pros": [
+        "Pequena e útil",
+        "Estampa divertida"
+      ],
+      "contras": [
+        "Frase em inglês"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0C3HBSF7T?tag=oquedar09-20",
+          "preco": 105.94,
+          "verificado": "2026-12-09",
+          "nota": 4.7,
+          "avaliacoes": 266
+        }
+      }
+    },
+    {
+      "nome": "Fonte de água em inox para gatos",
+      "img": "imagens/posts/presente-para-quem-gosta-de-gatos/fonte-de-agua-inox-para-gatos.webp",
+      "alt": "Fonte bebedouro de inox para gatos, presente para quem gosta de gatos",
+      "cheia": false,
+      "cor": "rosa",
+      "perfil": [
+        "Para o gato",
+        "Saúde"
+      ],
+      "pros": [
+        "Incentiva o gato a beber água",
+        "Silenciosa"
+      ],
+      "contras": [
+        "Precisa de tomada e troca de filtro"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0DGTKZ2S1?tag=oquedar09-20",
+          "preco": 179,
+          "verificado": "2026-12-09",
+          "nota": 4.7,
+          "avaliacoes": 2009
+        },
+        "ml": {
+          "url": "https://meli.la/2zeuGkR",
+          "preco": 129,
+          "verificado": "2026-12-10"
+        }
+      }
+    },
+    {
+      "nome": "Manta felpuda de gatos",
+      "img": "imagens/posts/presente-para-quem-gosta-de-gatos/manta-felpuda-estampa-de-gatos.webp",
+      "alt": "Manta felpuda branca com estampa de gatos coloridos",
+      "cheia": false,
+      "cor": "pessego",
+      "perfil": [
+        "Conforto",
+        "Sofá"
+      ],
+      "pros": [
+        "Muito quentinha",
+        "Vai na máquina"
+      ],
+      "contras": [
+        "Junta pelo"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B07GBWYLX4?tag=oquedar09-20",
+          "preco": 224.71,
+          "verificado": "2026-12-09",
+          "nota": 4.7,
+          "avaliacoes": 1816
+        }
+      }
+    },
+    {
+      "nome": "Caneca com gatinho no fundo",
+      "img": "imagens/posts/presente-para-quem-gosta-de-gatos/caneca-com-gatinho-no-fundo.webp",
+      "alt": "Caneca de cerâmica com gatinho em relevo no fundo, tampa e colher",
+      "cheia": false,
+      "cor": "lavanda",
+      "perfil": [
+        "Caneca",
+        "Chá"
+      ],
+      "pros": [
+        "Surpresa no último gole",
+        "Vem com tampa e colher"
+      ],
+      "contras": [
+        "Mais cara que uma caneca comum"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0CTCMQ522?tag=oquedar09-20",
+          "preco": 163.48,
+          "verificado": "2026-12-09",
+          "nota": 4.7,
+          "avaliacoes": 1843
+        }
+      }
+    },
+    {
+      "nome": "Quebra-cabeça Gato Preto no Jardim",
+      "img": "imagens/posts/presente-para-quem-gosta-de-gatos/quebra-cabeca-gato-preto-1000-pecas.webp",
+      "alt": "Quebra-cabeça de 1000 peças com gato preto em jardim florido",
+      "cheia": false,
+      "cor": "rosa",
+      "perfil": [
+        "Passatempo",
+        "Arte"
+      ],
+      "pros": [
+        "Desenho lindo",
+        "Dá para emoldurar"
+      ],
+      "contras": [
+        "Pede tempo e mesa livre"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0D3FGXMWC?tag=oquedar09-20",
+          "preco": 181.05,
+          "verificado": "2026-12-09",
+          "nota": 4.8,
+          "avaliacoes": 339
+        }
+      }
+    },
+    {
+      "nome": "Cama arranhador oval Conlun",
+      "img": "imagens/posts/presente-para-quem-gosta-de-gatos/conlun-cama-arranhador-oval.webp",
+      "alt": "Cama arranhador oval Conlun de papelão com estampa xadrez",
+      "cheia": false,
+      "cor": "pessego",
+      "perfil": [
+        "Para o gato",
+        "Arranhador"
+      ],
+      "pros": [
+        "Salva o sofá",
+        "Bonita na sala"
+      ],
+      "contras": [
+        "Solta farelo de papelão"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0B3GH8J3K?tag=oquedar09-20",
+          "preco": 161.71,
+          "verificado": "2026-12-09",
+          "nota": 4.8,
+          "avaliacoes": 1219
+        }
+      }
+    },
+    {
+      "nome": "Nécessaire cabeça de gato com cordão",
+      "img": "imagens/posts/presente-para-quem-gosta-de-gatos/necessaire-cabeca-de-gato-com-cordao.webp",
+      "alt": "Nécessaire de cordão em formato de cabeça de gato com olhos azuis",
+      "cheia": false,
+      "cor": "lavanda",
+      "perfil": [
+        "Bolsa",
+        "Viagem"
+      ],
+      "pros": [
+        "Abre inteira",
+        "Muito fofa"
+      ],
+      "contras": [
+        "Fechada ocupa espaço na mala"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0CJFCKGL3?tag=oquedar09-20",
+          "preco": 156.08,
+          "verificado": "2026-12-09",
+          "nota": 4.6,
+          "avaliacoes": 1266
+        }
+      }
+    },
+    {
+      "nome": "LEGO Gatinho da Sorte",
+      "img": "imagens/posts/presente-para-quem-gosta-de-gatos/lego-gatinho-da-sorte.webp",
+      "alt": "LEGO Gatinho da Sorte montado ao lado da caixa",
+      "cheia": false,
+      "cor": "rosa",
+      "perfil": [
+        "LEGO",
+        "Decoração"
+      ],
+      "pros": [
+        "A pata acena",
+        "Vira enfeite"
+      ],
+      "contras": [
+        "Poucas unidades à venda"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0FCY8CNN4?tag=oquedar09-20",
+          "preco": 279.99,
+          "verificado": "2026-12-09",
+          "nota": 4.9,
+          "avaliacoes": 741
+        }
+      }
+    },
+    {
+      "nome": "Poleiro de janela Zakkart",
+      "img": "imagens/posts/presente-para-quem-gosta-de-gatos/zakkart-poleiro-de-janela-para-gatos.webp",
+      "alt": "Poleiro de janela Zakkart com gato deitado tomando sol",
+      "cheia": false,
+      "cor": "pessego",
+      "perfil": [
+        "Para o gato",
+        "Janela"
+      ],
+      "pros": [
+        "Firme",
+        "Caminha lavável"
+      ],
+      "contras": [
+        "Confira o tipo de janela"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B08SQX65CN?tag=oquedar09-20",
+          "preco": 282.23,
+          "verificado": "2026-12-09",
+          "nota": 4.8,
+          "avaliacoes": 3389
+        }
+      }
+    },
+    {
+      "nome": "Relógio de parede gato preto",
+      "img": "imagens/posts/presente-para-quem-gosta-de-gatos/relogio-de-parede-gato-preto.webp",
+      "alt": "Relógio de parede de vidro com gato preto entre flores estilo Monet",
+      "cheia": false,
+      "cor": "lavanda",
+      "perfil": [
+        "Parede",
+        "Decoração"
+      ],
+      "pros": [
+        "Silencioso",
+        "Bonito como um quadro"
+      ],
+      "contras": [
+        "A pilha não vem junto"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0H31Z6KM1?tag=oquedar09-20",
+          "preco": 187.61,
+          "verificado": "2026-12-09",
+          "nota": 4.6,
+          "avaliacoes": 184
+        }
+      }
+    },
+    {
+      "nome": "Casinha cama para gato",
+      "img": "imagens/posts/presente-para-quem-gosta-de-gatos/casinha-cama-para-gato.webp",
+      "alt": "Casinha cama cinza para gato com toca e arranhador",
+      "cheia": false,
+      "cor": "rosa",
+      "perfil": [
+        "Para o gato",
+        "Conforto"
+      ],
+      "pros": [
+        "Toca e arranhador juntos",
+        "Dobrável"
+      ],
+      "contras": [
+        "Ocupa um canto da casa"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0DVMPXPDY?tag=oquedar09-20",
+          "preco": 151.05,
+          "verificado": "2026-12-09",
+          "nota": 4.5,
+          "avaliacoes": 141
+        }
+      }
+    },
+    {
+      "nome": "Garrafa térmica gato preto",
+      "img": "imagens/posts/presente-para-quem-gosta-de-gatos/garrafa-termica-gato-preto.webp",
+      "alt": "Garrafa térmica preta com tampa em formato de cabeça de gato",
+      "cheia": false,
+      "cor": "pessego",
+      "perfil": [
+        "Garrafa",
+        "Dia a dia"
+      ],
+      "pros": [
+        "Mantém a temperatura",
+        "Fecha bem"
+      ],
+      "contras": [
+        "Preço mais alto"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0GLXHD6CH?tag=oquedar09-20",
+          "preco": 199.38,
+          "verificado": "2026-12-09",
+          "nota": 4.7,
+          "avaliacoes": 97
+        }
+      }
+    },
+    {
+      "nome": "Árvore arranhador Feandrea",
+      "img": "imagens/posts/presente-para-quem-gosta-de-gatos/feandrea-arvore-arranhador-para-gatos.webp",
+      "alt": "Árvore arranhador Feandrea cinza com duas tocas e poleiro para gatos",
+      "cheia": false,
+      "cor": "lavanda",
+      "perfil": [
+        "Para o gato",
+        "Presente especial"
+      ],
+      "pros": [
+        "Tocas, poleiro e arranhador",
+        "O sofá agradece"
+      ],
+      "contras": [
+        "Precisa montar"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0795T91YP?tag=oquedar09-20",
+          "preco": 263.62,
+          "verificado": "2026-12-09",
+          "nota": 4.6,
+          "avaliacoes": 11442
+        }
+      }
+    },
+    {
+      "nome": "Orelhas de gatinho Razer para headset",
+      "img": "imagens/posts/presente-para-quem-gosta-de-gatos/razer-kitty-ears-orelhas-de-gato.webp",
+      "alt": "Orelhas de gatinho rosa Razer Kitty Ears para headset",
+      "cheia": false,
+      "cor": "rosa",
+      "perfil": [
+        "Games",
+        "Diferente"
+      ],
+      "pros": [
+        "Divertidas",
+        "Encaixam no headset"
+      ],
+      "contras": [
+        "O fone não vem junto"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0CCF7ZRLN?tag=oquedar09-20",
+          "preco": 183.94,
+          "verificado": "2026-12-09",
+          "nota": 4.9,
+          "avaliacoes": 237
+        }
+      }
+    },
+    {
+      "nome": "Comedouro automático com aplicativo",
+      "img": "imagens/posts/presente-para-quem-gosta-de-gatos/comedouro-automatico-para-gatos.webp",
+      "alt": "Comedouro automático para gatos com controle por aplicativo",
+      "cheia": false,
+      "cor": "pessego",
+      "perfil": [
+        "Para o gato",
+        "Tecnologia"
+      ],
+      "pros": [
+        "Serve no horário certo",
+        "Controle pelo celular"
+      ],
+      "contras": [
+        "Precisa de Wi-Fi e tomada"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0DGTSFP5Q?tag=oquedar09-20",
+          "preco": 259,
+          "verificado": "2026-12-09",
+          "nota": 4.6,
+          "avaliacoes": 526
+        },
+        "ml": {
+          "url": "https://meli.la/2fXwvPG",
+          "preco": 186,
+          "verificado": "2026-12-10"
+        },
+        "shopee": {
+          "url": "https://s.shopee.com.br/7KzD9aRMRm",
+          "preco": 249.98,
+          "verificado": "2026-12-10"
+        }
+      }
+    },
+    {
+      "nome": "LEGO Ideas Gato Frajola",
+      "img": "imagens/posts/presente-para-quem-gosta-de-gatos/lego-ideas-gato-frajola-21349.webp",
+      "alt": "LEGO Ideas Gato Frajola 21349, presente para quem gosta de gatos",
+      "cheia": false,
+      "cor": "lavanda",
+      "perfil": [
+        "LEGO",
+        "Presente especial"
+      ],
+      "pros": [
+        "Impressiona",
+        "Montagem gostosa"
+      ],
+      "contras": [
+        "O mais caro da lista"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0CPQ74S99?tag=oquedar09-20",
+          "preco": 991.21,
+          "verificado": "2026-12-09",
+          "nota": 4.8,
+          "avaliacoes": 3449
+        },
+        "ml": {
+          "url": "https://meli.la/2BS87ZY",
+          "preco": 1076,
+          "verificado": "2026-12-10"
+        }
+      }
+    }
+  ]
+}

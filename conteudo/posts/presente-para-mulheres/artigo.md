@@ -539,4 +539,4 @@ No fim das contas, o que torna um presente especial é a atenção por trás del
 
 Entre as ideias desta lista, com certeza existe alguma que combina com a mulher que você quer presentear. E, se faltar tempo, lembre-se: um bilhete escrito à mão deixa qualquer escolha ainda melhor.
 
-Se quiser mais inspiração, veja o nosso guia de presente barato com 34 ideias até R$ 100, as ideias de presente para esposa, o presente de Natal para amiga e a sugestão de presente de Natal por faixa de preço. Para o trabalho, temos o presente para chefe e o presente para professor.
+Se quiser mais inspiração, veja o nosso guia de presente barato com 34 ideias até R$ 100, as ideias de presente para esposa, o presente de Natal para amiga e a sugestão de presente de Natal por faixa de preço. Para o trabalho, temos o presente para chefe e o presente para professor. E, para a mãe do seu par, veja o guia de presente para sogra.

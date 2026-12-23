@@ -1,0 +1,1074 @@
+{
+  "slug": "presente-para-quem-gosta-de-ler",
+  "status": "agendado",
+  "data": "2026-12-21",
+  "publicar": "2026-12-21T07:00:00-03:00",
+  "titulo": "Presente para quem gosta de ler: 33 ideias úteis e criativas",
+  "titleTagCompleto": "Presente para quem gosta de ler: 33 ideias úteis e criativas",
+  "desc": "Presente para quem gosta de ler sem errar o livro: luzes de leitura, suportes, capas, marcadores, almofadas e Kindle, a partir de R$ 15.",
+  "palavraChave": "presente para quem gosta de ler",
+  "categorias": [
+    "interesse"
+  ],
+  "cat": "Interesse",
+  "trilha": "interesse",
+  "trilhaAtual": "Leitores",
+  "cor": "lavanda",
+  "pre": "ler-",
+  "capa": {
+    "src": "imagens/capa-presente-para-quem-gosta-de-ler.webp",
+    "alt": "Mulher sorrindo ao ler um livro no sofá ao lado de um poodle branco, ideias de presente para quem gosta de ler",
+    "largura": 1400,
+    "altura": 933,
+    "credito": "Lummi"
+  },
+  "cartao": {
+    "src": "imagens/capa-presente-para-quem-gosta-de-ler.webp",
+    "alt": "Mulher sorrindo ao ler um livro no sofá ao lado de um poodle branco, ideias de presente para quem gosta de ler",
+    "largura": 1400,
+    "altura": 933,
+    "credito": "Lummi"
+  },
+  "fatos": [
+    [
+      "33 ideias",
+      "de presente para quem gosta de ler, com foco no que é útil"
+    ],
+    [
+      "3 faixas de preço",
+      "até R$ 80, de R$ 80 a R$ 150 e acima de R$ 150"
+    ],
+    [
+      "3 lojas comparadas",
+      "Amazon, Mercado Livre e Shopee"
+    ]
+  ],
+  "pouco": [
+    [
+      6,
+      "Melhor no geral",
+      "Deixa as mãos livres e não acorda quem está do lado."
+    ],
+    [
+      0,
+      "Melhor custo",
+      "Marcador de Van Gogh com tassel, por cerca de R$ 15."
+    ],
+    [
+      31,
+      "Para impressionar",
+      "Kindle: uma biblioteca inteira que cabe na bolsa."
+    ]
+  ],
+  "posNemTodo": null,
+  "marcas": [
+    "a vida de leitor tem muito mais do que livro",
+    "a dedicatória escrita à mão"
+  ],
+  "links": [
+    [
+      "presente de Natal para amiga",
+      "presente-de-natal-para-amiga.html"
+    ],
+    [
+      "presente para professor",
+      "presente-para-professor.html"
+    ],
+    [
+      "presente para amigo secreto criativo",
+      "presente-para-amigo-secreto-criativo.html"
+    ],
+    [
+      "presente barato",
+      "presente-barato.html"
+    ]
+  ],
+  "produtos": [
+    {
+      "nome": "Marcador de páginas Van Gogh com tassel",
+      "img": "imagens/posts/presente-para-quem-gosta-de-ler/marcador-de-paginas-van-gogh-noite-estrelada.webp",
+      "alt": "Marcador de páginas Noite Estrelada de Van Gogh com tassel dourado, presente para quem gosta de ler",
+      "cheia": false,
+      "cor": "pessego",
+      "perfil": [
+        "Marcador",
+        "Mimo"
+      ],
+      "pros": [
+        "Baratinho",
+        "Dá um charme ao livro"
+      ],
+      "contras": [
+        "Vem só uma unidade"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0G4L656XT?tag=oquedar09-20",
+          "preco": 14.9,
+          "verificado": "2026-12-09",
+          "nota": 4.8,
+          "avaliacoes": 99
+        },
+        "ml": {
+          "url": "https://meli.la/1L877Be",
+          "preco": 19,
+          "verificado": "2026-12-10"
+        },
+        "shopee": {
+          "url": "https://s.shopee.com.br/AUwEtQUCnx",
+          "preco": 10.9,
+          "verificado": "2026-12-10"
+        }
+      }
+    },
+    {
+      "nome": "Livro A Biblioteca da Meia-Noite",
+      "img": "imagens/posts/presente-para-quem-gosta-de-ler/livro-a-biblioteca-da-meia-noite.webp",
+      "alt": "Capa do livro A Biblioteca da Meia-Noite, de Matt Haig",
+      "cheia": false,
+      "cor": "lavanda",
+      "perfil": [
+        "Livro",
+        "Romance"
+      ],
+      "pros": [
+        "Agrada gostos diferentes",
+        "Leitura fluida"
+      ],
+      "contras": [
+        "Trata de temas delicados"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/6558380544?tag=oquedar09-20",
+          "preco": 29.87,
+          "verificado": "2026-12-09",
+          "nota": 4.7,
+          "avaliacoes": 72498
+        },
+        "ml": {
+          "url": "https://meli.la/2j4adtf",
+          "preco": 38,
+          "verificado": "2026-12-10"
+        }
+      }
+    },
+    {
+      "nome": "Luz de leitura com clipe recarregável",
+      "img": "imagens/posts/presente-para-quem-gosta-de-ler/luz-de-leitura-com-clipe-recarregavel.webp",
+      "alt": "Luz de leitura LED com clipe flexível presa a um livro aberto",
+      "cheia": false,
+      "cor": "rosa",
+      "perfil": [
+        "Luz",
+        "Leitura noturna"
+      ],
+      "pros": [
+        "Não acorda quem dorme ao lado",
+        "Vai na bolsa"
+      ],
+      "contras": [
+        "Ilumina melhor uma página por vez"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0G887Y4JM?tag=oquedar09-20",
+          "preco": 21.51,
+          "verificado": "2026-12-09",
+          "nota": 4.5,
+          "avaliacoes": 509
+        }
+      }
+    },
+    {
+      "nome": "Aparador de livros Geguton Cabo de Guerra",
+      "img": "imagens/posts/presente-para-quem-gosta-de-ler/geguton-aparador-de-livros-cabo-de-guerra.webp",
+      "alt": "Aparador de livros Geguton Cabo de Guerra em metal preto",
+      "cheia": false,
+      "cor": "pessego",
+      "perfil": [
+        "Estante",
+        "Decoração"
+      ],
+      "pros": [
+        "Divertido",
+        "Segura os livros em pé"
+      ],
+      "contras": [
+        "Não segura livros muito pesados em fileira longa"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B077M5K52T?tag=oquedar09-20",
+          "preco": 36.99,
+          "verificado": "2026-12-09",
+          "nota": 4.7,
+          "avaliacoes": 260
+        },
+        "shopee": {
+          "url": "https://s.shopee.com.br/9zzyIVW6os",
+          "preco": 46.49,
+          "verificado": "2026-12-10"
+        }
+      }
+    },
+    {
+      "nome": "Livro A Paciente Silenciosa",
+      "img": "imagens/posts/presente-para-quem-gosta-de-ler/livro-a-paciente-silenciosa.webp",
+      "alt": "Capa do livro A Paciente Silenciosa, de Alex Michaelides",
+      "cheia": false,
+      "cor": "lavanda",
+      "perfil": [
+        "Livro",
+        "Suspense"
+      ],
+      "pros": [
+        "Prende do começo ao fim",
+        "Bom para voltar a ler"
+      ],
+      "contras": [
+        "Só para quem gosta de suspense"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/8501116432?tag=oquedar09-20",
+          "preco": 40.2,
+          "verificado": "2026-12-09",
+          "nota": 4.7,
+          "avaliacoes": 56354
+        },
+        "ml": {
+          "url": "https://meli.la/2qKJ8Qv",
+          "preco": 41,
+          "verificado": "2026-12-10"
+        },
+        "shopee": {
+          "url": "https://s.shopee.com.br/AAJOUoVTTv",
+          "preco": 55.53,
+          "verificado": "2026-12-10"
+        }
+      }
+    },
+    {
+      "nome": "Marca-texto pastel Faber-Castell com 6 cores",
+      "img": "imagens/posts/presente-para-quem-gosta-de-ler/faber-castell-marca-texto-pastel-6-cores.webp",
+      "alt": "Estojo Faber-Castell com seis marca-textos em tons pastel",
+      "cheia": false,
+      "cor": "rosa",
+      "perfil": [
+        "Grifar",
+        "Papelaria"
+      ],
+      "pros": [
+        "Cores suaves",
+        "Baratinho"
+      ],
+      "contras": [
+        "Nem todo leitor gosta de grifar"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B07QPCB3ZN?tag=oquedar09-20",
+          "preco": 27.45,
+          "verificado": "2026-12-09",
+          "nota": 4.9,
+          "avaliacoes": 33444
+        },
+        "ml": {
+          "url": "https://meli.la/1Lh7gFR",
+          "preco": 32,
+          "verificado": "2026-12-10"
+        },
+        "shopee": {
+          "url": "https://s.shopee.com.br/9fN7ttXNUq",
+          "preco": 30.9,
+          "verificado": "2026-12-10"
+        }
+      }
+    },
+    {
+      "nome": "Luz de leitura de pescoço Bemmy",
+      "img": "imagens/posts/presente-para-quem-gosta-de-ler/bemmy-luz-de-leitura-de-pescoco.webp",
+      "alt": "Luz de leitura de pescoço Bemmy, presente para quem gosta de ler à noite",
+      "cheia": false,
+      "cor": "pessego",
+      "perfil": [
+        "Luz",
+        "Mãos livres"
+      ],
+      "pros": [
+        "Mãos livres",
+        "Ótima na cama"
+      ],
+      "contras": [
+        "Precisa recarregar"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0DYCZXJ9J?tag=oquedar09-20",
+          "preco": 61.75,
+          "verificado": "2026-12-09",
+          "nota": 4.8,
+          "avaliacoes": 446
+        }
+      }
+    },
+    {
+      "nome": "Livro Antes que o café esfrie",
+      "img": "imagens/posts/presente-para-quem-gosta-de-ler/livro-antes-que-o-cafe-esfrie.webp",
+      "alt": "Capa do livro Antes que o café esfrie, de Toshikazu Kawaguchi",
+      "cheia": false,
+      "cor": "lavanda",
+      "perfil": [
+        "Livro",
+        "Aconchego"
+      ],
+      "pros": [
+        "Curtinho",
+        "Acolhedor"
+      ],
+      "contras": [
+        "Ritmo bem calmo"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/6588490364?tag=oquedar09-20",
+          "preco": 39.64,
+          "verificado": "2026-12-09",
+          "nota": 4.4,
+          "avaliacoes": 19195
+        },
+        "ml": {
+          "url": "https://meli.la/2cJCAcZ",
+          "preco": 47,
+          "verificado": "2026-12-10"
+        },
+        "shopee": {
+          "url": "https://s.shopee.com.br/9pgY6CWk9t",
+          "preco": 53.01,
+          "verificado": "2026-12-10"
+        }
+      }
+    },
+    {
+      "nome": "Capa Van Gogh para Kindle 11ª geração",
+      "img": "imagens/posts/presente-para-quem-gosta-de-ler/capa-kindle-van-gogh-noite-estrelada.webp",
+      "alt": "Capa para Kindle 11ª geração com estampa Noite Estrelada de Van Gogh",
+      "cheia": false,
+      "cor": "rosa",
+      "perfil": [
+        "Kindle",
+        "Capa"
+      ],
+      "pros": [
+        "Linda",
+        "Protege a tela"
+      ],
+      "contras": [
+        "Não serve no Paperwhite"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0DBLZ3QBY?tag=oquedar09-20",
+          "preco": 41.7,
+          "verificado": "2026-12-09",
+          "nota": 4.8,
+          "avaliacoes": 1091
+        }
+      }
+    },
+    {
+      "nome": "Aparador de livros Árvore de Outono",
+      "img": "imagens/posts/presente-para-quem-gosta-de-ler/geguton-aparador-de-livros-arvore-de-outono.webp",
+      "alt": "Aparador de livros Geguton em metal com formato de árvore de outono",
+      "cheia": false,
+      "cor": "pessego",
+      "perfil": [
+        "Estante",
+        "Decoração"
+      ],
+      "pros": [
+        "Enfeita a estante",
+        "Cresce junto com a coleção"
+      ],
+      "contras": [
+        "Os livros da foto não acompanham"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0FCG6S3N7?tag=oquedar09-20",
+          "preco": 59.99,
+          "verificado": "2026-12-09",
+          "nota": 4.9,
+          "avaliacoes": 375
+        },
+        "ml": {
+          "url": "https://meli.la/2sXeeAW",
+          "preco": 78,
+          "verificado": "2026-12-10"
+        }
+      }
+    },
+    {
+      "nome": "Livro Queime depois de escrever",
+      "img": "imagens/posts/presente-para-quem-gosta-de-ler/livro-queime-depois-de-escrever.webp",
+      "alt": "Capa rosa do livro Queime depois de escrever",
+      "cheia": false,
+      "cor": "lavanda",
+      "perfil": [
+        "Livro",
+        "Interativo"
+      ],
+      "pros": [
+        "Baratinho",
+        "A pessoa participa"
+      ],
+      "contras": [
+        "Não é um romance"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/6555641738?tag=oquedar09-20",
+          "preco": 24.5,
+          "verificado": "2026-12-09",
+          "nota": 4.8,
+          "avaliacoes": 994
+        },
+        "ml": {
+          "url": "https://meli.la/25RgfFR",
+          "preco": 31,
+          "verificado": "2026-12-10"
+        }
+      }
+    },
+    {
+      "nome": "Suporte Amazon Basics para e-reader e tablet",
+      "img": "imagens/posts/presente-para-quem-gosta-de-ler/amazon-basics-suporte-para-kindle-e-tablet.webp",
+      "alt": "Suporte de mesa Amazon Basics prata para Kindle, tablet e celular",
+      "cheia": false,
+      "cor": "rosa",
+      "perfil": [
+        "Kindle",
+        "Mãos livres"
+      ],
+      "pros": [
+        "Deixa as mãos livres",
+        "Cabe na bolsa"
+      ],
+      "contras": [
+        "Não serve para livro de papel"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B01IJ5A0PC?tag=oquedar09-20",
+          "preco": 50.9,
+          "verificado": "2026-12-09",
+          "nota": 4.4,
+          "avaliacoes": 38229
+        }
+      }
+    },
+    {
+      "nome": "Travesseiro triangular de leitura",
+      "img": "imagens/posts/presente-para-quem-gosta-de-ler/travesseiro-triangular-de-leitura.webp",
+      "alt": "Travesseiro triangular de espuma para apoiar as costas durante a leitura",
+      "cheia": false,
+      "cor": "pessego",
+      "perfil": [
+        "Conforto",
+        "Cama"
+      ],
+      "pros": [
+        "Descansa as costas",
+        "Serve também para as pernas"
+      ],
+      "contras": [
+        "Ocupa espaço"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0CLFFRLJW?tag=oquedar09-20",
+          "preco": 63.36,
+          "verificado": "2026-12-09",
+          "nota": 4.5,
+          "avaliacoes": 1546
+        }
+      }
+    },
+    {
+      "nome": "Marcador de página de pena de metal",
+      "img": "imagens/posts/presente-para-quem-gosta-de-ler/marcador-de-pagina-pena-de-metal.webp",
+      "alt": "Marcador de página em formato de pena de metal com pingente de borboleta",
+      "cheia": false,
+      "cor": "lavanda",
+      "perfil": [
+        "Marcador",
+        "Delicado"
+      ],
+      "pros": [
+        "Delicado",
+        "Vem em caixinha"
+      ],
+      "contras": [
+        "Não indicado para livros frágeis"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B08HQJKD3G?tag=oquedar09-20",
+          "preco": 76.35,
+          "verificado": "2026-12-09",
+          "nota": 4.8,
+          "avaliacoes": 8005
+        }
+      }
+    },
+    {
+      "nome": "Ecobag de lona The Reader",
+      "img": "imagens/posts/presente-para-quem-gosta-de-ler/ecobag-para-quem-ama-livros-the-reader.webp",
+      "alt": "Ecobag de lona com estampa The Reader para quem ama livros",
+      "cheia": false,
+      "cor": "rosa",
+      "perfil": [
+        "Bolsa",
+        "Passeio"
+      ],
+      "pros": [
+        "Cabe o livro e o resto",
+        "Cheia de personalidade"
+      ],
+      "contras": [
+        "Estampa de caveira não agrada a todos"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0D5XXLDTG?tag=oquedar09-20",
+          "preco": 83.25,
+          "verificado": "2026-12-09",
+          "nota": 4.9,
+          "avaliacoes": 256
+        }
+      }
+    },
+    {
+      "nome": "Suporte de livros ajustável Readaeer",
+      "img": "imagens/posts/presente-para-quem-gosta-de-ler/readaeer-suporte-de-livros-ajustavel.webp",
+      "alt": "Suporte de livros ajustável Readaeer, presente útil para quem gosta de ler",
+      "cheia": false,
+      "cor": "pessego",
+      "perfil": [
+        "Suporte",
+        "Postura"
+      ],
+      "pros": [
+        "Descansa os braços",
+        "Ajuda o pescoço"
+      ],
+      "contras": [
+        "Menos prático na cama"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B081611DLH?tag=oquedar09-20",
+          "preco": 108.19,
+          "verificado": "2026-12-09",
+          "nota": 4.5,
+          "avaliacoes": 3594
+        }
+      }
+    },
+    {
+      "nome": "Capa protetora de livro com zíper",
+      "img": "imagens/posts/presente-para-quem-gosta-de-ler/lparkin-capa-protetora-de-livro-com-ziper.webp",
+      "alt": "Capa protetora de tecido com zíper para livro, estampa de livros e gatos",
+      "cheia": false,
+      "cor": "lavanda",
+      "perfil": [
+        "Proteção",
+        "Bolsa"
+      ],
+      "pros": [
+        "Protege o livro na bolsa",
+        "Tem bolsinho"
+      ],
+      "contras": [
+        "Confira o tamanho do livro"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B09H2CC924?tag=oquedar09-20",
+          "preco": 100.63,
+          "verificado": "2026-12-09",
+          "nota": 4.8,
+          "avaliacoes": 876
+        }
+      }
+    },
+    {
+      "nome": "Bule de vidro com infusor Mimo Style",
+      "img": "imagens/posts/presente-para-quem-gosta-de-ler/mimo-style-bule-de-vidro-com-infusor.webp",
+      "alt": "Bule de vidro Mimo Style com infusor de aço inox, 600 ml",
+      "cheia": false,
+      "cor": "rosa",
+      "perfil": [
+        "Chá",
+        "Ritual"
+      ],
+      "pros": [
+        "Bonito de ver",
+        "Chá fresquinho na hora"
+      ],
+      "contras": [
+        "Vidro pede cuidado"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B08HW4YTKH?tag=oquedar09-20",
+          "preco": 121.39,
+          "verificado": "2026-12-09",
+          "nota": 4.6,
+          "avaliacoes": 881
+        },
+        "ml": {
+          "url": "https://meli.la/1H1pyqe",
+          "preco": 125,
+          "verificado": "2026-12-10"
+        },
+        "shopee": {
+          "url": "https://s.shopee.com.br/8KrkJT6mNR",
+          "preco": 96.99,
+          "verificado": "2026-12-10"
+        }
+      }
+    },
+    {
+      "nome": "Marcadores adesivos transparentes ELII",
+      "img": "imagens/posts/presente-para-quem-gosta-de-ler/elii-marcadores-adesivos-transparentes.webp",
+      "alt": "Kit ELII de marcadores adesivos de página transparentes e coloridos",
+      "cheia": false,
+      "cor": "pessego",
+      "perfil": [
+        "Anotação",
+        "Organização"
+      ],
+      "pros": [
+        "Marca sem riscar o livro",
+        "Rende muitas leituras"
+      ],
+      "contras": [
+        "Pecinhas pequenas"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0C612KMH5?tag=oquedar09-20",
+          "preco": 102.33,
+          "verificado": "2026-12-09",
+          "nota": 4.6,
+          "avaliacoes": 8670
+        }
+      }
+    },
+    {
+      "nome": "Bolsa para Kindle HoYiXi com zíper",
+      "img": "imagens/posts/presente-para-quem-gosta-de-ler/hoyixi-bolsa-para-kindle-com-ziper.webp",
+      "alt": "Bolsa acolchoada HoYiXi com zíper para Kindle",
+      "cheia": false,
+      "cor": "lavanda",
+      "perfil": [
+        "Kindle",
+        "Proteção"
+      ],
+      "pros": [
+        "Fofinha por dentro",
+        "Protege na mochila"
+      ],
+      "contras": [
+        "Só para leitor digital"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0DHS3GR5M?tag=oquedar09-20",
+          "preco": 109.33,
+          "verificado": "2026-12-09",
+          "nota": 4.8,
+          "avaliacoes": 1405
+        }
+      }
+    },
+    {
+      "nome": "Mesa lateral em C VASAGLE",
+      "img": "imagens/posts/presente-para-quem-gosta-de-ler/vasagle-mesa-lateral-formato-c.webp",
+      "alt": "Mesa lateral VASAGLE em formato de C para apoiar livro e caneca no sofá",
+      "cheia": false,
+      "cor": "rosa",
+      "perfil": [
+        "Móvel",
+        "Cantinho de leitura"
+      ],
+      "pros": [
+        "Entra por baixo do sofá",
+        "Ocupa pouco espaço"
+      ],
+      "contras": [
+        "Precisa montar"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B08VDQN8H5?tag=oquedar09-20",
+          "preco": 109.81,
+          "verificado": "2026-12-09",
+          "nota": 4.6,
+          "avaliacoes": 6389
+        }
+      }
+    },
+    {
+      "nome": "Anel de leitura de madeira TILISMA",
+      "img": "imagens/posts/presente-para-quem-gosta-de-ler/tilisma-suporte-de-pagina-de-polegar-madeira.webp",
+      "alt": "Suporte de página de polegar TILISMA em madeira segurando um livro aberto",
+      "cheia": false,
+      "cor": "pessego",
+      "perfil": [
+        "Acessório",
+        "Diferente"
+      ],
+      "pros": [
+        "Leitura com uma mão",
+        "Presente diferente"
+      ],
+      "contras": [
+        "Não serve para capa dura grande"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B084GN3NCL?tag=oquedar09-20",
+          "preco": 128.27,
+          "verificado": "2026-12-09",
+          "nota": 4.5,
+          "avaliacoes": 1939
+        }
+      }
+    },
+    {
+      "nome": "Capa de tecido para Kindle Paperwhite",
+      "img": "imagens/posts/presente-para-quem-gosta-de-ler/capa-de-tecido-kindle-paperwhite.webp",
+      "alt": "Capa de tecido rosa para Kindle Paperwhite",
+      "cheia": false,
+      "cor": "lavanda",
+      "perfil": [
+        "Kindle",
+        "Original"
+      ],
+      "pros": [
+        "É a capa original",
+        "Aguenta respingos"
+      ],
+      "contras": [
+        "Só para Paperwhite 12ª geração e Colorsoft"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0CM7PHKMJ?tag=oquedar09-20",
+          "preco": 129,
+          "verificado": "2026-12-09",
+          "nota": 4.8,
+          "avaliacoes": 17445
+        }
+      }
+    },
+    {
+      "nome": "Caneca térmica Stanley 350 ml",
+      "img": "imagens/posts/presente-para-quem-gosta-de-ler/stanley-caneca-termica-350ml.webp",
+      "alt": "Caneca térmica Stanley verde de 350 ml com tampa",
+      "cheia": false,
+      "cor": "rosa",
+      "perfil": [
+        "Café",
+        "Térmica"
+      ],
+      "pros": [
+        "Mantém o café quente",
+        "Tem tampa"
+      ],
+      "contras": [
+        "Preço mais alto que o de uma caneca comum"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0B57GDB4Y?tag=oquedar09-20",
+          "preco": 129.9,
+          "verificado": "2026-12-09",
+          "nota": 4.8,
+          "avaliacoes": 1478
+        },
+        "ml": {
+          "url": "https://meli.la/2CsDmmw",
+          "preco": 151,
+          "verificado": "2026-12-10"
+        }
+      }
+    },
+    {
+      "nome": "Capa de livro bordada com margaridas LParkin",
+      "img": "imagens/posts/presente-para-quem-gosta-de-ler/lparkin-capa-de-livro-bordada-margaridas.webp",
+      "alt": "Capa de livro LParkin com margaridas bordadas e zíper",
+      "cheia": false,
+      "cor": "pessego",
+      "perfil": [
+        "Proteção",
+        "Bordado"
+      ],
+      "pros": [
+        "Bordado lindo",
+        "Protege o livro"
+      ],
+      "contras": [
+        "Tecido claro suja mais"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0C2GY3X34?tag=oquedar09-20",
+          "preco": 157.64,
+          "verificado": "2026-12-09",
+          "nota": 4.8,
+          "avaliacoes": 546
+        }
+      }
+    },
+    {
+      "nome": "Aquecedor de caneca Oracer",
+      "img": "imagens/posts/presente-para-quem-gosta-de-ler/oracer-aquecedor-de-caneca.webp",
+      "alt": "Aquecedor de caneca elétrico Oracer para mesa",
+      "cheia": false,
+      "cor": "lavanda",
+      "perfil": [
+        "Café",
+        "Mesa"
+      ],
+      "pros": [
+        "Café sempre quentinho",
+        "Serve para chá"
+      ],
+      "contras": [
+        "Precisa de tomada, confira a voltagem"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B08JH1QY6P?tag=oquedar09-20",
+          "preco": 169.02,
+          "verificado": "2026-12-09",
+          "nota": 4.4,
+          "avaliacoes": 4278
+        }
+      }
+    },
+    {
+      "nome": "Luminária de chão articulada 1,90 m",
+      "img": "imagens/posts/presente-para-quem-gosta-de-ler/luminaria-de-chao-articulada-leitura.webp",
+      "alt": "Luminária de chão articulada preta de 1,90 m para leitura",
+      "cheia": false,
+      "cor": "rosa",
+      "perfil": [
+        "Luz",
+        "Cantinho de leitura"
+      ],
+      "pros": [
+        "Luz bem em cima do livro",
+        "Não ocupa a mesa"
+      ],
+      "contras": [
+        "Volume grande para embrulhar"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B092XMRC2V?tag=oquedar09-20",
+          "preco": 169,
+          "verificado": "2026-12-09",
+          "nota": 4.8,
+          "avaliacoes": 854
+        },
+        "ml": {
+          "url": "https://meli.la/2j3aD6o",
+          "preco": 179,
+          "verificado": "2026-12-10"
+        }
+      }
+    },
+    {
+      "nome": "Manta com mangas PAVILIA",
+      "img": "imagens/posts/presente-para-quem-gosta-de-ler/pavilia-manta-com-mangas.webp",
+      "alt": "Manta com mangas PAVILIA cinza para ler no sofá",
+      "cheia": false,
+      "cor": "pessego",
+      "perfil": [
+        "Conforto",
+        "Frio"
+      ],
+      "pros": [
+        "Braços livres",
+        "Muito quentinha"
+      ],
+      "contras": [
+        "Quente demais para o verão"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0786XQQMJ?tag=oquedar09-20",
+          "preco": 178.92,
+          "verificado": "2026-12-09",
+          "nota": 4.6,
+          "avaliacoes": 12070
+        }
+      }
+    },
+    {
+      "nome": "LEGO Creator Máquina de Escrever com Flores",
+      "img": "imagens/posts/presente-para-quem-gosta-de-ler/lego-creator-maquina-de-escrever-31169.webp",
+      "alt": "LEGO Creator Máquina de Escrever com Flores 31169",
+      "cheia": false,
+      "cor": "lavanda",
+      "perfil": [
+        "LEGO",
+        "Decoração"
+      ],
+      "pros": [
+        "Diverte na montagem",
+        "Vira enfeite"
+      ],
+      "contras": [
+        "Peças pequenas"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0DJ1D4TYS?tag=oquedar09-20",
+          "preco": 213.74,
+          "verificado": "2026-12-09",
+          "nota": 4.9,
+          "avaliacoes": 1894
+        },
+        "ml": {
+          "url": "https://meli.la/1PfVR72",
+          "preco": 231,
+          "verificado": "2026-12-10"
+        },
+        "shopee": {
+          "url": "https://s.shopee.com.br/8AYK7A7PiQ",
+          "preco": 264,
+          "verificado": "2026-12-10"
+        }
+      }
+    },
+    {
+      "nome": "Book nook CUTEBEE para montar",
+      "img": "imagens/posts/presente-para-quem-gosta-de-ler/cutebee-book-nook-loja-japonesa.webp",
+      "alt": "Book nook CUTEBEE de loja japonesa em miniatura para montar entre os livros",
+      "cheia": false,
+      "cor": "rosa",
+      "perfil": [
+        "Passatempo",
+        "Estante"
+      ],
+      "pros": [
+        "Programa de fim de semana",
+        "Encanta na estante"
+      ],
+      "contras": [
+        "Montagem demorada"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0DY7N62ZX?tag=oquedar09-20",
+          "preco": 254,
+          "verificado": "2026-12-09",
+          "nota": 4.8,
+          "avaliacoes": 160
+        }
+      }
+    },
+    {
+      "nome": "Almofada suporte Flippy",
+      "img": "imagens/posts/presente-para-quem-gosta-de-ler/flippy-almofada-suporte-para-kindle.webp",
+      "alt": "Almofada suporte Flippy para apoiar Kindle, tablet ou livro no colo",
+      "cheia": false,
+      "cor": "pessego",
+      "perfil": [
+        "Conforto",
+        "Mãos livres"
+      ],
+      "pros": [
+        "O pescoço agradece",
+        "Ótima no sofá"
+      ],
+      "contras": [
+        "Importada e mais cara"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0CHBH3418?tag=oquedar09-20",
+          "preco": 329.6,
+          "verificado": "2026-12-09",
+          "nota": 4.6,
+          "avaliacoes": 16600
+        }
+      }
+    },
+    {
+      "nome": "Kindle 16 GB",
+      "img": "imagens/posts/presente-para-quem-gosta-de-ler/amazon-kindle-16gb.webp",
+      "alt": "Kindle 16 GB roxo, presente para quem gosta de ler",
+      "cheia": false,
+      "cor": "lavanda",
+      "perfil": [
+        "Leitor digital",
+        "Presente especial"
+      ],
+      "pros": [
+        "Uma biblioteca na bolsa",
+        "Sem notificações"
+      ],
+      "contras": [
+        "A capa vem à parte"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0G4SMGD8C?tag=oquedar09-20",
+          "preco": 899,
+          "verificado": "2026-12-09",
+          "nota": 4.8,
+          "avaliacoes": 954
+        }
+      }
+    },
+    {
+      "nome": "Kindle Colorsoft 16 GB",
+      "img": "imagens/posts/presente-para-quem-gosta-de-ler/amazon-kindle-colorsoft-16gb.webp",
+      "alt": "Kindle Colorsoft de 16 GB com tela colorida",
+      "cheia": false,
+      "cor": "rosa",
+      "perfil": [
+        "Leitor digital",
+        "Tela colorida"
+      ],
+      "pros": [
+        "Capas e grifos coloridos",
+        "Presente de peso"
+      ],
+      "contras": [
+        "O mais caro da lista"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0CX8MT2M2?tag=oquedar09-20",
+          "preco": 1499,
+          "verificado": "2026-12-09",
+          "nota": 4.8,
+          "avaliacoes": 2443
+        },
+        "ml": {
+          "url": "https://meli.la/12w2p4z",
+          "preco": 1699,
+          "verificado": "2026-12-10"
+        }
+      }
+    }
+  ]
+}
