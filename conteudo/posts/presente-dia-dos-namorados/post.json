@@ -57,7 +57,24 @@
     "fazer a outra pessoa sorrir",
     "criar momentos juntos em vez de apenas trocar objetos"
   ],
-  "links": [],
+  "links": [
+    [
+      "presente para esposa",
+      "presente-para-esposa.html"
+    ],
+    [
+      "presente para marido",
+      "presente-para-marido.html"
+    ],
+    [
+      "chocolate para presentear",
+      "chocolate-para-presentear.html"
+    ],
+    [
+      "presente para 1 mês de namoro",
+      "presente-1-mes-de-namoro.html"
+    ]
+  ],
   "produtos": [
     {
       "img": "imagens/posts/presente-dia-dos-namorados/p1-r.webp",
@@ -605,6 +622,6 @@
       }
     }
   ],
-  "atualizado": "2026-11-21",
+  "atualizado": "2026-12-23",
   "titleTagCompleto": "15 ideias de presente para o Dia dos Namorados"
 }

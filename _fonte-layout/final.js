@@ -11,7 +11,7 @@ const AGORA = new Date(process.env.OQD_AGORA || Date.now()), HOJE = AGORA.toISOS
 const CONT = path.join(RAIZ, 'conteudo', 'posts');
 
 // Microsoft Clarity (mapas de calor e gravações). Cole aqui o ID do projeto; vazio = desligado. Só carrega em oquedar.com.
-const CLARITY_ID = '';
+const CLARITY_ID = 'zxsx43pmfp';
 if (CLARITY_ID && !/^[a-z0-9]+$/i.test(CLARITY_ID)) throw new Error('CLARITY_ID inválido');
 const CLARITY = CLARITY_ID ? `<script>if(location.hostname==='oquedar.com')(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window,document,"clarity","script","${CLARITY_ID}");</script>\n` : '';
 

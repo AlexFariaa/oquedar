@@ -4,8 +4,8 @@
   "data": "2026-11-23",
   "publicar": "2026-11-23T07:00:00-03:00",
   "titulo": "Presentes para quem gosta de cerveja: opções para degustar, servir e compartilhar",
-  "titleTagCompleto": "Presentes para quem gosta de cerveja: 22 ideias · O que dar?",
-  "desc": "Presentes para quem gosta de cerveja incluem muito mais que bebidas. Explore acessórios, livros, utensílios e kits para diferentes ocasiões.",
+  "titleTagCompleto": "Presentes para quem gosta de cerveja: 22 ideias e kits",
+  "desc": "Presentes para quem gosta de cerveja: 22 ideias de kits artesanais, copos, growlers, livros e itens de bar para o cervejeiro, com preços comparados.",
   "palavraChave": "presentes para quem gosta de cerveja",
   "categorias": [
     "interesse"
@@ -792,5 +792,6 @@
         }
       }
     }
-  ]
+  ],
+  "atualizado": "2026-12-23"
 }

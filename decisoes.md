@@ -572,3 +572,10 @@ Decisões da A.G.: fotos da Amazon podem ter o fundo retirado; preços atualizad
 - Lighthouse no celular (presente para casa): desempenho 78, SEO 100, acessibilidade 100, LCP 2,0 s.
 - Clarity: `CLARITY_ID` em `_fonte-layout/final.js`; vazio = desligado. Falta a A.G. criar o projeto e passar o ID. Ao ligar, citar o Clarity na política de privacidade.
 - Pendências achadas: a newsletter não envia nada (formulário sem destino) e o assistente responde "Ainda sou um protótipo" no site no ar.
+
+## Clarity, casamento e reforço dos posts antigos (23/12/2026)
+- Clarity ligado: projeto "O que dar?" (ID `zxsx43pmfp`), criado na conta da A2. Política de privacidade atualizada.
+- Casamento enviado ao GitHub, sai em 24/12 às 7h.
+- Post e case da A2 no ar, com links sem nofollow para oquedar.com (3 no post, 1 no case).
+- Posts antigos: homens de 30 anos recuperou o FAQ que perdeu as perguntas na migração e ganhou a parte do aniversário; 1 mês de namoro ganhou a parte para namorado/namorada, presente simples e 2 perguntas; descrições próprias nos dois. Títulos novos: basquete ("Presentes de basquete"), correr ("Presentes para corredores") e cerveja, pelas buscas do Search Console. Links internos no fechamento de 1 mês, homens, correr e Dia dos Namorados.
+- Atenção no fechamento dos posts: o parágrafo com `pensar: "..."` vira citação e o resto dele é descartado. Link nunca vai nesse parágrafo.
