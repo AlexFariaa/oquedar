@@ -563,3 +563,12 @@ Decisões da A.G.: fotos da Amazon podem ter o fundo retirado; preços atualizad
 - Mercado Livre em 13 dos 41 (`pesquisa-gatos-ml.js`, links meli.la pelo gerador em lote; os 13 conferidos até o produto na página da etiqueta). Motivos de cada ausente anotados no arquivo.
 - Shopee em 10 dos 41 (`pesquisa-gatos-shopee.js`, API do portal com 5 s entre buscas; links pelo "Link personalizado", os 10 conferidos até o produto com `an_18314191071`). Motivos de cada ausente anotados no arquivo.
 - Aplicado em `lojas.ml` e `lojas.shopee` do `post.json` (preço da busca e data 10/12; nota do ML não lida) e o fato "Preços da Amazon" virou "3 lojas comparadas". Conferido numa cópia do site com `OQD_AGORA=2026-12-22T10:00`: 41 links da Amazon, 13 meli.la e 10 s.shopee na página. Atenção: rodar `monta-gatos.js` de novo regrava o `post.json` sem essas duas lojas.
+
+## Search Console, posts atrasados e Clarity (23/12/2026)
+- Publicados com atraso: quem gosta de ler (21/12) e quem gosta de gatos (22/12), com as datas originais. Indexação solicitada no Search Console para os dois.
+- Sitemap: o Search Console só tinha o `sitemap_index.xml` do WordPress (lido em junho, 0 páginas). Enviado o `sitemap.xml`: processado, 39 páginas.
+- Desempenho, 3 meses: 37 cliques, 2,41 mil impressões, posição média 21,2. Últimos 28 dias: 4 cliques, 1,22 mil impressões, posição 30. 30 páginas indexadas. Links externos: 0.
+- Das 25 "rastreadas, mas não indexadas", as 10 vistas são imagens .avif e o próprio sitemap, nenhum post. Dos 10 erros 404, 5 ganharam redirecionamento em `final.js` (o importante é o endereço antigo do post de 1 mês de namoro).
+- Lighthouse no celular (presente para casa): desempenho 78, SEO 100, acessibilidade 100, LCP 2,0 s.
+- Clarity: `CLARITY_ID` em `_fonte-layout/final.js`; vazio = desligado. Falta a A.G. criar o projeto e passar o ID. Ao ligar, citar o Clarity na política de privacidade.
+- Pendências achadas: a newsletter não envia nada (formulário sem destino) e o assistente responde "Ainda sou um protótipo" no site no ar.

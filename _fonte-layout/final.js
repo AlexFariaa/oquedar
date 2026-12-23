@@ -10,6 +10,11 @@ const RAIZ = path.join(__dirname, '..'), SITE = path.join(RAIZ, 'site'), DOMINIO
 const AGORA = new Date(process.env.OQD_AGORA || Date.now()), HOJE = AGORA.toISOString().slice(0, 10);
 const CONT = path.join(RAIZ, 'conteudo', 'posts');
 
+// Microsoft Clarity (mapas de calor e gravações). Cole aqui o ID do projeto; vazio = desligado. Só carrega em oquedar.com.
+const CLARITY_ID = '';
+if (CLARITY_ID && !/^[a-z0-9]+$/i.test(CLARITY_ID)) throw new Error('CLARITY_ID inválido');
+const CLARITY = CLARITY_ID ? `<script>if(location.hostname==='oquedar.com')(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window,document,"clarity","script","${CLARITY_ID}");</script>\n` : '';
+
 // posts que estão no ar (mesma regra de posts.js)
 const posts = fs.readdirSync(CONT).filter(d => fs.existsSync(path.join(CONT, d, 'post.json')))
   .map(d => JSON.parse(fs.readFileSync(path.join(CONT, d, 'post.json'), 'utf8')))
@@ -34,7 +39,7 @@ for (const [arq, url] of mapa) {
   for (const [a, u] of mapa) for (const q of ['"', "'"]) h = h.split(q + a).join(q + u);
   h = h.replace(/(["'(])imagens\//g, '$1/imagens/').split("'busca.json'").join("'/busca.json'");
   const extra = url === '/404.html' ? '<meta name="robots" content="noindex">\n' : url === '/buscar/' ? `<meta name="robots" content="noindex, follow">\n<link rel="canonical" href="${DOMINIO}${url}">\n` : `<link rel="canonical" href="${DOMINIO}${url}">\n<meta property="og:url" content="${DOMINIO}${url}">\n`;
-  h = h.replace('</head>', extra + '</head>');
+  h = h.replace('</head>', () => extra + CLARITY + '</head>');
   (h.match(/\/imagens\/[A-Za-z0-9_\/.-]+\.(?:avif|webp|jpg|png)/g) || []).forEach(x => usadas.add(x.slice(1)));
   const destino = url.endsWith('/') ? path.join(SITE, url, 'index.html') : path.join(SITE, url);
   fs.mkdirSync(path.dirname(destino), { recursive: true });
@@ -74,6 +79,10 @@ RewriteCond %{REQUEST_FILENAME} !-f
 RewriteCond %{DOCUMENT_ROOT}/$1/index.html -f
 RewriteRule ^(.+[^/])$ /$1/ [L,R=301]
 # endereços antigos do WordPress
+RewriteRule ^presente-de-1-mes-de-namoro-10-ideias-criativas-para-celebrar-a-data/?$ /presente-1-mes-de-namoro/ [L,R=301]
+RewriteRule ^por-(preco|interesse)/?$ /category/$1/ [L,R=301]
+RewriteRule ^home-v[23]/?$ / [L,R=301]
+RewriteRule ^sitemap_index\\.xml$ /sitemap.xml [L,R=301]
 RewriteRule ^feed/?$ / [L,R=301]
 RewriteRule ^tag/(mulher|homem)/?$ /category/genero/ [L,R=301]
 RewriteRule ^tag/namorado/?$ /category/namoro/ [L,R=301]
