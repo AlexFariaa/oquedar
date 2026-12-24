@@ -593,3 +593,8 @@ Decisões da A.G.: fotos da Amazon podem ter o fundo retirado; preços atualizad
 - Mercado Livre em 16 dos 30 (`pesquisa-ficante-ml.js`, links meli.la pelo gerador em lote) e Shopee em 9 dos 30 (`pesquisa-ficante-shopee.js`, links pelo "Link personalizado"), todos conferidos até o produto. Motivos de cada ausente anotados nos arquivos.
 - Conferido numa cópia do site com a data de 04/01: 30 links da Amazon, 16 meli.la e 9 s.shopee, sem imagem ou link interno quebrado. Fora do ar até a data.
 - Pendente depois de 04/01: link de volta no post de 1 mês de namoro (antes disso ficaria quebrado).
+
+## Post "Presente para menino de 9 anos" (agendado para 05/01/2027, 7h)
+- 30 ideias aprovadas pela A.G., sem brinquedo de criança pequena; em itens sem idade no anúncio (bola, globo, câmera) o texto avisa. Texto escrito pelo Claude, capa Magnific (gpointstudio) escolhida por ela.
+- Mercado Livre em 18 dos 30 (`pesquisa-menino-9-anos-ml.js`) e Shopee em 16 dos 30 (`pesquisa-menino-9-anos-shopee.js`), todos conferidos até o produto. Motivos de cada ausente anotados nos arquivos. `monta-menino-9-anos.js` já lê os dois arquivos e pode ser rodado de novo.
+- Não refazer com o recorte automático as fotos da bola, do box Diário de um Banana, do walkie-talkie e da Instax: foram recortadas à mão.
