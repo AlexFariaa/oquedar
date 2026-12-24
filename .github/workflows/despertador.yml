@@ -1,0 +1,39 @@
+# Garante que o post agendado saia na hora certa.
+# O agendamento do GitHub atrasa horas. Este robô começa a esperar na véspera e,
+# quando chega o horário do post, chama o "Publicar site". Sem post nas próximas 18 h, termina na hora.
+name: Despertador dos posts
+
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: '3,33 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  actions: write
+
+concurrency:
+  group: despertador
+  cancel-in-progress: false
+
+jobs:
+  esperar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+      - name: Esperar o horário do próximo post
+        id: espera
+        run: node _fonte-layout/proximo-post.js
+      - name: Chamar a publicação
+        if: steps.espera.outputs.acao == 'publicar'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run publicar.yml --ref main
+      - name: Continuar esperando em outra execução (limite de 6 h do GitHub)
+        if: steps.espera.outputs.acao == 'continuar'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run despertador.yml --ref main

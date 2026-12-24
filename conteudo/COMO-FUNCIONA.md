@@ -20,7 +20,7 @@ Regras de exibição: preço e nota só aparecem quando existem; a nota mostrada
 
 ## 4. Publicação
 - `status: "publicado"`: entra no site no próximo envio.
-- `status: "agendado"` com `publicar: "2026-12-01T07:00:00-03:00"`: (horário padrão: 7h) o robô do GitHub publica sozinho quando a hora chegar (ele tenta a cada 15 minutos; o GitHub às vezes atrasa, então confira o post depois do horário; para não depender disso, há um disparo externo, ver `conteudo/DISPARO-EXTERNO.md`), atualizando inicial, categorias, "Outros posts" e o `sitemap.xml`.
+- `status: "agendado"` com `publicar: "2026-12-01T07:00:00-03:00"` (horário padrão: 7h): sai sozinho. O agendamento do GitHub atrasa horas, por isso o robô "Despertador dos posts" (`.github/workflows/despertador.yml` + `_fonte-layout/proximo-post.js`) começa a esperar na véspera e chama o "Publicar site" na hora. O post só sai se já tiver sido enviado ao GitHub (commit + push) antes.
 - `status: "rascunho"`: fica guardado, fora do site.
 
 ## 5. Atualização de preços (sob demanda)
