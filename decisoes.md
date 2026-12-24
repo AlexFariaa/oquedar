@@ -590,7 +590,8 @@ Decisões da A.G.: fotos da Amazon podem ter o fundo retirado; preços atualizad
 
 ## Post "Presente para ficante" (agendado para 04/01/2027, 7h)
 - 30 ideias aprovadas pela A.G.: ela pediu itens românticos (sem jogos de tabuleiro), podendo repetir os do post de 1 mês de namoro, com os livros e os LEGO misturados do meio para o fim. Texto escrito pelo Claude, capa Magnific escolhida por ela.
-- Mercado Livre em 16 dos 30 (`pesquisa-ficante-ml.js`, links meli.la pelo gerador em lote) e Shopee em 9 dos 30 (`pesquisa-ficante-shopee.js`, links pelo "Link personalizado"), todos conferidos até o produto. Motivos de cada ausente anotados nos arquivos.
+- Mercado Livre em 15 dos 30 (`pesquisa-ficante-ml.js`, links meli.la pelo gerador em lote) e Shopee em 10 dos 30 (`pesquisa-ficante-shopee.js`, links pelo "Link personalizado"), todos conferidos até o produto. Motivos de cada ausente anotados nos arquivos.
+- 24/12/2026: a A.G. aprovou três trocas: cesta Cacau Show por caixa de corações Chocolataria Gramado, almofada de pipoca por tábua de frios Lumai e Puxa Conversa Casal por Novo Puxa Conversa.
 - Conferido numa cópia do site com a data de 04/01: 30 links da Amazon, 16 meli.la e 9 s.shopee, sem imagem ou link interno quebrado. Fora do ar até a data.
 - Pendente depois de 04/01: link de volta no post de 1 mês de namoro (antes disso ficaria quebrado).
 

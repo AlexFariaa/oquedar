@@ -14,12 +14,12 @@ B081SNX9YG|album-our-adventure-book|Álbum Our Adventure Book|Memórias,Românti
 B0BB83RVFH|wolff-kit-fondue-para-dois|Kit fondue para duas pessoas|Jantar a dois,Inverno|Já vira programa;Não ocupa espaço|Só serve porções pequenas|Aparelho de fondue Wolff vermelho para duas pessoas
 B0GL4H337K|colar-e-brincos-ponto-de-luz|Colar e brincos ponto de luz|Joia,Delicado|Combina com tudo;Vem na caixinha|Veja antes se a pessoa usa acessórios|Colar e brincos ponto de luz com caixinha, presente romântico para ficante
 B0DSXYB3PD|projetor-astronauta-de-galaxia|Projetor astronauta de galáxia|Quarto,Diversão|Transforma o quarto;Rende foto|Só faz efeito no escuro|Projetor astronauta que cria céu de galáxia no quarto
-B0B7BP9GQD|cesta-de-chocolates-cacau-show|Cesta de chocolates Cacau Show|Doce,Pronto para dar|Já chega montada;Agrada fácil|Os itens podem variar|Cesta de chocolates Cacau Show com trufas
+B0GH4Y1745|caixa-coracoes-de-chocolate-gramado|Caixa de corações de chocolate Gramado|Doce,Romântico|Já vem com laço;Romântica e leve|É pequena, acaba rápido|Caixa com corações de chocolate e laço vermelho, da Chocolataria Gramado
 B07HMGFT2M|varal-de-fotos-com-luzinhas|Varal de fotos com luzinhas|Memórias,Em conta|Deixa o quarto aconchegante;Muito pessoal|As fotos são por sua conta|Varal de fotos com luzes de LED e prendedores
 B0FPNTYB2L|jbl-go-essential-2-azul|Caixa de som JBL Go Essential 2|Música,Dia a dia|Vai para todo lugar;Usa quase todo dia|É pequena para festa grande|Caixa de som portátil JBL Go Essential 2 azul
 B0FNRXHL41|lego-girassois-40524|LEGO Girassóis|LEGO,Flores|Dá para montar a dois;Não murcha|O vaso não vem junto|LEGO Girassóis 40524 montado ao lado da caixa, presente criativo para ficante
-B099ZGFV8C|almofada-porta-pipoca-para-dois|Almofada porta-pipoca para dois|Filme,Divertido|Deixa a sessão pronta;Bem-humorada|A frase fala em par da vida|Almofada porta-pipoca de casal com balde e dois copos
-8582302061|puxa-conversa-casal|Puxa conversa: casal|Se conhecer,Em conta|Rende boas conversas;Cabe na bolsa|Algumas cartas falam de intimidade|Caixa de cartas Puxa conversa casal, da editora Matrix
+B0FDHS48C5|lumai-tabua-de-frios-para-dividir|Tábua de frios Lumai para dividir|Jantar a dois,Receber em casa|Vira programa para dois;Vem com acessórios|Precisa de espaço para guardar|Tábua de frios Lumai em bambu com queijos, frutas e talheres
+8563536753|novo-puxa-conversa|Novo puxa conversa|Se conhecer,Em conta|Rende boas conversas;Serve para qualquer fase|Precisa de gente a fim de conversar|Caixa de cartas Novo puxa conversa, com perguntas para trocar ideias
 B08WLKJ48S|wolff-xicaras-com-pires-de-coracao|Xícaras de café com pires de coração|Café,Delicado|Detalhe romântico;Lindas na mesa|São de cafezinho, não de caneca cheia|Xícaras de café Wolff Pearl com pires em formato de coração
 B0CGY3FHDR|lego-creator-camera-retro-31147|LEGO Câmera Retrô 3 em 1|LEGO,Criativo|Vira outros modelos;Linda na estante|Não tira foto de verdade|LEGO Creator Câmera Retrô 31147 com rolo de filme
 B0BSHCYV49|kit-caipirinha-com-coqueteleira|Kit caipirinha com coqueteleira|Drinks,Receber em casa|Diversão garantida;Bonito no bar|As bebidas não vêm junto|Kit caipirinha com coqueteleira, socador e dosador em inox
@@ -89,19 +89,19 @@ O tempo de vocês juntos ajuda muito na escolha.
 
 Vá de lembrancinha leve, que agrada e não cobra nada:
 
-${lista('B0DYL3JXQY B0C3JJ3678 B0FQPDT9WV B0B7BP9GQD B0DSXYB3PD')}
+${lista('B0DYL3JXQY B0C3JJ3678 B0FQPDT9WV B0GH4Y1745 B0DSXYB3PD')}
 
 ### Vocês se veem toda semana
 
 Já dá para dar algo que vire hábito dos dois:
 
-${lista('B0BB83RVFH B0C67W6L63 B0FNRXHL41 B0CHLBTPG7 B0BSHCYV49')}
+${lista('B0BB83RVFH B0C67W6L63 B0FNRXHL41 B0FDHS48C5 B0BSHCYV49')}
 
 ### Está quase virando namoro
 
 Pode caprichar no romance, que a pessoa vai entender:
 
-${lista('B0DGMBN1XK B081SNX9YG 8550704253 B0GL4H337K B099ZGFV8C')}
+${lista('B0DGMBN1XK B081SNX9YG 8550704253 B0GL4H337K B0CGZ8V9CQ')}
 
 ### A pessoa é mais prática do que romântica
 

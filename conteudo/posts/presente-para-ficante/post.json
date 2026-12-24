@@ -310,29 +310,34 @@
       }
     },
     {
-      "nome": "Cesta de chocolates Cacau Show",
-      "img": "imagens/posts/presente-para-ficante/cesta-de-chocolates-cacau-show.webp",
-      "alt": "Cesta de chocolates Cacau Show com trufas",
+      "nome": "Caixa de corações de chocolate Gramado",
+      "img": "imagens/posts/presente-para-ficante/caixa-coracoes-de-chocolate-gramado.webp",
+      "alt": "Caixa com corações de chocolate e laço vermelho, da Chocolataria Gramado",
       "cheia": false,
       "cor": "lavanda",
       "perfil": [
         "Doce",
-        "Pronto para dar"
+        "Romântico"
       ],
       "pros": [
-        "Já chega montada",
-        "Agrada fácil"
+        "Já vem com laço",
+        "Romântica e leve"
       ],
       "contras": [
-        "Os itens podem variar"
+        "É pequena, acaba rápido"
       ],
       "lojas": {
         "amazon": {
-          "url": "https://www.amazon.com.br/dp/B0B7BP9GQD?tag=oquedar09-20",
-          "preco": 154.9,
+          "url": "https://www.amazon.com.br/dp/B0GH4Y1745?tag=oquedar09-20",
+          "preco": 27.23,
           "verificado": "2026-12-24",
-          "nota": 4.4,
-          "avaliacoes": 74
+          "nota": 4.6,
+          "avaliacoes": 110
+        },
+        "shopee": {
+          "url": "https://s.shopee.com.br/9ARELcXfLE",
+          "preco": 34.6,
+          "verificado": "2026-12-24"
         }
       }
     },
@@ -433,46 +438,41 @@
       }
     },
     {
-      "nome": "Almofada porta-pipoca para dois",
-      "img": "imagens/posts/presente-para-ficante/almofada-porta-pipoca-para-dois.webp",
-      "alt": "Almofada porta-pipoca de casal com balde e dois copos",
+      "nome": "Tábua de frios Lumai para dividir",
+      "img": "imagens/posts/presente-para-ficante/lumai-tabua-de-frios-para-dividir.webp",
+      "alt": "Tábua de frios Lumai em bambu com queijos, frutas e talheres",
       "cheia": false,
       "cor": "pessego",
       "perfil": [
-        "Filme",
-        "Divertido"
+        "Jantar a dois",
+        "Receber em casa"
       ],
       "pros": [
-        "Deixa a sessão pronta",
-        "Bem-humorada"
+        "Vira programa para dois",
+        "Vem com acessórios"
       ],
       "contras": [
-        "A frase fala em par da vida"
+        "Precisa de espaço para guardar"
       ],
       "lojas": {
         "amazon": {
-          "url": "https://www.amazon.com.br/dp/B099ZGFV8C?tag=oquedar09-20",
-          "preco": 66.4,
+          "url": "https://www.amazon.com.br/dp/B0FDHS48C5?tag=oquedar09-20",
+          "preco": 144.3,
           "verificado": "2026-12-24",
-          "nota": 4.7,
-          "avaliacoes": 193
-        },
-        "ml": {
-          "url": "https://meli.la/1VGAGZy",
-          "preco": 69.9,
-          "verificado": "2026-12-24"
+          "nota": 4.9,
+          "avaliacoes": 164
         },
         "shopee": {
-          "url": "https://s.shopee.com.br/60UCR2n8PF",
-          "preco": 62.91,
+          "url": "https://s.shopee.com.br/2VtwdvyZ0E",
+          "preco": 149,
           "verificado": "2026-12-24"
         }
       }
     },
     {
-      "nome": "Puxa conversa: casal",
-      "img": "imagens/posts/presente-para-ficante/puxa-conversa-casal.webp",
-      "alt": "Caixa de cartas Puxa conversa casal, da editora Matrix",
+      "nome": "Novo puxa conversa",
+      "img": "imagens/posts/presente-para-ficante/novo-puxa-conversa.webp",
+      "alt": "Caixa de cartas Novo puxa conversa, com perguntas para trocar ideias",
       "cheia": false,
       "cor": "rosa",
       "perfil": [
@@ -481,22 +481,22 @@
       ],
       "pros": [
         "Rende boas conversas",
-        "Cabe na bolsa"
+        "Serve para qualquer fase"
       ],
       "contras": [
-        "Algumas cartas falam de intimidade"
+        "Precisa de gente a fim de conversar"
       ],
       "lojas": {
         "amazon": {
-          "url": "https://www.amazon.com.br/dp/8582302061?tag=oquedar09-20",
-          "preco": 33.29,
+          "url": "https://www.amazon.com.br/dp/8563536753?tag=oquedar09-20",
+          "preco": 32.79,
           "verificado": "2026-12-24",
-          "nota": 4.8,
-          "avaliacoes": 974
+          "nota": 4.7,
+          "avaliacoes": 1112
         },
         "ml": {
-          "url": "https://meli.la/26v5vma",
-          "preco": 33.54,
+          "url": "https://meli.la/1R1X9wQ",
+          "preco": 33.04,
           "verificado": "2026-12-24"
         }
       }

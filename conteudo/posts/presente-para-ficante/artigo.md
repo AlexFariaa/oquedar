@@ -94,15 +94,15 @@ Funciona muito bem para quem gosta de deitar e ficar conversando sobre a vida, s
 
 Para quem quer surpreender sem gastar muito, é uma boa ideia de presente para ficante. E o astronauta ainda fica simpático na estante durante o dia. Sugestão para o cartão: "vi estrelas e lembrei de você". É brega, e é por isso que funciona.
 
-### 8. Cesta de chocolates Cacau Show
+### 8. Caixa de corações de chocolate Gramado
 
-Chocolate é o presente de quem ainda está descobrindo os gostos do outro. Quase ninguém reclama, e muita gente divide.
+Seis corações de chocolate em uma caixinha com laço vermelho. É romântico? É. Assusta? Nem um pouco, porque some em uma sentada no sofá.
 
-A cesta já chega montada, com sabores variados, e isso salva quem deixou para a última hora ou não leva jeito com laço.
+A caixa já chega bonita, então dispensa embrulho e salva quem não leva jeito com fita.
 
-Vale para o dia em que a pessoa passou em uma prova, teve uma semana difícil ou simplesmente apareceu na sua cabeça mais do que o normal.
+É aquele presente para o dia em que a pessoa passou em uma prova, teve uma semana difícil ou simplesmente apareceu na sua cabeça mais do que o normal.
 
-Repare em qual bombom acaba primeiro. No próximo encontro, chegue só com ele no bolso. Lembrar desse detalhe vale mais do que a cesta inteira.
+Como a caixinha é pequena, ela vai bem sozinha em um primeiro mimo ou junto com uma vela ou um livro da lista. Só não conte quantos corações você comeu antes de entregar.
 
 ### 9. Varal de fotos com luzinhas
 
@@ -138,25 +138,25 @@ Depois de prontos, eles vão para um vasinho e ficam lá, sem murchar, lembrando
 
 Entre os presentes para ficante, é um dos meus preferidos, porque é romântico sem dizer nada em voz alta. Leve o vaso junto. A pessoa quase nunca tem um do tamanho certo.
 
-### 12. Almofada porta-pipoca para dois
+### 12. Tábua de frios Lumai para dividir
 
-Quem escolhe o filme? Quem segura a pipoca? Quem derruba o refrigerante? Com esta almofada, pelo menos duas dessas brigas acabam.
+Queijo, uva, uma geleia e alguém que faz você perder a hora. Tem encontro melhor do que esse?
 
-Ela fica no meio dos dois, com o balde e os copos encaixados, e o resto da noite é só apertar o play.
+A tábua junta tudo no mesmo lugar, com potinhos e talheres próprios, e deixa qualquer compra simples com cara de noite especial.
 
-Tem uma frase estampada que fala em par da vida e da pipoca, então vale para quem já brinca com essa ideia. Se vocês se viram duas vezes, talvez seja melhor esperar um pouco.
+Combina com quem prefere ficar em casa a enfrentar fila de restaurante. Vocês montam juntos, beliscam sem pressa e a conversa vai longe.
 
-Para o ficante que virou companhia fixa de sexta-feira, é um acerto. Já chegue com o milho e o filme escolhido.
+Para o ficante que virou companhia fixa de sexta-feira, é um acerto. Já chegue com o queijo preferido dele ou dela, que esse detalhe vale metade do presente.
 
-### 13. Puxa conversa: casal
+### 13. Novo puxa conversa
 
 Tem uma hora em que as perguntas de sempre acabam. Você já sabe a profissão, o signo e o nome do cachorro. E agora?
 
-Agora vocês tiram uma carta. Cada uma traz uma pergunta sobre relacionamento, daquelas que ninguém faz do nada em uma mesa de bar.
+Agora vocês tiram uma carta. Cada uma traz uma pergunta para trocar ideias, daquelas que ninguém faz do nada em uma mesa de bar.
 
-Um aviso de amiga: algumas cartas falam de amor e outras de intimidade, então combina mais com quem já tem liberdade para esses assuntos.
+Os assuntos são variados, então funciona até com quem você viu poucas vezes. Ninguém fica sem graça e o silêncio não tem vez.
 
-É um jeito gostoso de conhecer melhor quem está do seu lado. Deixe a caixinha na mesa, abra um vinho e combinem uma regra: os dois respondem, ninguém pula.
+É um jeito gostoso de conhecer melhor quem está do seu lado. Leve a caixinha para o café, para a viagem ou para o sofá e combinem uma regra: os dois respondem, ninguém pula.
 
 ### 14. Xícaras de café com pires de coração
 
@@ -343,7 +343,7 @@ Vá de lembrancinha leve, que agrada e não cobra nada:
 - Kit 2 velas aromáticas lavanda e baunilha
 - Hygge Game: cartas de conversa
 - Porta-copos de disco de vinil
-- Cesta de chocolates Cacau Show
+- Caixa de corações de chocolate Gramado
 - Projetor astronauta de galáxia
 
 ### Vocês se veem toda semana
@@ -353,7 +353,7 @@ Já dá para dar algo que vire hábito dos dois:
 - Kit fondue para duas pessoas
 - Par de taças de vinho Wolff
 - LEGO Girassóis
-- Pôster de raspar 100 filmes
+- Tábua de frios Lumai para dividir
 - Kit caipirinha com coqueteleira
 
 ### Está quase virando namoro
@@ -364,7 +364,7 @@ Pode caprichar no romance, que a pessoa vai entender:
 - Álbum Our Adventure Book
 - Livro Escrevi um livro sobre nós
 - Colar e brincos ponto de luz
-- Almofada porta-pipoca para dois
+- Arranjo de rosas preservadas na cúpula
 
 ### A pessoa é mais prática do que romântica
 
