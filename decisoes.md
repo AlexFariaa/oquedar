@@ -587,3 +587,9 @@ Decisões da A.G.: fotos da Amazon podem ter o fundo retirado; preços atualizad
 - Aplicado em `lojas.ml` e `lojas.shopee` do `post.json` e o fato "Preços da Amazon" virou "3 lojas comparadas". Atenção: rodar `monta-batizado.js` de novo regrava o `post.json` sem essas duas lojas.
 - Conferido numa cópia do site com `CI=1 OQD_AGORA=2026-12-25T10:05:00Z`: 39 links da Amazon, 17 meli.la e 19 s.shopee na página, capa e 39 fotos presentes, links internos sem quebra.
 - Para copiar o site para teste, clonar com `core.autocrlf=false` (com CRLF o `base.js` não lê o `basquete.txt`).
+
+## Post "Presente para ficante" (agendado para 04/01/2027, 7h)
+- 30 ideias aprovadas pela A.G.: ela pediu itens românticos (sem jogos de tabuleiro), podendo repetir os do post de 1 mês de namoro, com os livros e os LEGO misturados do meio para o fim. Texto escrito pelo Claude, capa Magnific escolhida por ela.
+- Mercado Livre em 16 dos 30 (`pesquisa-ficante-ml.js`, links meli.la pelo gerador em lote) e Shopee em 9 dos 30 (`pesquisa-ficante-shopee.js`, links pelo "Link personalizado"), todos conferidos até o produto. Motivos de cada ausente anotados nos arquivos.
+- Conferido numa cópia do site com a data de 04/01: 30 links da Amazon, 16 meli.la e 9 s.shopee, sem imagem ou link interno quebrado. Fora do ar até a data.
+- Pendente depois de 04/01: link de volta no post de 1 mês de namoro (antes disso ficaria quebrado).

@@ -1,0 +1,1024 @@
+{
+  "slug": "presente-para-ficante",
+  "status": "agendado",
+  "data": "2027-01-04",
+  "publicar": "2027-01-04T07:00:00-03:00",
+  "titulo": "Presente para ficante: 30 ideias românticas sem exagero",
+  "titleTagCompleto": "Presente para ficante: 30 ideias românticas sem exagero",
+  "desc": "Presente para ficante sem clima de compromisso: flores que não murcham, jantar a dois, livros e mimos para homem e mulher, a partir de R$ 25.",
+  "palavraChave": "presente para ficante",
+  "categorias": [
+    "namoro",
+    "relacionamento"
+  ],
+  "cat": "Namoro · Relacionamento",
+  "trilha": "namoro",
+  "trilhaAtual": "Ficante",
+  "cor": "rosa",
+  "pre": "ficante-",
+  "capa": {
+    "src": "imagens/capa-presente-para-ficante.webp",
+    "alt": "Casal sorrindo com uma flor, ideias de presente para ficante",
+    "largura": 1400,
+    "altura": 933,
+    "credito": "Magnific"
+  },
+  "cartao": {
+    "src": "imagens/capa-presente-para-ficante.webp",
+    "alt": "Casal sorrindo com uma flor, ideias de presente para ficante",
+    "largura": 1400,
+    "altura": 933,
+    "credito": "Magnific"
+  },
+  "fatos": [
+    [
+      "30 ideias",
+      "de presente para ficante, para homem e para mulher"
+    ],
+    [
+      "4 momentos",
+      "de quem acabou de se conhecer a quem está quase namorando"
+    ],
+    [
+      "3 lojas comparadas",
+      "Amazon, Mercado Livre e Shopee"
+    ]
+  ],
+  "pouco": [
+    [
+      0,
+      "Melhor no geral",
+      "Romântica, bonita e não murcha."
+    ],
+    [
+      8,
+      "Melhor custo",
+      "Carinho de sobra gastando pouco."
+    ],
+    [
+      20,
+      "Para se conhecer melhor",
+      "As cartas começam a conversa por vocês."
+    ]
+  ],
+  "posNemTodo": null,
+  "marcas": [
+    "achar esse meio do caminho",
+    "coisas que mostram atenção"
+  ],
+  "links": [
+    [
+      "presente para 1 mês de namoro",
+      "presente-1-mes-de-namoro.html"
+    ],
+    [
+      "presente para o Dia dos Namorados",
+      "presente-dia-dos-namorados.html"
+    ],
+    [
+      "presente barato",
+      "presente-barato.html"
+    ],
+    [
+      "presente para quem gosta de ler",
+      "presente-para-quem-gosta-de-ler.html"
+    ]
+  ],
+  "produtos": [
+    {
+      "nome": "Rosa eterna na cúpula com luz",
+      "img": "imagens/posts/presente-para-ficante/rosa-eterna-na-cupula-com-luz.webp",
+      "alt": "Rosa vermelha eterna em cúpula com luzes, presente para ficante",
+      "cheia": false,
+      "cor": "rosa",
+      "perfil": [
+        "Romântico",
+        "Decoração"
+      ],
+      "pros": [
+        "Não murcha",
+        "Luz delicada à noite"
+      ],
+      "contras": [
+        "É peça de enfeite"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0DGMBN1XK?tag=oquedar09-20",
+          "preco": 131.73,
+          "verificado": "2026-12-24",
+          "nota": 4.8,
+          "avaliacoes": 71
+        }
+      }
+    },
+    {
+      "nome": "Par de taças de vinho Wolff",
+      "img": "imagens/posts/presente-para-ficante/wolff-par-de-tacas-de-vinho.webp",
+      "alt": "Par de taças de vinho Wolff Intensio",
+      "cheia": false,
+      "cor": "lavanda",
+      "perfil": [
+        "Jantar a dois",
+        "Casa"
+      ],
+      "pros": [
+        "Já vem com convite",
+        "Elegante"
+      ],
+      "contras": [
+        "Pede cuidado na hora de lavar"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0C67W6L63?tag=oquedar09-20",
+          "preco": 129,
+          "verificado": "2026-12-24",
+          "nota": 4.5,
+          "avaliacoes": 118
+        },
+        "ml": {
+          "url": "https://meli.la/22pmE3X",
+          "preco": 127,
+          "verificado": "2026-12-24"
+        },
+        "shopee": {
+          "url": "https://s.shopee.com.br/5LEVdopfl3",
+          "preco": 169.07,
+          "verificado": "2026-12-24"
+        }
+      }
+    },
+    {
+      "nome": "Kit 2 velas aromáticas lavanda e baunilha",
+      "img": "imagens/posts/presente-para-ficante/kit-2-velas-aromaticas-lavanda-e-baunilha.webp",
+      "alt": "Kit com duas velas aromáticas de lavanda e baunilha",
+      "cheia": false,
+      "cor": "pessego",
+      "perfil": [
+        "Aconchego",
+        "Mimo"
+      ],
+      "pros": [
+        "Cria clima",
+        "Fácil de agradar"
+      ],
+      "contras": [
+        "Nem todo mundo gosta de cheiro no ambiente"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0DYL3JXQY?tag=oquedar09-20",
+          "preco": 58.8,
+          "verificado": "2026-12-24",
+          "nota": 4.7,
+          "avaliacoes": 110
+        },
+        "ml": {
+          "url": "https://meli.la/1EuaKgt",
+          "preco": 59.9,
+          "verificado": "2026-12-24"
+        }
+      }
+    },
+    {
+      "nome": "Álbum Our Adventure Book",
+      "img": "imagens/posts/presente-para-ficante/album-our-adventure-book.webp",
+      "alt": "Álbum de fotos Our Adventure Book com capa em relevo",
+      "cheia": false,
+      "cor": "rosa",
+      "perfil": [
+        "Memórias",
+        "Romântico"
+      ],
+      "pros": [
+        "Guarda ingressos e fotos",
+        "Fica mais especial com o tempo"
+      ],
+      "contras": [
+        "Pede fotos impressas"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B081SNX9YG?tag=oquedar09-20",
+          "preco": 105.17,
+          "verificado": "2026-12-24",
+          "nota": 4.6,
+          "avaliacoes": 9128
+        }
+      }
+    },
+    {
+      "nome": "Kit fondue para duas pessoas",
+      "img": "imagens/posts/presente-para-ficante/wolff-kit-fondue-para-dois.webp",
+      "alt": "Aparelho de fondue Wolff vermelho para duas pessoas",
+      "cheia": false,
+      "cor": "lavanda",
+      "perfil": [
+        "Jantar a dois",
+        "Inverno"
+      ],
+      "pros": [
+        "Já vira programa",
+        "Não ocupa espaço"
+      ],
+      "contras": [
+        "Só serve porções pequenas"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0BB83RVFH?tag=oquedar09-20",
+          "preco": 66.49,
+          "verificado": "2026-12-24",
+          "nota": 4.5,
+          "avaliacoes": 49
+        },
+        "ml": {
+          "url": "https://meli.la/2Y4z3mi",
+          "preco": 58,
+          "verificado": "2026-12-24"
+        },
+        "shopee": {
+          "url": "https://s.shopee.com.br/5qAmEjnlkA",
+          "preco": 59,
+          "verificado": "2026-12-24"
+        }
+      }
+    },
+    {
+      "nome": "Colar e brincos ponto de luz",
+      "img": "imagens/posts/presente-para-ficante/colar-e-brincos-ponto-de-luz.webp",
+      "alt": "Colar e brincos ponto de luz com caixinha, presente romântico para ficante",
+      "cheia": false,
+      "cor": "pessego",
+      "perfil": [
+        "Joia",
+        "Delicado"
+      ],
+      "pros": [
+        "Combina com tudo",
+        "Vem na caixinha"
+      ],
+      "contras": [
+        "Veja antes se a pessoa usa acessórios"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0GL4H337K?tag=oquedar09-20",
+          "preco": 80.75,
+          "verificado": "2026-12-24",
+          "nota": 5,
+          "avaliacoes": 32
+        },
+        "ml": {
+          "url": "https://meli.la/2Lzb94r",
+          "preco": 79.69,
+          "verificado": "2026-12-24"
+        }
+      }
+    },
+    {
+      "nome": "Projetor astronauta de galáxia",
+      "img": "imagens/posts/presente-para-ficante/projetor-astronauta-de-galaxia.webp",
+      "alt": "Projetor astronauta que cria céu de galáxia no quarto",
+      "cheia": false,
+      "cor": "rosa",
+      "perfil": [
+        "Quarto",
+        "Diversão"
+      ],
+      "pros": [
+        "Transforma o quarto",
+        "Rende foto"
+      ],
+      "contras": [
+        "Só faz efeito no escuro"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0DSXYB3PD?tag=oquedar09-20",
+          "preco": 45.5,
+          "verificado": "2026-12-24",
+          "nota": 4.6,
+          "avaliacoes": 396
+        },
+        "ml": {
+          "url": "https://meli.la/2jchKxU",
+          "preco": 43.68,
+          "verificado": "2026-12-24"
+        }
+      }
+    },
+    {
+      "nome": "Cesta de chocolates Cacau Show",
+      "img": "imagens/posts/presente-para-ficante/cesta-de-chocolates-cacau-show.webp",
+      "alt": "Cesta de chocolates Cacau Show com trufas",
+      "cheia": false,
+      "cor": "lavanda",
+      "perfil": [
+        "Doce",
+        "Pronto para dar"
+      ],
+      "pros": [
+        "Já chega montada",
+        "Agrada fácil"
+      ],
+      "contras": [
+        "Os itens podem variar"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0B7BP9GQD?tag=oquedar09-20",
+          "preco": 154.9,
+          "verificado": "2026-12-24",
+          "nota": 4.4,
+          "avaliacoes": 74
+        }
+      }
+    },
+    {
+      "nome": "Varal de fotos com luzinhas",
+      "img": "imagens/posts/presente-para-ficante/varal-de-fotos-com-luzinhas.webp",
+      "alt": "Varal de fotos com luzes de LED e prendedores",
+      "cheia": false,
+      "cor": "pessego",
+      "perfil": [
+        "Memórias",
+        "Em conta"
+      ],
+      "pros": [
+        "Deixa o quarto aconchegante",
+        "Muito pessoal"
+      ],
+      "contras": [
+        "As fotos são por sua conta"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B07HMGFT2M?tag=oquedar09-20",
+          "preco": 39.6,
+          "verificado": "2026-12-24",
+          "nota": 4.6,
+          "avaliacoes": 363
+        }
+      }
+    },
+    {
+      "nome": "Caixa de som JBL Go Essential 2",
+      "img": "imagens/posts/presente-para-ficante/jbl-go-essential-2-azul.webp",
+      "alt": "Caixa de som portátil JBL Go Essential 2 azul",
+      "cheia": false,
+      "cor": "rosa",
+      "perfil": [
+        "Música",
+        "Dia a dia"
+      ],
+      "pros": [
+        "Vai para todo lugar",
+        "Usa quase todo dia"
+      ],
+      "contras": [
+        "É pequena para festa grande"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0FPNTYB2L?tag=oquedar09-20",
+          "preco": 164.25,
+          "verificado": "2026-12-24",
+          "nota": 4.8,
+          "avaliacoes": 1071
+        },
+        "shopee": {
+          "url": "https://s.shopee.com.br/5frM2QoP59",
+          "preco": 222.11,
+          "verificado": "2026-12-24"
+        }
+      }
+    },
+    {
+      "nome": "LEGO Girassóis",
+      "img": "imagens/posts/presente-para-ficante/lego-girassois-40524.webp",
+      "alt": "LEGO Girassóis 40524 montado ao lado da caixa, presente criativo para ficante",
+      "cheia": false,
+      "cor": "lavanda",
+      "perfil": [
+        "LEGO",
+        "Flores"
+      ],
+      "pros": [
+        "Dá para montar a dois",
+        "Não murcha"
+      ],
+      "contras": [
+        "O vaso não vem junto"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0FNRXHL41?tag=oquedar09-20",
+          "preco": 98.69,
+          "verificado": "2026-12-24",
+          "nota": 4.9,
+          "avaliacoes": 442
+        },
+        "ml": {
+          "url": "https://meli.la/2EfbmvR",
+          "preco": 98.69,
+          "verificado": "2026-12-24"
+        },
+        "shopee": {
+          "url": "https://s.shopee.com.br/6AncdLmV4G",
+          "preco": 99.99,
+          "verificado": "2026-12-24"
+        }
+      }
+    },
+    {
+      "nome": "Almofada porta-pipoca para dois",
+      "img": "imagens/posts/presente-para-ficante/almofada-porta-pipoca-para-dois.webp",
+      "alt": "Almofada porta-pipoca de casal com balde e dois copos",
+      "cheia": false,
+      "cor": "pessego",
+      "perfil": [
+        "Filme",
+        "Divertido"
+      ],
+      "pros": [
+        "Deixa a sessão pronta",
+        "Bem-humorada"
+      ],
+      "contras": [
+        "A frase fala em par da vida"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B099ZGFV8C?tag=oquedar09-20",
+          "preco": 66.4,
+          "verificado": "2026-12-24",
+          "nota": 4.7,
+          "avaliacoes": 193
+        },
+        "ml": {
+          "url": "https://meli.la/1VGAGZy",
+          "preco": 69.9,
+          "verificado": "2026-12-24"
+        },
+        "shopee": {
+          "url": "https://s.shopee.com.br/60UCR2n8PF",
+          "preco": 62.91,
+          "verificado": "2026-12-24"
+        }
+      }
+    },
+    {
+      "nome": "Puxa conversa: casal",
+      "img": "imagens/posts/presente-para-ficante/puxa-conversa-casal.webp",
+      "alt": "Caixa de cartas Puxa conversa casal, da editora Matrix",
+      "cheia": false,
+      "cor": "rosa",
+      "perfil": [
+        "Se conhecer",
+        "Em conta"
+      ],
+      "pros": [
+        "Rende boas conversas",
+        "Cabe na bolsa"
+      ],
+      "contras": [
+        "Algumas cartas falam de intimidade"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/8582302061?tag=oquedar09-20",
+          "preco": 33.29,
+          "verificado": "2026-12-24",
+          "nota": 4.8,
+          "avaliacoes": 974
+        },
+        "ml": {
+          "url": "https://meli.la/26v5vma",
+          "preco": 33.54,
+          "verificado": "2026-12-24"
+        }
+      }
+    },
+    {
+      "nome": "Xícaras de café com pires de coração",
+      "img": "imagens/posts/presente-para-ficante/wolff-xicaras-com-pires-de-coracao.webp",
+      "alt": "Xícaras de café Wolff Pearl com pires em formato de coração",
+      "cheia": false,
+      "cor": "lavanda",
+      "perfil": [
+        "Café",
+        "Delicado"
+      ],
+      "pros": [
+        "Detalhe romântico",
+        "Lindas na mesa"
+      ],
+      "contras": [
+        "São de cafezinho, não de caneca cheia"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B08WLKJ48S?tag=oquedar09-20",
+          "preco": 44.72,
+          "verificado": "2026-12-24",
+          "nota": 4.8,
+          "avaliacoes": 1654
+        },
+        "shopee": {
+          "url": "https://s.shopee.com.br/50bfFDzkVr",
+          "preco": 52.99,
+          "verificado": "2026-12-24"
+        }
+      }
+    },
+    {
+      "nome": "LEGO Câmera Retrô 3 em 1",
+      "img": "imagens/posts/presente-para-ficante/lego-creator-camera-retro-31147.webp",
+      "alt": "LEGO Creator Câmera Retrô 31147 com rolo de filme",
+      "cheia": false,
+      "cor": "pessego",
+      "perfil": [
+        "LEGO",
+        "Criativo"
+      ],
+      "pros": [
+        "Vira outros modelos",
+        "Linda na estante"
+      ],
+      "contras": [
+        "Não tira foto de verdade"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0CGY3FHDR?tag=oquedar09-20",
+          "preco": 113.69,
+          "verificado": "2026-12-24",
+          "nota": 4.9,
+          "avaliacoes": 5214
+        }
+      }
+    },
+    {
+      "nome": "Kit caipirinha com coqueteleira",
+      "img": "imagens/posts/presente-para-ficante/kit-caipirinha-com-coqueteleira.webp",
+      "alt": "Kit caipirinha com coqueteleira, socador e dosador em inox",
+      "cheia": false,
+      "cor": "rosa",
+      "perfil": [
+        "Drinks",
+        "Receber em casa"
+      ],
+      "pros": [
+        "Diversão garantida",
+        "Bonito no bar"
+      ],
+      "contras": [
+        "As bebidas não vêm junto"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0BSHCYV49?tag=oquedar09-20",
+          "preco": 61.65,
+          "verificado": "2026-12-24",
+          "nota": 4.8,
+          "avaliacoes": 954
+        },
+        "ml": {
+          "url": "https://meli.la/2BKx9EY",
+          "preco": 62.19,
+          "verificado": "2026-12-24"
+        }
+      }
+    },
+    {
+      "nome": "Livro Escrevi um livro sobre nós",
+      "img": "imagens/posts/presente-para-ficante/livro-escrevi-um-livro-sobre-nos.webp",
+      "alt": "Capa do livro para preencher Escrevi um livro sobre nós",
+      "cheia": false,
+      "cor": "lavanda",
+      "perfil": [
+        "Livro",
+        "Personalizado"
+      ],
+      "pros": [
+        "Muito pessoal",
+        "Você completa as páginas"
+      ],
+      "contras": [
+        "Pede tempo para preencher"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/8550704253?tag=oquedar09-20",
+          "preco": 35.53,
+          "verificado": "2026-12-24",
+          "nota": 4.8,
+          "avaliacoes": 415
+        },
+        "ml": {
+          "url": "https://meli.la/1MkpRX5",
+          "preco": 32.41,
+          "verificado": "2026-12-24"
+        }
+      }
+    },
+    {
+      "nome": "Luminária cogumelo na bola de cristal",
+      "img": "imagens/posts/presente-para-ficante/luminaria-cogumelo-bola-de-cristal.webp",
+      "alt": "Luminária de cogumelos em bola de cristal com luz azul",
+      "cheia": false,
+      "cor": "pessego",
+      "perfil": [
+        "Quarto",
+        "Diferente"
+      ],
+      "pros": [
+        "Muda de cor",
+        "Ninguém dá igual"
+      ],
+      "contras": [
+        "Luz mais decorativa do que de leitura"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0D57WJN47?tag=oquedar09-20",
+          "preco": 174.92,
+          "verificado": "2026-12-24",
+          "nota": 4.7,
+          "avaliacoes": 211
+        }
+      }
+    },
+    {
+      "nome": "LEGO Rosas",
+      "img": "imagens/posts/presente-para-ficante/lego-rosas-40460.webp",
+      "alt": "LEGO Rosas 40460 com duas rosas vermelhas montadas",
+      "cheia": false,
+      "cor": "rosa",
+      "perfil": [
+        "LEGO",
+        "Romântico"
+      ],
+      "pros": [
+        "Uma para cada um",
+        "Romântico sem peso"
+      ],
+      "contras": [
+        "O vaso não vem junto"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0FNRYHWF4?tag=oquedar09-20",
+          "preco": 108.3,
+          "verificado": "2026-12-24",
+          "nota": 4.8,
+          "avaliacoes": 344
+        },
+        "ml": {
+          "url": "https://meli.la/2pWJJkc",
+          "preco": 104.49,
+          "verificado": "2026-12-24"
+        }
+      }
+    },
+    {
+      "nome": "Arranjo de rosas preservadas na cúpula",
+      "img": "imagens/posts/presente-para-ficante/rosas-preservadas-na-cupula.webp",
+      "alt": "Arranjo de rosas preservadas em cúpula de vidro com luz",
+      "cheia": false,
+      "cor": "lavanda",
+      "perfil": [
+        "Flores",
+        "Data especial"
+      ],
+      "pros": [
+        "Tem presença",
+        "Não pede cuidado"
+      ],
+      "contras": [
+        "Preço mais alto que o de um buquê"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0CGZ8V9CQ?tag=oquedar09-20",
+          "preco": 183.63,
+          "verificado": "2026-12-24",
+          "nota": 4.7,
+          "avaliacoes": 81
+        }
+      }
+    },
+    {
+      "nome": "Hygge Game: cartas de conversa",
+      "img": "imagens/posts/presente-para-ficante/hygge-game-cartas-de-conversa.webp",
+      "alt": "Hygge Game, cartas de conversa para se conhecer melhor, presente para ficante",
+      "cheia": false,
+      "cor": "pessego",
+      "perfil": [
+        "Se conhecer",
+        "Leve"
+      ],
+      "pros": [
+        "Sem ganhador nem pressão",
+        "Serve com amigos"
+      ],
+      "contras": [
+        "Precisa de gente a fim de conversar"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0C3JJ3678?tag=oquedar09-20",
+          "preco": 110.09,
+          "verificado": "2026-12-24",
+          "nota": 4.7,
+          "avaliacoes": 148
+        },
+        "ml": {
+          "url": "https://meli.la/2hNbmZA",
+          "preco": 130.78,
+          "verificado": "2026-12-24"
+        },
+        "shopee": {
+          "url": "https://s.shopee.com.br/2qXAfF7zuS",
+          "preco": 124.89,
+          "verificado": "2026-12-24"
+        }
+      }
+    },
+    {
+      "nome": "Kit abridor de vinho elétrico",
+      "img": "imagens/posts/presente-para-ficante/kit-abridor-de-vinho-eletrico.webp",
+      "alt": "Kit abridor de vinho elétrico com acessórios",
+      "cheia": false,
+      "cor": "rosa",
+      "perfil": [
+        "Vinho",
+        "Útil"
+      ],
+      "pros": [
+        "Sem briga com a rolha",
+        "Vem completo"
+      ],
+      "contras": [
+        "Precisa recarregar"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0B5TQDJD2?tag=oquedar09-20",
+          "preco": 75.4,
+          "verificado": "2026-12-24",
+          "nota": 4.8,
+          "avaliacoes": 281
+        }
+      }
+    },
+    {
+      "nome": "LEGO Margaridas",
+      "img": "imagens/posts/presente-para-ficante/lego-botanicals-margaridas-11508.webp",
+      "alt": "LEGO Botanicals Margaridas 11508 ao lado da caixa",
+      "cheia": false,
+      "cor": "lavanda",
+      "perfil": [
+        "LEGO",
+        "Delicado"
+      ],
+      "pros": [
+        "Coloridas e delicadas",
+        "Montagem tranquila"
+      ],
+      "contras": [
+        "O vaso não vem junto"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0FMS7CRHX?tag=oquedar09-20",
+          "preco": 93.09,
+          "verificado": "2026-12-24",
+          "nota": 4.9,
+          "avaliacoes": 2027
+        }
+      }
+    },
+    {
+      "nome": "Mapa-múndi de raspar",
+      "img": "imagens/posts/presente-para-ficante/mapa-mundi-de-raspar-com-bandeiras.webp",
+      "alt": "Mapa-múndi de raspar preto e dourado com bandeiras",
+      "cheia": false,
+      "cor": "pessego",
+      "perfil": [
+        "Viagem",
+        "Parede"
+      ],
+      "pros": [
+        "Puxa planos",
+        "Diferente"
+      ],
+      "contras": [
+        "A moldura não vem junto"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0B1N25GPT?tag=oquedar09-20",
+          "preco": 112.85,
+          "verificado": "2026-12-24",
+          "nota": 4.6,
+          "avaliacoes": 50
+        }
+      }
+    },
+    {
+      "nome": "Livro Desculpe o exagero, mas não sei sentir pouco",
+      "img": "imagens/posts/presente-para-ficante/livro-desculpe-o-exagero.webp",
+      "alt": "Capa do livro Desculpe o exagero, mas não sei sentir pouco, de Geffo Pinheiro",
+      "cheia": false,
+      "cor": "rosa",
+      "perfil": [
+        "Livro",
+        "Romântico"
+      ],
+      "pros": [
+        "Título que já é recado",
+        "Fácil de ler"
+      ],
+      "contras": [
+        "É para quem gosta de sentimento"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/6555662786?tag=oquedar09-20",
+          "preco": 37.81,
+          "verificado": "2026-12-24",
+          "nota": 4.7,
+          "avaliacoes": 1689
+        },
+        "ml": {
+          "url": "https://meli.la/1vFmJw1",
+          "preco": 48.55,
+          "verificado": "2026-12-24"
+        },
+        "shopee": {
+          "url": "https://s.shopee.com.br/2gDkSw8dFR",
+          "preco": 41.94,
+          "verificado": "2026-12-24"
+        }
+      }
+    },
+    {
+      "nome": "Copo térmico Stanley 473 ml",
+      "img": "imagens/posts/presente-para-ficante/copo-termico-stanley-stacking-preto.webp",
+      "alt": "Copo térmico Stanley Stacking preto",
+      "cheia": false,
+      "cor": "lavanda",
+      "perfil": [
+        "Dia a dia",
+        "Útil"
+      ],
+      "pros": [
+        "Usa todo dia",
+        "Agrada muita gente"
+      ],
+      "contras": [
+        "Precisa do seu toque romântico"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0GC94RH4S?tag=oquedar09-20",
+          "preco": 131.95,
+          "verificado": "2026-12-24",
+          "nota": 4.8,
+          "avaliacoes": 348
+        },
+        "ml": {
+          "url": "https://meli.la/2QxRXLu",
+          "preco": 137.51,
+          "verificado": "2026-12-24"
+        }
+      }
+    },
+    {
+      "nome": "LEGO Mini Orquídea",
+      "img": "imagens/posts/presente-para-ficante/lego-botanicals-mini-orquidea-10343.webp",
+      "alt": "LEGO Botanicals Mini Orquídea 10343 montada no vaso",
+      "cheia": false,
+      "cor": "pessego",
+      "perfil": [
+        "LEGO",
+        "Presente especial"
+      ],
+      "pros": [
+        "Elegante na sala",
+        "Não precisa regar"
+      ],
+      "contras": [
+        "Um dos mais caros da lista"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0DJ19VGDD?tag=oquedar09-20",
+          "preco": 180.99,
+          "verificado": "2026-12-24",
+          "nota": 4.9,
+          "avaliacoes": 5940
+        },
+        "ml": {
+          "url": "https://meli.la/2i19chg",
+          "preco": 241,
+          "verificado": "2026-12-24"
+        }
+      }
+    },
+    {
+      "nome": "Porta-copos de disco de vinil",
+      "img": "imagens/posts/presente-para-ficante/porta-copos-disco-de-vinil.webp",
+      "alt": "Porta-copos em formato de disco de vinil colorido",
+      "cheia": false,
+      "cor": "rosa",
+      "perfil": [
+        "Música",
+        "Lembrancinha"
+      ],
+      "pros": [
+        "Divertido",
+        "Em conta"
+      ],
+      "contras": [
+        "Sozinho é mais simples"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0FQPDT9WV?tag=oquedar09-20",
+          "preco": 45.19,
+          "verificado": "2026-12-24",
+          "nota": 4.7,
+          "avaliacoes": 466
+        }
+      }
+    },
+    {
+      "nome": "Livro Cem sonetos de amor, Pablo Neruda",
+      "img": "imagens/posts/presente-para-ficante/livro-cem-sonetos-de-amor-neruda.webp",
+      "alt": "Capa do livro Cem sonetos de amor, de Pablo Neruda",
+      "cheia": false,
+      "cor": "lavanda",
+      "perfil": [
+        "Livro",
+        "Poesia"
+      ],
+      "pros": [
+        "Clássico romântico",
+        "Baratinho"
+      ],
+      "contras": [
+        "O título já fala de amor"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/8525406384?tag=oquedar09-20",
+          "preco": 25.81,
+          "verificado": "2026-12-24",
+          "nota": 4.7,
+          "avaliacoes": 1319
+        },
+        "ml": {
+          "url": "https://meli.la/2XL3nAq",
+          "preco": 27.07,
+          "verificado": "2026-12-24"
+        },
+        "shopee": {
+          "url": "https://s.shopee.com.br/3BA13r6jEY",
+          "preco": 35,
+          "verificado": "2026-12-24"
+        }
+      }
+    },
+    {
+      "nome": "Pôster de raspar 100 filmes",
+      "img": "imagens/posts/presente-para-ficante/poster-de-raspar-100-filmes.webp",
+      "alt": "Pôster de raspar com 100 filmes e tubo de presente",
+      "cheia": false,
+      "cor": "pessego",
+      "perfil": [
+        "Filme",
+        "Parede"
+      ],
+      "pros": [
+        "Programa para muitos encontros",
+        "Bonito na parede"
+      ],
+      "contras": [
+        "Títulos em inglês"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0CHLBTPG7?tag=oquedar09-20",
+          "preco": 203.2,
+          "verificado": "2026-12-24",
+          "nota": 4.6,
+          "avaliacoes": 890
+        }
+      }
+    }
+  ]
+}
