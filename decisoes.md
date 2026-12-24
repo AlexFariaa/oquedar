@@ -603,3 +603,10 @@ Decisões da A.G.: fotos da Amazon podem ter o fundo retirado; preços atualizad
 - 30 ideias aprovadas pela A.G. Texto escrito pelo Claude, capa Magnific escolhida por ela. A foto do Echo Show 5 veio do anúncio do Mercado Livre.
 - Mercado Livre em 11 dos 30 (`pesquisa-homem-60-anos-ml.js`) e Shopee em 7 dos 30 (`pesquisa-homem-60-anos-shopee.js`), todos conferidos até o produto. Motivos dos ausentes da Shopee anotados no arquivo. `monta-homem-60-anos.js` já lê os dois arquivos e pode ser rodado de novo.
 - Na busca da Shopee, o campo `cb_option: 1` marca anúncio vendido do exterior: serviu para tirar o óculos Veithdia.
+
+## Post "Presente para quem vai viajar" (agendado para 08/01/2027, 7h)
+- 30 ideias aprovadas pela A.G. Texto escrito pelo Claude, capa Magnific (imagem de IA) escolhida por ela.
+- Mercado Livre em 12 dos 30 (`pesquisa-viajar-ml.js`) e Shopee em 7 dos 30 (`pesquisa-viajar-shopee.js`), todos conferidos até o produto. Motivos de cada ausente anotados nos arquivos. `monta-viajar.js` já lê os dois arquivos e pode ser rodado de novo.
+- O Kindle do post é o modelo novo ("30% mais rápido que o anterior"); os da Shopee com vendas são o de 2024, por isso ficaram fora.
+- Categoria Interesse ganhou o filtro "Viagem".
+- No recorte da Instax, a sombra do chão foi pintada de branco no original antes de recortar.
