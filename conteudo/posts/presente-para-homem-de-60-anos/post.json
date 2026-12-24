@@ -1,0 +1,997 @@
+{
+  "slug": "presente-para-homem-de-60-anos",
+  "status": "agendado",
+  "data": "2027-01-07",
+  "publicar": "2027-01-07T07:00:00-03:00",
+  "titulo": "Presente para homem de 60 anos: 30 ideias para celebrar",
+  "titleTagCompleto": "Presente para homem de 60 anos: 30 ideias para celebrar",
+  "desc": "Presente para homem de 60 anos que já tem tudo? Opções a partir de cerca de R$ 60 para pai, marido ou amigo que viaja, recebe em casa e ama música.",
+  "palavraChave": "presente para homem de 60 anos",
+  "categorias": [
+    "idade",
+    "genero"
+  ],
+  "cat": "Idade",
+  "trilha": "idade",
+  "trilhaAtual": "Homem de 60 anos",
+  "cor": "lavanda",
+  "pre": "h60-",
+  "capa": {
+    "src": "imagens/capa-presente-para-homem-de-60-anos.webp",
+    "alt": "Homem de cabelo grisalho abraçado pela família no aniversário, com ideias de presente para homem de 60 anos",
+    "largura": 1400,
+    "altura": 933,
+    "credito": "Magnific"
+  },
+  "cartao": {
+    "src": "imagens/capa-presente-para-homem-de-60-anos.webp",
+    "alt": "Homem de cabelo grisalho abraçado pela família no aniversário, com ideias de presente para homem de 60 anos",
+    "largura": 1400,
+    "altura": 933,
+    "credito": "Magnific"
+  },
+  "fatos": [
+    [
+      "30 ideias",
+      "de presente para homem de 60 anos, para pai, marido, irmão ou amigo"
+    ],
+    [
+      "4 faixas de preço",
+      "de menos de R$ 100 a presentes para dividir"
+    ],
+    [
+      "3 lojas comparadas",
+      "Amazon, Mercado Livre e Shopee, com preços de 24/12/2026"
+    ]
+  ],
+  "pouco": [
+    [
+      17,
+      "Melhor no geral",
+      "A família manda fotos de longe, e a surpresa se renova."
+    ],
+    [
+      0,
+      "Melhor custo",
+      "O mais em conta da lista e um dos que mais emocionam."
+    ],
+    [
+      24,
+      "Para a data redonda",
+      "Clássico, e ainda dá para gravar uma mensagem."
+    ]
+  ],
+  "posNemTodo": null,
+  "marcas": [
+    "Sessenta anos hoje é uma idade de planos, não de poltrona",
+    "sessenta motivos para gostar dele"
+  ],
+  "links": [
+    [
+      "presente para marido",
+      "presente-para-marido.html"
+    ],
+    [
+      "presente para chefe",
+      "presente-para-chefe.html"
+    ],
+    [
+      "presente para quem gosta de ler",
+      "presente-para-quem-gosta-de-ler.html"
+    ],
+    [
+      "presentes para homens de 30 anos",
+      "presentes-para-homens-30-anos.html"
+    ],
+    [
+      "presentes para quem gosta de cerveja",
+      "presentes-para-quem-gosta-de-cerveja.html"
+    ],
+    [
+      "presentes tecnológicos para homens",
+      "presentes-tecnologicos-para-homens.html"
+    ]
+  ],
+  "produtos": [
+    {
+      "nome": "Livro Pai, me conta a sua história?",
+      "img": "imagens/posts/presente-para-homem-de-60-anos/livro-pai-me-conta-a-sua-historia.webp",
+      "alt": "Capa do livro Pai, me conta a sua história?, de Elma van Vliet, presente para pai de 60 anos",
+      "cheia": false,
+      "cor": "pessego",
+      "perfil": [
+        "Família",
+        "Memória"
+      ],
+      "pros": [
+        "Vira lembrança para os filhos",
+        "Preço em conta"
+      ],
+      "contras": [
+        "Só para quem é pai"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/8543107792?tag=oquedar09-20",
+          "preco": 56.9,
+          "verificado": "2026-12-24",
+          "nota": 4.9,
+          "avaliacoes": 1445
+        },
+        "ml": {
+          "url": "https://meli.la/1N999HW",
+          "preco": 65.06,
+          "verificado": "2026-12-24"
+        },
+        "shopee": {
+          "url": "https://s.shopee.com.br/5VXvrYSHlu",
+          "preco": 71.91,
+          "verificado": "2026-12-24"
+        }
+      }
+    },
+    {
+      "nome": "Alicate multiferramentas Stanley",
+      "img": "imagens/posts/presente-para-homem-de-60-anos/stanley-alicate-multiferramentas.webp",
+      "alt": "Alicate multiferramentas Stanley aberto ao lado da capinha preta",
+      "cheia": false,
+      "cor": "lavanda",
+      "perfil": [
+        "Consertos",
+        "Camping"
+      ],
+      "pros": [
+        "Várias ferramentas em uma",
+        "Vem com capinha"
+      ],
+      "contras": [
+        "Não substitui uma caixa completa"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B00V8IMTBG?tag=oquedar09-20",
+          "preco": 68.78,
+          "verificado": "2026-12-24",
+          "nota": 4.6,
+          "avaliacoes": 623
+        },
+        "ml": {
+          "url": "https://meli.la/2eSKEHT",
+          "preco": 74.76,
+          "verificado": "2026-12-24"
+        }
+      }
+    },
+    {
+      "nome": "Rádio retrô com Bluetooth",
+      "img": "imagens/posts/presente-para-homem-de-60-anos/radio-retro-bluetooth-vermelho.webp",
+      "alt": "Rádio portátil retrô AM e FM com Bluetooth, vermelho e preto, com alça",
+      "cheia": false,
+      "cor": "rosa",
+      "perfil": [
+        "Música",
+        "Futebol"
+      ],
+      "pros": [
+        "Visual nostálgico",
+        "Fácil de carregar"
+      ],
+      "contras": [
+        "Som para ambientes pequenos"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0CV91X2TK?tag=oquedar09-20",
+          "preco": 89.2,
+          "verificado": "2026-12-24",
+          "nota": 4.5,
+          "avaliacoes": 1183
+        },
+        "shopee": {
+          "url": "https://s.shopee.com.br/5LEVfFSv6t",
+          "preco": 75.25,
+          "verificado": "2026-12-24"
+        }
+      }
+    },
+    {
+      "nome": "Óculos de sol polarizado",
+      "img": "imagens/posts/presente-para-homem-de-60-anos/oculos-de-sol-polarizado-masculino.webp",
+      "alt": "Óculos de sol masculino polarizado com armação fina de metal",
+      "cheia": false,
+      "cor": "pessego",
+      "perfil": [
+        "Estilo",
+        "Ar livre"
+      ],
+      "pros": [
+        "Discreto",
+        "Reduz reflexos"
+      ],
+      "contras": [
+        "Não tem grau"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B07ZRWVG38?tag=oquedar09-20",
+          "preco": 66.78,
+          "verificado": "2026-12-24",
+          "nota": 4.5,
+          "avaliacoes": 505
+        },
+        "ml": {
+          "url": "https://meli.la/1PaKW37",
+          "preco": 46.1,
+          "verificado": "2026-12-24"
+        }
+      }
+    },
+    {
+      "nome": "Jogo de taças de cerveja Ruvolo",
+      "img": "imagens/posts/presente-para-homem-de-60-anos/ruvolo-tacas-de-cerveja.webp",
+      "alt": "Seis taças de cerveja Ruvolo com rótulos coloridos no balcão de um bar",
+      "cheia": false,
+      "cor": "lavanda",
+      "perfil": [
+        "Cerveja",
+        "Amigos"
+      ],
+      "pros": [
+        "Um rótulo em cada taça",
+        "Boas para receber"
+      ],
+      "contras": [
+        "Vidro pede cuidado"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B08DT66C7L?tag=oquedar09-20",
+          "preco": 75.04,
+          "verificado": "2026-12-24",
+          "nota": 4.9,
+          "avaliacoes": 19
+        }
+      }
+    },
+    {
+      "nome": "Álbum de fotos Ical",
+      "img": "imagens/posts/presente-para-homem-de-60-anos/ical-album-de-fotos-floral.webp",
+      "alt": "Álbum de fotos Ical com capa verde florida e a palavra felicidade",
+      "cheia": false,
+      "cor": "rosa",
+      "perfil": [
+        "Família",
+        "Memória"
+      ],
+      "pros": [
+        "Bastante espaço",
+        "Ótimo para surpresa"
+      ],
+      "contras": [
+        "Capa florida não agrada a todos"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0DM9PLZJM?tag=oquedar09-20",
+          "preco": 84.59,
+          "verificado": "2026-12-24",
+          "nota": 4.7,
+          "avaliacoes": 935
+        }
+      }
+    },
+    {
+      "nome": "Nécessaire de couro",
+      "img": "imagens/posts/presente-para-homem-de-60-anos/necessaire-masculina-de-couro.webp",
+      "alt": "Nécessaire masculina de couro legítimo marrom com alça lateral",
+      "cheia": false,
+      "cor": "pessego",
+      "perfil": [
+        "Viagem",
+        "Dia a dia"
+      ],
+      "pros": [
+        "Couro legítimo",
+        "Alça firme"
+      ],
+      "contras": [
+        "Couro não gosta de água"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0CCBS5XFF?tag=oquedar09-20",
+          "preco": 142.4,
+          "verificado": "2026-12-24",
+          "nota": 4.6,
+          "avaliacoes": 62
+        }
+      }
+    },
+    {
+      "nome": "Kit de pesca com vara e molinete",
+      "img": "imagens/posts/presente-para-homem-de-60-anos/kit-de-pesca-vara-e-molinete.webp",
+      "alt": "Kit de pesca com vara e molinete pretos",
+      "cheia": false,
+      "cor": "lavanda",
+      "perfil": [
+        "Pesca",
+        "Natureza"
+      ],
+      "pros": [
+        "Para peixe grande",
+        "Vara em duas partes"
+      ],
+      "contras": [
+        "Não serve para todo tipo de pesca"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0DPXVV66G?tag=oquedar09-20",
+          "preco": 194.75,
+          "verificado": "2026-12-24",
+          "nota": 4.6,
+          "avaliacoes": 68
+        }
+      }
+    },
+    {
+      "nome": "Kit de caipirinha com coqueteleira",
+      "img": "imagens/posts/presente-para-homem-de-60-anos/kit-caipirinha-coqueteleira-inox.webp",
+      "alt": "Kit de caipirinha com coqueteleira em inox e suporte de madeira, presente para homem de 60 anos",
+      "cheia": false,
+      "cor": "rosa",
+      "perfil": [
+        "Drinks",
+        "Receber amigos"
+      ],
+      "pros": [
+        "Completo",
+        "Fica bonito à mostra"
+      ],
+      "contras": [
+        "Bebida e frutas à parte"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0G4WZRQ24?tag=oquedar09-20",
+          "preco": 126.32,
+          "verificado": "2026-12-24",
+          "nota": 4.8,
+          "avaliacoes": 42
+        }
+      }
+    },
+    {
+      "nome": "Cinto de couro Bulliant",
+      "img": "imagens/posts/presente-para-homem-de-60-anos/bulliant-cinto-de-couro-marrom.webp",
+      "alt": "Cinto masculino Bulliant de couro marrom com fivela de catraca",
+      "cheia": false,
+      "cor": "pessego",
+      "perfil": [
+        "Estilo",
+        "Trabalho"
+      ],
+      "pros": [
+        "Ajuste preciso",
+        "Casual e social"
+      ],
+      "contras": [
+        "Confira a medida antes"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0DGGCB94F?tag=oquedar09-20",
+          "preco": 123.24,
+          "verificado": "2026-12-24",
+          "nota": 4.6,
+          "avaliacoes": 8235
+        }
+      }
+    },
+    {
+      "nome": "Cadeira de praia reclinável Mor",
+      "img": "imagens/posts/presente-para-homem-de-60-anos/mor-cadeira-de-praia-reclinavel.webp",
+      "alt": "Cadeira de praia reclinável Mor de alumínio com tecido azul",
+      "cheia": false,
+      "cor": "lavanda",
+      "perfil": [
+        "Praia",
+        "Descanso"
+      ],
+      "pros": [
+        "Reclina bastante",
+        "Leve para carregar"
+      ],
+      "contras": [
+        "Precisa de espaço no carro"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B076WXPCYM?tag=oquedar09-20",
+          "preco": 121,
+          "verificado": "2026-12-24",
+          "nota": 4.6,
+          "avaliacoes": 7566
+        },
+        "shopee": {
+          "url": "https://s.shopee.com.br/5Av5SwTYRt",
+          "preco": 149.65,
+          "verificado": "2026-12-24"
+        }
+      }
+    },
+    {
+      "nome": "Pulseira Samsung Galaxy Fit3",
+      "img": "imagens/posts/presente-para-homem-de-60-anos/samsung-galaxy-fit3.webp",
+      "alt": "Pulseira inteligente Samsung Galaxy Fit3 grafite",
+      "cheia": false,
+      "cor": "rosa",
+      "perfil": [
+        "Esporte",
+        "Tecnologia"
+      ],
+      "pros": [
+        "Leve no pulso",
+        "Tela fácil de ler"
+      ],
+      "contras": [
+        "Só para celular Android"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0CVCLGV1W?tag=oquedar09-20",
+          "preco": 198.55,
+          "verificado": "2026-12-24",
+          "nota": 4.8,
+          "avaliacoes": 15522
+        },
+        "ml": {
+          "url": "https://meli.la/2DAs1ky",
+          "preco": 261.65,
+          "verificado": "2026-12-24"
+        },
+        "shopee": {
+          "url": "https://s.shopee.com.br/50bfGdUBmq",
+          "preco": 219.45,
+          "verificado": "2026-12-24"
+        }
+      }
+    },
+    {
+      "nome": "Tábua de queijos Hyatto Home",
+      "img": "imagens/posts/presente-para-homem-de-60-anos/hyatto-tabua-de-queijos-bambu.webp",
+      "alt": "Tábua de queijos Hyatto Home de bambu e ardósia com facas",
+      "cheia": false,
+      "cor": "pessego",
+      "perfil": [
+        "Mesa",
+        "Receber amigos"
+      ],
+      "pros": [
+        "Facas nas gavetinhas",
+        "Chega em caixa bonita"
+      ],
+      "contras": [
+        "Queijos à parte"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0G4NG7ZC5?tag=oquedar09-20",
+          "preco": 170.14,
+          "verificado": "2026-12-24",
+          "nota": 4.7,
+          "avaliacoes": 32
+        }
+      }
+    },
+    {
+      "nome": "Sandália masculina de couro",
+      "img": "imagens/posts/presente-para-homem-de-60-anos/sandalia-masculina-de-couro.webp",
+      "alt": "Sandália masculina de couro preta aberta atrás, com costuras brancas",
+      "cheia": false,
+      "cor": "lavanda",
+      "perfil": [
+        "Conforto",
+        "Casa"
+      ],
+      "pros": [
+        "Confortável",
+        "Mais arrumada que chinelo"
+      ],
+      "contras": [
+        "Precisa saber o número"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0CR1SBMVF?tag=oquedar09-20",
+          "preco": 151.9,
+          "verificado": "2026-12-24",
+          "nota": 4.7,
+          "avaliacoes": 47
+        }
+      }
+    },
+    {
+      "nome": "Porta-lata térmico Stanley",
+      "img": "imagens/posts/presente-para-homem-de-60-anos/stanley-porta-lata-termico.webp",
+      "alt": "Porta-lata térmico Stanley preto com borda de inox",
+      "cheia": false,
+      "cor": "rosa",
+      "perfil": [
+        "Churrasco",
+        "Praia"
+      ],
+      "pros": [
+        "Mantém a lata gelada",
+        "Marca querida"
+      ],
+      "contras": [
+        "Confira o formato da lata"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0CZPTP9JX?tag=oquedar09-20",
+          "preco": 142.49,
+          "verificado": "2026-12-24",
+          "nota": 4.8,
+          "avaliacoes": 186
+        }
+      }
+    },
+    {
+      "nome": "Pochete de couro",
+      "img": "imagens/posts/presente-para-homem-de-60-anos/pochete-masculina-de-couro.webp",
+      "alt": "Pochete masculina de couro legítimo preta com zíperes dourados",
+      "cheia": false,
+      "cor": "pessego",
+      "perfil": [
+        "Viagem",
+        "Passeio"
+      ],
+      "pros": [
+        "Mãos livres",
+        "Vários bolsos"
+      ],
+      "contras": [
+        "Tem quem ainda torça o nariz"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B09ZKK57SC?tag=oquedar09-20",
+          "preco": 176.6,
+          "verificado": "2026-12-24",
+          "nota": 4.9,
+          "avaliacoes": 22
+        }
+      }
+    },
+    {
+      "nome": "Roupão de algodão Teka",
+      "img": "imagens/posts/presente-para-homem-de-60-anos/teka-roupao-de-algodao.webp",
+      "alt": "Roupão branco Teka de algodão dobrado sobre a bancada do banheiro",
+      "cheia": false,
+      "cor": "lavanda",
+      "perfil": [
+        "Conforto",
+        "Banho"
+      ],
+      "pros": [
+        "Macio",
+        "Dá para bordar o nome"
+      ],
+      "contras": [
+        "Precisa saber o tamanho"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0G1CBZHZR?tag=oquedar09-20",
+          "preco": 167.71,
+          "verificado": "2026-12-24",
+          "nota": 5,
+          "avaliacoes": 2
+        }
+      }
+    },
+    {
+      "nome": "Porta-retrato digital Frameo",
+      "img": "imagens/posts/presente-para-homem-de-60-anos/frameo-porta-retrato-digital.webp",
+      "alt": "Porta-retrato digital Frameo com Wi-Fi e aplicativo no celular, presente de aniversário de 60 anos",
+      "cheia": false,
+      "cor": "rosa",
+      "perfil": [
+        "Família",
+        "Tecnologia"
+      ],
+      "pros": [
+        "Família manda fotos de longe",
+        "Parece um quadro"
+      ],
+      "contras": [
+        "Precisa de Wi-Fi em casa"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B09T355RD7?tag=oquedar09-20",
+          "preco": 380.16,
+          "verificado": "2026-12-24",
+          "nota": 4.6,
+          "avaliacoes": 418
+        }
+      }
+    },
+    {
+      "nome": "Binóculo Binoteck",
+      "img": "imagens/posts/presente-para-homem-de-60-anos/binoteck-binoculo.webp",
+      "alt": "Binóculo Binoteck preto com lentes esverdeadas",
+      "cheia": false,
+      "cor": "pessego",
+      "perfil": [
+        "Natureza",
+        "Viagem"
+      ],
+      "pros": [
+        "Bom para ver aves",
+        "Vem com bolsa"
+      ],
+      "contras": [
+        "Pesa um pouco no pescoço"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B07Y4MNGW8?tag=oquedar09-20",
+          "preco": 284.39,
+          "verificado": "2026-12-24",
+          "nota": 4.5,
+          "avaliacoes": 1555
+        }
+      }
+    },
+    {
+      "nome": "Carteira de couro Timberland",
+      "img": "imagens/posts/presente-para-homem-de-60-anos/timberland-carteira-de-couro.webp",
+      "alt": "Carteira masculina Timberland de couro marrom com costura aparente",
+      "cheia": false,
+      "cor": "lavanda",
+      "perfil": [
+        "Estilo",
+        "Dia a dia"
+      ],
+      "pros": [
+        "Clássica",
+        "Couro bonito"
+      ],
+      "contras": [
+        "Não é fininha"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B00FKL81I2?tag=oquedar09-20",
+          "preco": 271.78,
+          "verificado": "2026-12-24",
+          "nota": 4.6,
+          "avaliacoes": 35008
+        }
+      }
+    },
+    {
+      "nome": "Rede de descanso de casal",
+      "img": "imagens/posts/presente-para-homem-de-60-anos/rede-de-descanso-casal-caramelo.webp",
+      "alt": "Rede de descanso de casal em algodão caramelo com franjas",
+      "cheia": false,
+      "cor": "rosa",
+      "perfil": [
+        "Descanso",
+        "Casa"
+      ],
+      "pros": [
+        "Muda a cara da varanda",
+        "Cabe companhia"
+      ],
+      "contras": [
+        "Precisa de ganchos firmes"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0FFN9YJCG?tag=oquedar09-20",
+          "preco": 274.55,
+          "verificado": "2026-12-24",
+          "nota": 4.7,
+          "avaliacoes": 70
+        }
+      }
+    },
+    {
+      "nome": "Mala de bordo Santino",
+      "img": "imagens/posts/presente-para-homem-de-60-anos/santino-mala-de-bordo.webp",
+      "alt": "Mala de bordo rígida Santino cinza com detalhes caramelo",
+      "cheia": false,
+      "cor": "pessego",
+      "perfil": [
+        "Viagem",
+        "Trabalho"
+      ],
+      "pros": [
+        "Visual diferente",
+        "Rodinhas giratórias"
+      ],
+      "contras": [
+        "Confira a regra da companhia aérea"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B07QN1H9TK?tag=oquedar09-20",
+          "preco": 379.05,
+          "verificado": "2026-12-24",
+          "nota": 4.7,
+          "avaliacoes": 1141
+        },
+        "ml": {
+          "url": "https://meli.la/2Z2cy4D",
+          "preco": 430,
+          "verificado": "2026-12-24"
+        }
+      }
+    },
+    {
+      "nome": "Kit de jardinagem Tramontina",
+      "img": "imagens/posts/presente-para-homem-de-60-anos/tramontina-kit-de-jardinagem.webp",
+      "alt": "Kit de jardinagem Tramontina em bolsa cinza e laranja com ferramentas e luvas",
+      "cheia": false,
+      "cor": "lavanda",
+      "perfil": [
+        "Jardim",
+        "Horta"
+      ],
+      "pros": [
+        "Tudo em uma bolsa",
+        "Bom para iniciantes"
+      ],
+      "contras": [
+        "Mudas e vasos à parte"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0C8JQS1DB?tag=oquedar09-20",
+          "preco": 237.48,
+          "verificado": "2026-12-24",
+          "nota": 4.6,
+          "avaliacoes": 270
+        },
+        "ml": {
+          "url": "https://meli.la/1gcPoTU",
+          "preco": 269.9,
+          "verificado": "2026-12-24"
+        }
+      }
+    },
+    {
+      "nome": "Vitrola Pulse Morrison",
+      "img": "imagens/posts/presente-para-homem-de-60-anos/pulse-vitrola-morrison.webp",
+      "alt": "Vitrola retrô Pulse Morrison de madeira com tampa transparente, presente para homem de 60 anos",
+      "cheia": false,
+      "cor": "rosa",
+      "perfil": [
+        "Música",
+        "Decoração"
+      ],
+      "pros": [
+        "Toca disco e celular",
+        "Linda na sala"
+      ],
+      "contras": [
+        "Discos à parte"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0BJ35JHXN?tag=oquedar09-20",
+          "preco": 493.99,
+          "verificado": "2026-12-24",
+          "nota": 4.6,
+          "avaliacoes": 649
+        },
+        "ml": {
+          "url": "https://meli.la/19GyXPd",
+          "preco": 398.97,
+          "verificado": "2026-12-24"
+        },
+        "shopee": {
+          "url": "https://s.shopee.com.br/4fyos1VSSo",
+          "preco": 439,
+          "verificado": "2026-12-24"
+        }
+      }
+    },
+    {
+      "nome": "Relógio Orient com pulseira de couro",
+      "img": "imagens/posts/presente-para-homem-de-60-anos/orient-relogio-masculino-de-couro.webp",
+      "alt": "Relógio masculino Orient com mostrador escuro e pulseira de couro marrom",
+      "cheia": false,
+      "cor": "pessego",
+      "perfil": [
+        "Estilo",
+        "Data especial"
+      ],
+      "pros": [
+        "Elegante e discreto",
+        "Bom para gravar a data"
+      ],
+      "contras": [
+        "Investimento maior"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B08W2HVRRG?tag=oquedar09-20",
+          "preco": 529.72,
+          "verificado": "2026-12-24",
+          "nota": 4.8,
+          "avaliacoes": 87
+        },
+        "ml": {
+          "url": "https://meli.la/19nf6BB",
+          "preco": 463,
+          "verificado": "2026-12-24"
+        },
+        "shopee": {
+          "url": "https://s.shopee.com.br/4fyos3ZOS1",
+          "preco": 609,
+          "verificado": "2026-12-24"
+        }
+      }
+    },
+    {
+      "nome": "Câmera Instax Mini 12",
+      "img": "imagens/posts/presente-para-homem-de-60-anos/fujifilm-instax-mini-12.webp",
+      "alt": "Câmera instantânea Fujifilm Instax Mini 12 branca com foto saindo",
+      "cheia": false,
+      "cor": "lavanda",
+      "perfil": [
+        "Fotografia",
+        "Festa"
+      ],
+      "pros": [
+        "Foto na hora",
+        "Anima a festa"
+      ],
+      "contras": [
+        "Filme à parte"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0BX8XKNYK?tag=oquedar09-20",
+          "preco": 436.99,
+          "verificado": "2026-12-24",
+          "nota": 4.8,
+          "avaliacoes": 7871
+        },
+        "ml": {
+          "url": "https://meli.la/23DgD7A",
+          "preco": 462.28,
+          "verificado": "2026-12-24"
+        }
+      }
+    },
+    {
+      "nome": "Decantador de uísque Royal Reserve",
+      "img": "imagens/posts/presente-para-homem-de-60-anos/royal-reserve-decantador-de-uisque.webp",
+      "alt": "Conjunto Royal Reserve com decantador de uísque, copos e pedras em caixa de madeira",
+      "cheia": false,
+      "cor": "rosa",
+      "perfil": [
+        "Bebida",
+        "Decoração"
+      ],
+      "pros": [
+        "Caixa de madeira linda",
+        "Conjunto completo"
+      ],
+      "contras": [
+        "Só para quem aprecia"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0837436BH?tag=oquedar09-20",
+          "preco": 409.5,
+          "verificado": "2026-12-24",
+          "nota": 4.8,
+          "avaliacoes": 835
+        }
+      }
+    },
+    {
+      "nome": "Camisa polo Tommy Hilfiger",
+      "img": "imagens/posts/presente-para-homem-de-60-anos/tommy-hilfiger-camisa-polo.webp",
+      "alt": "Camisa polo masculina Tommy Hilfiger branca com detalhes na gola",
+      "cheia": false,
+      "cor": "pessego",
+      "perfil": [
+        "Estilo",
+        "Passeio"
+      ],
+      "pros": [
+        "Fácil de combinar",
+        "Marca conhecida"
+      ],
+      "contras": [
+        "Precisa saber o tamanho"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0FSH5MG9F?tag=oquedar09-20",
+          "preco": 446.95,
+          "verificado": "2026-12-24",
+          "nota": 4.7,
+          "avaliacoes": 1115
+        }
+      }
+    },
+    {
+      "nome": "Echo Show 5",
+      "img": "imagens/posts/presente-para-homem-de-60-anos/amazon-echo-show-5.webp",
+      "alt": "Echo Show 5 preto com um filme passando na tela",
+      "cheia": false,
+      "cor": "lavanda",
+      "perfil": [
+        "Tecnologia",
+        "Família"
+      ],
+      "pros": [
+        "Funciona por voz",
+        "Faz chamada de vídeo"
+      ],
+      "contras": [
+        "Precisa de Wi-Fi em casa"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B09B2TSNNN?tag=oquedar09-20",
+          "preco": 628.97,
+          "verificado": "2026-12-24",
+          "nota": 4.4,
+          "avaliacoes": 12426
+        },
+        "ml": {
+          "url": "https://meli.la/2j4Kjrz",
+          "preco": 799.99,
+          "verificado": "2026-12-24"
+        },
+        "shopee": {
+          "url": "https://s.shopee.com.br/5Av5SyXUR8",
+          "preco": 759,
+          "verificado": "2026-12-24"
+        }
+      }
+    },
+    {
+      "nome": "Jarra térmica Stanley",
+      "img": "imagens/posts/presente-para-homem-de-60-anos/stanley-jarra-termica.webp",
+      "alt": "Jarra térmica Stanley creme e azul com torneirinha",
+      "cheia": false,
+      "cor": "rosa",
+      "perfil": [
+        "Churrasco",
+        "Receber amigos"
+      ],
+      "pros": [
+        "Cada um se serve",
+        "Segura o gelo"
+      ],
+      "contras": [
+        "Grande para o dia a dia"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0FHLWXQ52?tag=oquedar09-20",
+          "preco": 474.9,
+          "verificado": "2026-12-24",
+          "nota": 5,
+          "avaliacoes": 16
+        },
+        "ml": {
+          "url": "https://meli.la/2VHguts",
+          "preco": 425,
+          "verificado": "2026-12-24"
+        }
+      }
+    }
+  ]
+}

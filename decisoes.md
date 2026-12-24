@@ -598,3 +598,8 @@ Decisões da A.G.: fotos da Amazon podem ter o fundo retirado; preços atualizad
 - 30 ideias aprovadas pela A.G., sem brinquedo de criança pequena; em itens sem idade no anúncio (bola, globo, câmera) o texto avisa. Texto escrito pelo Claude, capa Magnific (gpointstudio) escolhida por ela.
 - Mercado Livre em 18 dos 30 (`pesquisa-menino-9-anos-ml.js`) e Shopee em 16 dos 30 (`pesquisa-menino-9-anos-shopee.js`), todos conferidos até o produto. Motivos de cada ausente anotados nos arquivos. `monta-menino-9-anos.js` já lê os dois arquivos e pode ser rodado de novo.
 - Não refazer com o recorte automático as fotos da bola, do box Diário de um Banana, do walkie-talkie e da Instax: foram recortadas à mão.
+
+## Post "Presente para homem de 60 anos" (agendado para 07/01/2027, 7h)
+- 30 ideias aprovadas pela A.G. Texto escrito pelo Claude, capa Magnific escolhida por ela. A foto do Echo Show 5 veio do anúncio do Mercado Livre.
+- Mercado Livre em 11 dos 30 (`pesquisa-homem-60-anos-ml.js`) e Shopee em 7 dos 30 (`pesquisa-homem-60-anos-shopee.js`), todos conferidos até o produto. Motivos dos ausentes da Shopee anotados no arquivo. `monta-homem-60-anos.js` já lê os dois arquivos e pode ser rodado de novo.
+- Na busca da Shopee, o campo `cb_option: 1` marca anúncio vendido do exterior: serviu para tirar o óculos Veithdia.

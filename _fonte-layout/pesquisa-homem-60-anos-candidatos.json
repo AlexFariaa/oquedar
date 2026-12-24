@@ -1,0 +1,3082 @@
+{
+ "data": "2026-12-24",
+ "loja": "amazon",
+ "status": "Etapa 1 concluida: a A.G. aprovou os 30 itens e escolheu a capa. Falta a etapa 2 (Mercado Livre e Shopee, texto, capa baixada).",
+ "capa": {
+  "origem": "https://www.magnific.com/br/fotos-gratis/um-idoso-a-celebrar-o-seu-aniversario_25625009.htm",
+  "baixada": false
+ },
+ "itens": [
+  {
+   "n": 1,
+   "grupo": "Lazer e hobbies",
+   "asin": "B07Y4MNGW8",
+   "nome": "Binóculo 10x42",
+   "titulo": "Binóculos 10 x 42 para adultos – Binóculos profissionais HD com lentes prisma BAK4 para observação de pássaros, caça, viagens, esportes, cruzeiro, com bolsa de transporte (500 g)",
+   "preco": "R$284,39",
+   "nota": "4,5",
+   "avaliacoes": "1555",
+   "img": "https://m.media-amazon.com/images/I/71AUN1ym29L._AC_SL1460_.jpg",
+   "estoque": "Em estoque",
+   "comprar": true
+  },
+  {
+   "n": 2,
+   "grupo": "Lazer e hobbies",
+   "asin": "B0DPXVV66G",
+   "nome": "Kit de pesca com vara e molinete",
+   "titulo": "KIT DE PESCA PESCARIA PESADA MOLINETE 5000 15 ROLAMENTOS VARA MACIÇA 1.80M 40LB - 2 PARTES - PEIXES ATE 30KG - PEIXES DE COURO - PINTADO - DOURADO - PACÚ - REFORCADO - COMPLETO",
+   "preco": "R$194,75",
+   "nota": "4,6",
+   "avaliacoes": "68",
+   "img": "https://m.media-amazon.com/images/I/615dtMl5xsL._AC_SL1080_.jpg",
+   "estoque": "Em estoque",
+   "comprar": true
+  },
+  {
+   "n": 3,
+   "grupo": "Lazer e hobbies",
+   "asin": "B0C8JQS1DB",
+   "nome": "Kit de jardinagem Tramontina com bolsa de lona",
+   "titulo": "Tramontina, Kit Para Jardinagem com Bolsa De Lona 13 Peças",
+   "preco": "R$237,48",
+   "nota": "4,6",
+   "avaliacoes": "270",
+   "img": "https://m.media-amazon.com/images/I/A1na0ewvASL._AC_SL1500_.jpg",
+   "estoque": "Em estoque",
+   "comprar": true
+  },
+  {
+   "n": 4,
+   "grupo": "Lazer e hobbies",
+   "asin": "B00V8IMTBG",
+   "nome": "Alicate multiferramentas Stanley 16 em 1",
+   "titulo": "STANLEY Alicate Multiferramentas 16 em 1 92-841",
+   "preco": "R$68,78",
+   "nota": "4,6",
+   "avaliacoes": "623",
+   "img": "https://m.media-amazon.com/images/I/61+-px8xrQL._AC_SL1500_.jpg",
+   "estoque": "Em estoque",
+   "comprar": true
+  },
+  {
+   "n": 5,
+   "grupo": "Lazer e hobbies",
+   "asin": "B0BJ35JHXN",
+   "nome": "Vitrola retrô com Bluetooth",
+   "titulo": "Vitrola Retro Toca disco Bluetooth USB Pulse Morrison - SP613",
+   "preco": "R$493,99",
+   "nota": "4,6",
+   "avaliacoes": "649",
+   "img": "https://m.media-amazon.com/images/I/51mjKu45+tL._AC_SL1024_.jpg",
+   "estoque": "Em estoque",
+   "comprar": true
+  },
+  {
+   "n": 6,
+   "grupo": "Conforto",
+   "asin": "B0CR1SBMVF",
+   "nome": "Sandália chinelo de couro",
+   "titulo": "Sandália Chinelo Masculino Couro Legítimo 100% Anti-stress",
+   "preco": "R$151,90",
+   "nota": "4,7",
+   "avaliacoes": "47",
+   "img": "https://m.media-amazon.com/images/I/61z+SZIUfnL._AC_SL1200_.jpg",
+   "estoque": "Em estoque",
+   "comprar": true
+  },
+  {
+   "n": 7,
+   "grupo": "Conforto",
+   "asin": "B076WXPCYM",
+   "nome": "Cadeira reclinável de alumínio, 8 posições",
+   "titulo": "Mor - Cadeira Reclinável 8 Posições Alumínio Azul",
+   "preco": "R$121,00",
+   "nota": "4,6",
+   "avaliacoes": "7566",
+   "img": "https://m.media-amazon.com/images/I/51fX00xNtpL._AC_SL1000_.jpg",
+   "estoque": "Em estoque",
+   "comprar": true
+  },
+  {
+   "n": 8,
+   "grupo": "Conforto",
+   "asin": "B0FFN9YJCG",
+   "nome": "Rede de descanso casal em algodão",
+   "titulo": "Rede de Dormir e Descanso Safira Casal Extra 100% Algodão Jaguaruana. (Caramelo)",
+   "preco": "R$274,55",
+   "nota": "4,7",
+   "avaliacoes": "70",
+   "img": "https://m.media-amazon.com/images/I/614pdxqBSyL._AC_SL1200_.jpg",
+   "estoque": "Em estoque",
+   "comprar": true
+  },
+  {
+   "n": 9,
+   "grupo": "Conforto",
+   "asin": "B0G1CBZHZR",
+   "nome": "Roupão Teka 100% algodão",
+   "titulo": "Roupão Adulto Unissex Tam.048 100% Algodão Teka Classica",
+   "preco": "R$167,71",
+   "nota": "5,0",
+   "avaliacoes": "2",
+   "img": "https://m.media-amazon.com/images/I/81Re6sZXnNL._AC_SL1500_.jpg",
+   "estoque": "Somente 6 em estoque (mais a caminho).",
+   "comprar": true
+  },
+  {
+   "n": 10,
+   "grupo": "Memória e família",
+   "asin": "8543107792",
+   "nome": "Livro \"Pai, me conta a sua história?\"",
+   "titulo": "Pai, me conta a sua história? (Tesouros de família): Um livro para dar e receber de volta",
+   "preco": "R$56,90",
+   "nota": "4,9",
+   "avaliacoes": "1445",
+   "img": "https://m.media-amazon.com/images/I/61yZvOCmTUL._SL1006_.jpg",
+   "estoque": "Em estoque",
+   "comprar": true
+  },
+  {
+   "n": 11,
+   "grupo": "Memória e família",
+   "asin": "B0DM9PLZJM",
+   "nome": "Álbum para 500 fotos",
+   "titulo": "Álbum de Fotos Ical, Floral, 10x15cm, 500 Fotos",
+   "preco": "R$84,59",
+   "nota": "4,7",
+   "avaliacoes": "935",
+   "img": "https://m.media-amazon.com/images/I/41VUZ5J14RL._AC_SY300_SX300_QL70_ML2_.jpg",
+   "estoque": "Em estoque",
+   "comprar": true
+  },
+  {
+   "n": 12,
+   "grupo": "Memória e família",
+   "asin": "B09T355RD7",
+   "nome": "Porta-retrato digital Wi-Fi de 10\"",
+   "titulo": "Frameo Porta-Retratos Digital Wifi de 10,1\", Porta-Retratos Digital Inteligente Em Nuvem Hd 1280 * 800Ips, Armazenamento de 32 Gb, Montável Na Parede, Rotação Automática, Fácil de Compartilhar Fo",
+   "preco": "R$380,16",
+   "nota": "4,6",
+   "avaliacoes": "418",
+   "img": "https://m.media-amazon.com/images/I/71GGuYClzaL._AC_SL1500_.jpg",
+   "estoque": "Em estoque",
+   "comprar": true
+  },
+  {
+   "n": 13,
+   "grupo": "Memória e família",
+   "asin": "B0BX8XKNYK",
+   "nome": "Câmera instantânea Instax Mini 12",
+   "titulo": "CAMERA INSTAX MINI 12 BRANCO MARFIM",
+   "preco": "R$436,99",
+   "nota": "4,8",
+   "avaliacoes": "7871",
+   "img": "https://m.media-amazon.com/images/I/61WXXeDFcnL._AC_SL1500_.jpg",
+   "estoque": "Em estoque",
+   "comprar": true
+  },
+  {
+   "n": 14,
+   "grupo": "Viagem",
+   "asin": "B07QN1H9TK",
+   "nome": "Mala de bordo rígida Santino",
+   "titulo": "SANTINO Mala de Bordo de Viagem Rígida ABS 4 Rodas 360º com TSA Leve Resistente Flexível Antifurto [Athena] (Chumbo, Pequeno)",
+   "preco": "R$379,05",
+   "nota": "4,7",
+   "avaliacoes": "1141",
+   "img": "https://m.media-amazon.com/images/I/71jewIea3jL._AC_SL1500_.jpg",
+   "estoque": "Em estoque",
+   "comprar": true
+  },
+  {
+   "n": 15,
+   "grupo": "Viagem",
+   "asin": "B0CCBS5XFF",
+   "nome": "Nécessaire de couro legítimo",
+   "titulo": "Necessaire Masculina Organizador P/Viagem Couro Legítimo Marrom",
+   "preco": "R$142,40",
+   "nota": "4,6",
+   "avaliacoes": "62",
+   "img": "https://m.media-amazon.com/images/I/61inqwD2nbL._AC_SL1200_.jpg",
+   "estoque": "Em estoque",
+   "comprar": true
+  },
+  {
+   "n": 16,
+   "grupo": "Viagem",
+   "asin": "B09ZKK57SC",
+   "nome": "Pochete de couro legítimo",
+   "titulo": "Pochete Grande Masculina De Couro Legítimo Espaçosa 4 Bolsos",
+   "preco": "R$176,60",
+   "nota": "4,9",
+   "avaliacoes": "22",
+   "img": "https://m.media-amazon.com/images/I/61euR3Dnh8L._AC_SL1200_.jpg",
+   "estoque": "Em estoque",
+   "comprar": true
+  },
+  {
+   "n": 17,
+   "grupo": "Bebida e mesa",
+   "asin": "B0837436BH",
+   "nome": "Decantador de uísque com copos",
+   "titulo": "Conjunto de garrafa de uísque para presente da Royal Reserve – Decantador de licor Bourbon 680.4 g 750 ml com copos, pedras frias, porta-copos e pinça – presentes de uísque para homens, marido, pai",
+   "preco": "R$409,50",
+   "nota": "4,8",
+   "avaliacoes": "835",
+   "img": "https://m.media-amazon.com/images/I/71yi93+FMFL._AC_SL1254_.jpg",
+   "estoque": "Em estoque",
+   "comprar": true
+  },
+  {
+   "n": 18,
+   "grupo": "Bebida e mesa",
+   "asin": "B0G4WZRQ24",
+   "nome": "Kit de caipirinha em inox, 12 peças",
+   "titulo": "Kit Coqueteleira Caipirinha Bar Profissional Inox 12 Peças 550ml",
+   "preco": "R$126,32",
+   "nota": "4,8",
+   "avaliacoes": "42",
+   "img": "https://m.media-amazon.com/images/I/71x6hodfJpL._AC_SL1500_.jpg",
+   "estoque": "Em estoque",
+   "comprar": true
+  },
+  {
+   "n": 19,
+   "grupo": "Bebida e mesa",
+   "asin": "B08DT66C7L",
+   "nome": "Jogo de 6 taças de cerveja",
+   "titulo": "RUVOLO, Taça de Vidro, Taça para Cerveja Claras 380ml 6 Peças",
+   "preco": "R$75,04",
+   "nota": "4,9",
+   "avaliacoes": "19",
+   "img": "https://m.media-amazon.com/images/I/61eI94qqXWL._AC_SL1000_.jpg",
+   "estoque": "Em estoque",
+   "comprar": true
+  },
+  {
+   "n": 20,
+   "grupo": "Bebida e mesa",
+   "asin": "B0G4NG7ZC5",
+   "nome": "Tábua de queijos e frios com facas",
+   "titulo": "Tábua de Frios e Queijos de Bambu Com Peça de Ardósia, Contém Conjunto de Facas de Queijo. Petisqueira e Tábua de Charcutaria Premium. Ideal Para Presentes | HYATTO HOME",
+   "preco": "R$170,14",
+   "nota": "4,7",
+   "avaliacoes": "32",
+   "img": "https://m.media-amazon.com/images/I/81BWyGJ-VIL._AC_SL1500_.jpg",
+   "estoque": "Em estoque",
+   "comprar": true
+  },
+  {
+   "n": 21,
+   "grupo": "Bebida e mesa",
+   "asin": "B0FHLWXQ52",
+   "nome": "Jarra térmica Stanley de 7,5 litros",
+   "titulo": "Stanley Jug Térmica de Cream Royal 7,5 litros",
+   "preco": "R$474,90",
+   "nota": "5,0",
+   "avaliacoes": "16",
+   "img": "https://m.media-amazon.com/images/I/51x0LlyfzwL._AC_SL1400_.jpg",
+   "estoque": "Em estoque",
+   "comprar": true
+  },
+  {
+   "n": 22,
+   "grupo": "Bebida e mesa",
+   "asin": "B0CZPTP9JX",
+   "nome": "Porta-lata térmico Stanley",
+   "titulo": "Stanley Can Cooler | 295ml",
+   "preco": "R$142,49",
+   "nota": "4,8",
+   "avaliacoes": "186",
+   "img": "https://m.media-amazon.com/images/I/51BZzW3xdcL._AC_SL1100_.jpg",
+   "estoque": "Somente 7 em estoque.",
+   "comprar": true
+  },
+  {
+   "n": 23,
+   "grupo": "Tecnologia fácil de usar",
+   "asin": "B09B2TSNNN",
+   "nome": "Echo Show 5, Alexa com tela",
+   "titulo": "Echo Show 5 (Geração mais recente) | Smart display com Alexa, graves 2x mais potentes e som mais nítido | Cor Preta, com Acesso Antecipado à Alexa+",
+   "preco": "R$628,97",
+   "nota": "4,4",
+   "avaliacoes": "12426",
+   "img": "https://m.media-amazon.com/images/I/81R7B3TwIBL._AC_SL1500_.jpg",
+   "estoque": "Em estoque",
+   "comprar": true
+  },
+  {
+   "n": 24,
+   "grupo": "Tecnologia fácil de usar",
+   "asin": "B0CV91X2TK",
+   "nome": "Rádio retrô AM/FM com Bluetooth",
+   "titulo": "Rádio Portátil Fm/Am Bluetooth Usb Bivolt E Pilha - Caixa De Som 110V/220v Vintage Antigo Retro Recarregavel (VERMELHO)",
+   "preco": "R$89,20",
+   "nota": "4,5",
+   "avaliacoes": "1183",
+   "img": "https://m.media-amazon.com/images/I/61vQsAbsY9L._AC_SL1140_.jpg",
+   "estoque": "Em estoque",
+   "comprar": true
+  },
+  {
+   "n": 25,
+   "grupo": "Tecnologia fácil de usar",
+   "asin": "B0CVCLGV1W",
+   "nome": "Smartband Samsung Galaxy Fit3",
+   "titulo": "Smartwatch Samsung Galaxy Fit3 Display 1.6\" Grafite",
+   "preco": "R$198,55",
+   "nota": "4,8",
+   "avaliacoes": "15522",
+   "img": "https://m.media-amazon.com/images/I/61o3-pf41tL._AC_SL1500_.jpg",
+   "estoque": "Em estoque",
+   "comprar": true
+  },
+  {
+   "n": 26,
+   "grupo": "Estilo",
+   "asin": "B08W2HVRRG",
+   "nome": "Relógio Orient com pulseira de couro",
+   "titulo": "Relógio ORIENT masculino prata preto couro MBSC1039 G1NX",
+   "preco": "R$529,72",
+   "nota": "4,8",
+   "avaliacoes": "87",
+   "img": "https://m.media-amazon.com/images/I/61V8-GaJM7L._AC_SL1000_.jpg",
+   "estoque": "Em estoque",
+   "comprar": true
+  },
+  {
+   "n": 27,
+   "grupo": "Estilo",
+   "asin": "B00FKL81I2",
+   "nome": "Carteira de couro Timberland",
+   "titulo": "Carteira masculina Timberland de couro dobrável com porta-documento, Brown (Blix), tamanho único",
+   "preco": "R$271,78",
+   "nota": "4,6",
+   "avaliacoes": "35008",
+   "img": "https://m.media-amazon.com/images/I/81PKM4LzGYL._AC_SL1500_.jpg",
+   "estoque": "Em estoque",
+   "comprar": true
+  },
+  {
+   "n": 28,
+   "grupo": "Estilo",
+   "asin": "B0DGGCB94F",
+   "nome": "Cinto de couro com catraca",
+   "titulo": "BULLIANT Cinto masculino com catraca, cinto deslizante ajustável de couro para homens vestido casual calça 3,5 cm, tamanho ajustável",
+   "preco": "R$123,24",
+   "nota": "4,6",
+   "avaliacoes": "8235",
+   "img": "https://m.media-amazon.com/images/I/81sK-4TIZ6L._AC_SL1500_.jpg",
+   "estoque": "Em estoque",
+   "comprar": true
+  },
+  {
+   "n": 29,
+   "grupo": "Estilo",
+   "asin": "B07ZRWVG38",
+   "nome": "Óculos de sol polarizado",
+   "titulo": "Óculos de sol polarizados retangulares ultraleves para homens – Óculos de sol para golfe e pesca, armação de metal, 100% de proteção UV 2462",
+   "preco": "R$66,78",
+   "nota": "4,5",
+   "avaliacoes": "505",
+   "img": "https://m.media-amazon.com/images/I/51BnZ8srNJL._AC_SL1001_.jpg",
+   "estoque": "Em estoque",
+   "comprar": true
+  },
+  {
+   "n": 30,
+   "grupo": "Estilo",
+   "asin": "B0FSH5MG9F",
+   "nome": "Camisa polo Tommy Hilfiger",
+   "titulo": "Camisa polo Tommy Hilfiger",
+   "preco": "R$446,95",
+   "nota": "4,7",
+   "avaliacoes": "1115",
+   "img": "https://m.media-amazon.com/images/I/6152rjvRB8L._AC_SL1500_.jpg",
+   "estoque": "Em estoque",
+   "comprar": true
+  }
+ ],
+ "reservas": [
+  {
+   "n": null,
+   "grupo": "",
+   "asin": "B0D2YFNF58",
+   "nome": "National Geographic Binóculos de Prisma de Teto À Prova D'água 10x42 T",
+   "titulo": "National Geographic Binóculos de Prisma de Teto À Prova D'água 10x42 Totalmente Multirrevestidos para Adultos com Arnês para Observação de Pássaros, Caça, Caminhadas, Atividades ao Ar Livre",
+   "preco": "R$521,41",
+   "nota": "4,7",
+   "avaliacoes": "32",
+   "img": "https://m.media-amazon.com/images/I/71AhTay+IIL._AC_SL1500_.jpg",
+   "estoque": "Em estoque",
+   "comprar": true
+  },
+  {
+   "n": null,
+   "grupo": "",
+   "asin": "B07MFQN6LH",
+   "nome": "Binóculo Lelong De Longo Alcance 20x50 Com Estojo le-2052",
+   "titulo": "Binóculo Lelong De Longo Alcance 20x50 Com Estojo le-2052",
+   "preco": "R$119,06",
+   "nota": "4,6",
+   "avaliacoes": "1201",
+   "img": "https://m.media-amazon.com/images/I/61-gUSlfGKL._AC_SL1000_.jpg",
+   "estoque": "Somente 7 em estoque.",
+   "comprar": true
+  },
+  {
+   "n": null,
+   "grupo": "",
+   "asin": "B0FHJM2TGK",
+   "nome": "Kit Pesca, Kit Pesca Completo, Completo 2 Varas, Vara de Pesca Telesco",
+   "titulo": "Kit Pesca, Kit Pesca Completo, Completo 2 Varas, Vara de Pesca Telescopica, Vara de Pesca com Molinete Profissional",
+   "preco": "R$218,49",
+   "nota": "4,4",
+   "avaliacoes": "23",
+   "img": "https://m.media-amazon.com/images/I/71x2Y6++kLL._AC_SL1200_.jpg",
+   "estoque": "Em estoque",
+   "comprar": true
+  },
+  {
+   "n": null,
+   "grupo": "",
+   "asin": "B09CV7N8B8",
+   "nome": "Kit de Ferramentas de Jardinagem 10 Peças Maleta - AMOVO Fox Garden - ",
+   "titulo": "Kit de Ferramentas de Jardinagem 10 Peças Maleta - AMOVO Fox Garden - Metal - Verde - GARDEN_TOOL_SET",
+   "preco": "R$123,49",
+   "nota": "4,6",
+   "avaliacoes": "397",
+   "img": "https://m.media-amazon.com/images/I/61g6Uk1GdTL._AC_SL1000_.jpg",
+   "estoque": "Em estoque",
+   "comprar": true
+  },
+  {
+   "n": null,
+   "grupo": "",
+   "asin": "B0HFFH8461",
+   "nome": "Jogo de Dominó Luxo 28 Peças Grandes em Melamina 11mm com Case de Cour",
+   "titulo": "Jogo de Dominó Luxo 28 Peças Grandes em Melamina 11mm com Case de Couro",
+   "preco": "R$85,40",
+   "nota": "5,0",
+   "avaliacoes": "1",
+   "img": "https://m.media-amazon.com/images/I/61uvI6CH79L._AC_SL1254_.jpg",
+   "estoque": "Somente 7 em estoque.",
+   "comprar": true
+  },
+  {
+   "n": null,
+   "grupo": "",
+   "asin": "B0DQP314P9",
+   "nome": "Multitool, 28em 1 Alicate Multifuncional, Ferramenta MúLtipla, Aço Ino",
+   "titulo": "Multitool, 28em 1 Alicate Multifuncional, Ferramenta MúLtipla, Aço Inoxidável Multiferramenta, Presente para Homens, Kit de Ferramentas de Acampamento Versátil, Canivete Suiço, Canivete Multiuso",
+   "preco": "R$129,10",
+   "nota": "4,7",
+   "avaliacoes": "47",
+   "img": "https://m.media-amazon.com/images/I/61l2ILyBQ3L._AC_SY300_SX300_QL70_ML2_.jpg",
+   "estoque": "Em estoque",
+   "comprar": true
+  },
+  {
+   "n": null,
+   "grupo": "",
+   "asin": "6584954811",
+   "nome": "Pai, quero ouvir sobre sua vida: Um diário para pais compartilharem su",
+   "titulo": "Pai, quero ouvir sobre sua vida: Um diário para pais compartilharem sua história com amor",
+   "preco": "R$39,30",
+   "nota": "5,0",
+   "avaliacoes": "6",
+   "img": "https://m.media-amazon.com/images/I/71EQq0Dr-AL._SL1500_.jpg",
+   "estoque": "Em estoque",
+   "comprar": true
+  },
+  {
+   "n": null,
+   "grupo": "",
+   "asin": "B0GT62RZ3V",
+   "nome": "Álbum de Fotos 512 Fotos 10x15, Família, Preto Fosco, Folhas Plástico ",
+   "titulo": "Álbum de Fotos 512 Fotos 10x15, Família, Preto Fosco, Folhas Plástico Transparente, com Memo para Descrição (HISTORIAS)",
+   "preco": "R$58,80",
+   "nota": "4,8",
+   "avaliacoes": "63",
+   "img": "https://m.media-amazon.com/images/I/71+Uq29++RL._AC_SL1200_.jpg",
+   "estoque": "Em estoque",
+   "comprar": true
+  },
+  {
+   "n": null,
+   "grupo": "",
+   "asin": "B0DFPC3HSR",
+   "nome": "RCA Moldura digital WiFi de 10,1 polegadas, molduras eletrônicas de ar",
+   "titulo": "RCA Moldura digital WiFi de 10,1 polegadas, molduras eletrônicas de armazenamento de 32 GB, tela sensível ao toque HD IPS, moldura WiFi/rotação automática/montagem na parede, fácil configuração no",
+   "preco": "R$337,45",
+   "nota": "4,7",
+   "avaliacoes": "714",
+   "img": "https://m.media-amazon.com/images/I/81Gq257yU7L._AC_SL1500_.jpg",
+   "estoque": "Em estoque",
+   "comprar": true
+  },
+  {
+   "n": null,
+   "grupo": "",
+   "asin": "B08DFD5NFZ",
+   "nome": "RETRO Pulse SUITCASE VITROLA 5W BT/AUX/USB – SP364",
+   "titulo": "RETRO Pulse SUITCASE VITROLA 5W BT/AUX/USB – SP364",
+   "preco": "R$499,00",
+   "nota": "4,6",
+   "avaliacoes": "287",
+   "img": "https://m.media-amazon.com/images/I/51gAE927dlL._AC_SL1000_.jpg",
+   "estoque": "Produto sob encomenda",
+   "comprar": true
+  },
+  {
+   "n": null,
+   "grupo": "",
+   "asin": "B09ZK7WYSQ",
+   "nome": "Pochete Masculina de Couro Legítimo Grande Espaçosa Cor:Marrom",
+   "titulo": "Pochete Masculina de Couro Legítimo Grande Espaçosa Cor:Marrom",
+   "preco": "R$170,90",
+   "nota": "4,8",
+   "avaliacoes": "34",
+   "img": "https://m.media-amazon.com/images/I/61sPtW+jQ-L._AC_SL1200_.jpg",
+   "estoque": "Em estoque",
+   "comprar": true
+  },
+  {
+   "n": null,
+   "grupo": "",
+   "asin": "B0FLM3PMRK",
+   "nome": "Necessaire Masculina Couro Legítimo Grande bolsa porta objeto viagem O",
+   "titulo": "Necessaire Masculina Couro Legítimo Grande bolsa porta objeto viagem Organizador MONOLO (Preto)",
+   "preco": "R$170,90",
+   "nota": "4,6",
+   "avaliacoes": "40",
+   "img": "https://m.media-amazon.com/images/I/61tOlDfrGCL._AC_SL1200_.jpg",
+   "estoque": "Somente 7 em estoque.",
+   "comprar": true
+  },
+  {
+   "n": null,
+   "grupo": "",
+   "asin": "B0F113K52D",
+   "nome": "Kit Presente Cerveja Artesanal Churrasco 4 garrafas Cerveja 500 ml e T",
+   "titulo": "Kit Presente Cerveja Artesanal Churrasco 4 garrafas Cerveja 500 ml e Taça - Schornstein",
+   "preco": "R$167,20",
+   "nota": "5,0",
+   "avaliacoes": "1",
+   "img": "https://m.media-amazon.com/images/I/71nr+lVeNhL._AC_SL1500_.jpg",
+   "estoque": "Somente 4 em estoque.",
+   "comprar": true
+  },
+  {
+   "n": null,
+   "grupo": "",
+   "asin": "B07QRMN21C",
+   "nome": "Kit Caipirinha Tramontina Copo de Vidro 450mL Tábua e Amassador 3 Peça",
+   "titulo": "Kit Caipirinha Tramontina Copo de Vidro 450mL Tábua e Amassador 3 Peças",
+   "preco": "R$55,28",
+   "nota": "4,5",
+   "avaliacoes": "70",
+   "img": "https://m.media-amazon.com/images/I/51Hth6ZH2PL._AC_SL1000_.jpg",
+   "estoque": "Em estoque",
+   "comprar": true
+  },
+  {
+   "n": null,
+   "grupo": "",
+   "asin": "B0H73K4J4T",
+   "nome": "Kit Cuia Chimarrão Preta Verniz e Bomba Inox Preta, Design Moderno, Us",
+   "titulo": "Kit Cuia Chimarrão Preta Verniz e Bomba Inox Preta, Design Moderno, Uso Diário ou Presente",
+   "preco": "R$75,99",
+   "nota": "5,0",
+   "avaliacoes": "1",
+   "img": "https://m.media-amazon.com/images/I/71-spdN-qZL._AC_SL1448_.jpg",
+   "estoque": "Em estoque",
+   "comprar": true
+  },
+  {
+   "n": null,
+   "grupo": "",
+   "asin": "B0HJHPPTYM",
+   "nome": "Rádio Retrô Portátil Bluetooth Recarregável AM FM SW com USB, Cartão d",
+   "titulo": "Rádio Retrô Portátil Bluetooth Recarregável AM FM SW com USB, Cartão de Memória e AUX, Vermelho com Dourado",
+   "preco": "R$113,90",
+   "nota": "4,9",
+   "avaliacoes": "17",
+   "img": "https://m.media-amazon.com/images/I/71aVdne0pjL._AC_SL1254_.jpg",
+   "estoque": "Somente 3 em estoque.",
+   "comprar": true
+  },
+  {
+   "n": null,
+   "grupo": "",
+   "asin": "B08YLX642D",
+   "nome": "Rádio Retrô Portátil Mp3 Usb Cartão Sd Am Fm C/bluetooth (Marrom Amare",
+   "titulo": "Rádio Retrô Portátil Mp3 Usb Cartão Sd Am Fm C/bluetooth (Marrom Amarelado)",
+   "preco": "R$113,99",
+   "nota": "4,6",
+   "avaliacoes": "1082",
+   "img": "https://m.media-amazon.com/images/I/81tB4ad-09S._AC_SL1500_.jpg",
+   "estoque": "Somente 1 em estoque.",
+   "comprar": true
+  },
+  {
+   "n": null,
+   "grupo": "",
+   "asin": "B0GQCBMSM3",
+   "nome": "Roupão Feminino Cloud Microfibra",
+   "titulo": "Roupão Feminino Cloud Microfibra",
+   "preco": "R$127,14",
+   "nota": "4,9",
+   "avaliacoes": "33",
+   "img": "https://m.media-amazon.com/images/I/6177OFZeH8L._AC_SL1024_.jpg",
+   "estoque": "Em estoque",
+   "comprar": true
+  },
+  {
+   "n": null,
+   "grupo": "",
+   "asin": "B0DCW9KPX5",
+   "nome": "Sandalia Pegada Em Couro Ref 134203-03 Preto 044",
+   "titulo": "Sandalia Pegada Em Couro Ref 134203-03 Preto 044",
+   "preco": "R$147,06",
+   "nota": "4,7",
+   "avaliacoes": "64",
+   "img": "https://m.media-amazon.com/images/I/51FfpxVA5kL._AC_SL1200_.jpg",
+   "estoque": "Em estoque",
+   "comprar": true
+  },
+  {
+   "n": null,
+   "grupo": "",
+   "asin": "B0B6D3VLQ8",
+   "nome": "Cadeira de Praia Reclinável Tramontina Bali Baixa em Alumínio com Asse",
+   "titulo": "Cadeira de Praia Reclinável Tramontina Bali Baixa em Alumínio com Assento Azul",
+   "preco": "R$119,90",
+   "nota": "4,4",
+   "avaliacoes": "498",
+   "img": "https://m.media-amazon.com/images/I/516kN-H5RJL._AC_SL1000_.jpg",
+   "estoque": "Em estoque",
+   "comprar": true
+  },
+  {
+   "n": null,
+   "grupo": "",
+   "asin": "B01FCZXC20",
+   "nome": "Óculos de Sol Ray-Ban Justin RB4165L Masculino",
+   "titulo": "Óculos de Sol Ray-Ban Justin RB4165L Masculino",
+   "preco": "R$549,90",
+   "nota": "4,6",
+   "avaliacoes": "214",
+   "img": "https://m.media-amazon.com/images/I/51mgmZdqsZL._AC_SL1500_.jpg",
+   "estoque": "Somente 2 em estoque.",
+   "comprar": true
+  },
+  {
+   "n": null,
+   "grupo": "",
+   "asin": "B0G728BXR5",
+   "nome": "Chapéu Panamá De Juta Natural Praiano Verão Feminino Masculino Agro Co",
+   "titulo": "Chapéu Panamá De Juta Natural Praiano Verão Feminino Masculino Agro Conforto Leve Estilo Australiano",
+   "preco": "R$81,69",
+   "nota": "4,5",
+   "avaliacoes": "2",
+   "img": "https://m.media-amazon.com/images/I/7130asPI3GL._AC_SL1200_.jpg",
+   "estoque": "Em estoque",
+   "comprar": true
+  },
+  {
+   "n": null,
+   "grupo": "",
+   "asin": "B089GY3C7J",
+   "nome": "Relógio Orient Masculino",
+   "titulo": "Relógio Orient Masculino",
+   "preco": "R$284,05",
+   "nota": "4,8",
+   "avaliacoes": "88",
+   "img": "https://m.media-amazon.com/images/I/61icZCq12ML._AC_SL1200_.jpg",
+   "estoque": "Em estoque",
+   "comprar": true
+  }
+ ],
+ "buscas": {
+  "binoculo 10x42 profissional": [
+   {
+    "asin": "B07Y4MNGW8",
+    "t": "Binóculos 10 x 42 para adultos – Binóculos profissionais HD com lentes prisma BAK4 para observação de pássaros, caça, viagens, esportes, cruzeiro, com bolsa de transporte (500 g)",
+    "p": "R$ 284,39",
+    "r": "4,5",
+    "patro": false
+   },
+   {
+    "asin": "B07MFQN6LH",
+    "t": "Binóculo Lelong De Longo Alcance 20x50 Com Estojo le-2052",
+    "p": "R$ 119,06",
+    "r": "4,6",
+    "patro": false
+   },
+   {
+    "asin": "B004P1IMFA",
+    "t": "Binóculos Outland X, 10x42, Celestron – Impermeável e à prova de neblina – Binóculos para adultos – Ótica multi-revestida e prismas BaK-4 – Proteção de borracha",
+    "p": "R$ 1.212,21",
+    "r": "4,4",
+    "patro": false
+   },
+   {
+    "asin": "B06XW2B8G5",
+    "t": "BEBANG Binóculos para adultos 10 x 42 binóculos à prova d'água de alta potência para observação de pássaros, caça, viagens, observação de estrelas, esportes, vida selvagem, gama de visão clara e",
+    "p": "R$ 314,52",
+    "r": "4,4",
+    "patro": false
+   },
+   {
+    "asin": "B09NX4LRJX",
+    "t": "Gosky Binóculos HD 10 x 42 para adultos com adaptador de telefone, binóculos de alta potência com prisma BAK4 e lente FMC, binóculo à prova d'água para observação de pássaros, caça, viagens, esportes",
+    "p": "R$ 774,28",
+    "r": "4,5",
+    "patro": false
+   },
+   {
+    "asin": "B0D2YFNF58",
+    "t": "National Geographic Binóculos de Prisma de Teto À Prova D'água 10x42 Totalmente Multirrevestidos para Adultos com Arnês para Observação de Pássaros, Caça, Caminhadas, Atividades ao Ar Livre",
+    "p": "R$ 521,41",
+    "r": "4,7",
+    "patro": false
+   },
+   {
+    "asin": "B09841HG7D",
+    "t": "Bushnell Binóculos H2O 10 x 42 mm, binóculos à prova d'água e à prova de neblina para passeios de barco, caminhadas e acampamento, vários",
+    "p": "R$ 1.078,91",
+    "r": "4,5",
+    "patro": false
+   },
+   {
+    "asin": "B0FCF64FCN",
+    "t": "Binóculos SVBONY SV202 10x42 ED atualizados, com ED lentes objetivas, sistema óptico BAK4 e FMC, ângulo de visão amplo de 8°+, à prova d'água IPX7 para uso em qualquer clima",
+    "p": "R$ 1.308,68",
+    "r": "4,9",
+    "patro": false
+   }
+  ],
+  "maleta de pesca kit completo vara molinete": [
+   {
+    "asin": "B0FHHKSTT5",
+    "t": "Mochila Genérica de 42L para Equipamentos de Pesca, Bolsa de Pesca, Mochila de Pesca com Suportes de Vara, Preta, 25.5 * 36.5 * 45.5CM",
+    "p": "R$ 289,74",
+    "r": "4,4",
+    "patro": true
+   },
+   {
+    "asin": "B0DPXVV66G",
+    "t": "KIT DE PESCA PESCARIA PESADA MOLINETE 5000 15 ROLAMENTOS VARA MACIÇA 1.80M 40LB - 2 PARTES - PEIXES ATE 30KG - PEIXES DE COURO - PINTADO - DOURADO - PACÚ - REFORCADO - COMPLETO",
+    "p": "R$ 194,75",
+    "r": "4,6",
+    "patro": true
+   },
+   {
+    "asin": "B0HF16LHG2",
+    "t": "Kit Pesca Completo com Vara Molinete e Acessórios",
+    "p": "R$ 118,75",
+    "r": "5,0",
+    "patro": false
+   },
+   {
+    "asin": "B0H6CPHM8Q",
+    "t": "Kit De Pesca Completo 1 Vara 1,70m + 1 Molinete + Itens",
+    "p": "R$ 75,04",
+    "r": "5,0",
+    "patro": false
+   },
+   {
+    "asin": "B0HR1K2GKK",
+    "t": "Kit de Pesca Completo Summer 2 Varas 1,20 m 10 kg + 2 Molinetes com Linha, Canivete, Isca Artificial, Anzóis, Boias e Chumbos",
+    "p": "R$ 132,90",
+    "r": "5,0",
+    "patro": false
+   },
+   {
+    "asin": "B0FHJM2TGK",
+    "t": "Kit Pesca, Kit Pesca Completo, Completo 2 Varas, Vara de Pesca Telescopica, Vara de Pesca com Molinete Profissional",
+    "p": "R$ 218,49",
+    "r": "4,4",
+    "patro": false
+   },
+   {
+    "asin": "B08L7ZVRMS",
+    "t": "Kit Pescaria Completo Infantil Vara Molinete Maleta Ração",
+    "p": "R$ 115,80",
+    "r": "5,0",
+    "patro": false
+   },
+   {
+    "asin": "B0CZC4CJ1B",
+    "t": "Pesca Brasil, Maleta de Pesca 401608 Possui Divisórias e Tampa com Trava, Ideal para Iscas Anzóis e Giradores, Azul",
+    "p": "R$ 64,92",
+    "r": "5,0",
+    "patro": true
+   }
+  ],
+  "kit ferramentas jardinagem presente maleta": [
+   {
+    "asin": "B0FRHQJH5L",
+    "t": "Kit Jardinagem 4 Peças com Luva Preta Antiderrapante para Plantas",
+    "p": "R$ 39,87",
+    "r": "4,9",
+    "patro": true
+   },
+   {
+    "asin": "B0G4T8ZLNZ",
+    "t": "Kit Jardinagem 4 Peças com Luva Branca, 2 Pás e Garfo Cultivador",
+    "p": "R$ 39,87",
+    "r": "4,6",
+    "patro": true
+   },
+   {
+    "asin": "B0C8JQS1DB",
+    "t": "Tramontina, Kit Para Jardinagem com Bolsa De Lona 13 Peças",
+    "p": "R$ 237,48",
+    "r": "4,6",
+    "patro": false
+   },
+   {
+    "asin": "B09CV7N8B8",
+    "t": "Kit de Ferramentas de Jardinagem 10 Peças Maleta - AMOVO Fox Garden - Metal - Verde - GARDEN_TOOL_SET",
+    "p": "R$ 123,49",
+    "r": "4,6",
+    "patro": false
+   },
+   {
+    "asin": "B076N2S8FV",
+    "t": "Sparta Maleta de ferramentas kit com 129 peças",
+    "p": "R$ 84,53",
+    "r": "4,7",
+    "patro": false
+   },
+   {
+    "asin": "B076M7K6SM",
+    "t": "Tramontina Conjunto Para Jardinagem Metálico Com Cabo De Madeira 3 Peças",
+    "p": "R$ 35,55",
+    "r": "4,8",
+    "patro": false
+   },
+   {
+    "asin": "B0BBJPCMQM",
+    "t": "Kit de Ferramentas em Maleta Sparta, 165 Peças",
+    "p": "R$ 121,65",
+    "r": "4,8",
+    "patro": false
+   },
+   {
+    "asin": "B08Y7WHH6Z",
+    "t": "Jogo Jardinagem 11 Peças Grama Corta Galho Pá Poda Maleta Madeira Verde",
+    "p": "R$ 123,49",
+    "r": "4,7",
+    "patro": false
+   }
+  ],
+  "domino profissional estojo de luxo": [
+   {
+    "asin": "B0H17VFGS4",
+    "t": "Jogo de Dominó Profissional Clássico de osso LUXO com 28 Peças, Estilo Marfim, Bordas Arredondadas, Acompanha Estojo | Para Todas as Idades estojo com CORES SORTIDAS",
+    "p": "R$ 29,99",
+    "r": "4,4",
+    "patro": true
+   },
+   {
+    "asin": "B0HFFH8461",
+    "t": "Jogo de Dominó Luxo 28 Peças Grandes em Melamina 11mm com Case de Couro",
+    "p": "R$ 85,40",
+    "r": "5,0",
+    "patro": false
+   },
+   {
+    "asin": "B0H7268Z8G",
+    "t": "Dominó 12mm Dupla Face com Pino em Metal Jogo tradicional Estlojo Lata Luxo",
+    "p": "R$ 85,40",
+    "r": "5,0",
+    "patro": false
+   },
+   {
+    "asin": "B0HMGNQKJC",
+    "t": "Jogo de Dominó Clássico 28 Peças com Caixa de Madeira Luxo",
+    "p": "R$ 85,40",
+    "r": "5,0",
+    "patro": false
+   },
+   {
+    "asin": "B096HGYWFB",
+    "t": "Dominó de trem mexicano para varanda frontal (estojo de luxo)",
+    "p": "R$ 271,68",
+    "r": "4,5",
+    "patro": false
+   },
+   {
+    "asin": "B018A04NO0",
+    "t": "CHH Double 15 Numbered Mexican Train & Chicken Dominoes, 136-Piece Case Set",
+    "p": "R$ 1.488,65",
+    "r": "4,7",
+    "patro": false
+   },
+   {
+    "asin": "B0BTFT295Y",
+    "t": "Double 6 Large Black Domino Set - Black Case",
+    "p": "R$ 909,91",
+    "r": "4,8",
+    "patro": false
+   },
+   {
+    "asin": "B08FCRW89W",
+    "t": "Spin Master Games Legacy Deluxe Double-6 Dominós, clássico jogo de tabuleiro original conjunto de 28 dominós em madeira forrada de luxo duplo 6 dominós duplo 6 dominós",
+    "p": "R$ 426,88",
+    "r": "4,6",
+    "patro": false
+   }
+  ],
+  "canivete multifuncional alicate leatherman": [
+   {
+    "asin": "B0FD32D8Z2",
+    "t": "Alicate multiuso 33 em 1 de aço inoxidável multiuso, chave de fenda, faca de bolso damasco, estojo de nylon para sobrevivência ao ar livre, acampamento, caminhada, reparo simples",
+    "p": "R$ 414,84",
+    "r": "4,5",
+    "patro": false
+   },
+   {
+    "asin": "B0FFK74DS3",
+    "t": "DEWALT Multiferramenta 11 em 1 com bainha – Ferramenta de bolso dobrável com faca, alicate, chaves de fenda, serra, lata e abridor de garrafas – Ferramenta EDC compacta para construção, comércio e uso",
+    "p": "R$ 188,47",
+    "r": "4,7",
+    "patro": false
+   },
+   {
+    "asin": "B0GDYM783Z",
+    "t": "ROCKTOL Alicate multiferramenta Gen-R RB, lâmina VG10, multiferramenta 27 em 1, faca de bolso EDC, acabamento preto retrô, chave de fenda de precisão, gancho para caça, mochila, caminhada, acampamento",
+    "p": "R$ 526,16",
+    "r": "4,5",
+    "patro": false
+   },
+   {
+    "asin": "B0DQP314P9",
+    "t": "Multitool, 28em 1 Alicate Multifuncional, Ferramenta MúLtipla, Aço Inoxidável Multiferramenta, Presente para Homens, Kit de Ferramentas de Acampamento Versátil, Canivete Suiço, Canivete Multiuso",
+    "p": "R$ 129,10",
+    "r": "4,7",
+    "patro": false
+   },
+   {
+    "asin": "B006M9NIDO",
+    "t": "Canivete Alicate Tático Gerber Dime Multi Tool - 30-000469",
+    "p": "R$ 262,46",
+    "r": "4,4",
+    "patro": false
+   },
+   {
+    "asin": "B00V8IMTBG",
+    "t": "STANLEY Alicate Multiferramentas 16 em 1 92-841",
+    "p": "R$ 68,78",
+    "r": "4,6",
+    "patro": false
+   },
+   {
+    "asin": "B0HFQTBV9T",
+    "t": "SQT Alicate multiferramenta 20 em 1 2048-C multiferramenta de aço | Ferramenta EDC dobrável com clipe de bolso para acampamento, caminhada, pesca, reparo ao ar livre e transporte diário",
+    "p": "R$ 302,67",
+    "r": "4,6",
+    "patro": false
+   },
+   {
+    "asin": "B07P6HNDYX",
+    "t": "LEATHERMAN, Multiferramenta de bolso K4 EDC GRÁTIS com faca, trava magnética, alças de alumínio e clipe de bolso, construído nos EUA, prata (K4X com lâmina serrilhada)",
+    "p": "R$ 1.031,14",
+    "r": "4,6",
+    "patro": false
+   }
+  ],
+  "livro pai me conta sua historia": [
+   {
+    "asin": "8543107792",
+    "t": "Pai, me conta a sua história? (Tesouros de família): Um livro para dar e receber de volta",
+    "p": "R$ 56,90",
+    "r": "4,9",
+    "patro": false
+   },
+   {
+    "asin": "B09SGSZ3KG",
+    "t": "Kit Pai e Mãe, Me Conta Sua História ? Capa Dura - 2 Livros",
+    "p": "R$ 113,80",
+    "r": "4,8",
+    "patro": false
+   },
+   {
+    "asin": "8543106702",
+    "t": "Mãe, me conta a sua história? (Tesouros de família): Um livro para dar e receber de volta",
+    "p": "R$ 56,90",
+    "r": "4,9",
+    "patro": false
+   },
+   {
+    "asin": "6582817043",
+    "t": "Pai, me conta a sua história",
+    "p": "R$ 35,90",
+    "r": "5,0",
+    "patro": false
+   },
+   {
+    "asin": "6584954811",
+    "t": "Pai, quero ouvir sobre sua vida: Um diário para pais compartilharem sua história com amor",
+    "p": "R$ 39,30",
+    "r": "5,0",
+    "patro": false
+   },
+   {
+    "asin": "6555641576",
+    "t": "Mãe e pai, me contem a minha história? (Tesouros de família): Um livro para dar e receber de volta",
+    "p": "R$ 54,71",
+    "r": "4,9",
+    "patro": false
+   },
+   {
+    "asin": "8543106710",
+    "t": "Vó, me conta a sua história? (Tesouros de família): Um livro para dar e receber de volta",
+    "p": "R$ 53,10",
+    "r": "4,9",
+    "patro": false
+   },
+   {
+    "asin": "6555644133",
+    "t": "Para meu pai (Um livro sobre nós): 3",
+    "p": "R$ 39,80",
+    "r": "4,8",
+    "patro": false
+   }
+  ],
+  "album de fotos 500 fotos capa couro": [
+   {
+    "asin": "B0HGNS542D",
+    "t": "Album Couro 10x15 500 Fotos Alegre Familia Amigos Colorido Premium Top",
+    "p": "R$ 75,04",
+    "r": "5,0",
+    "patro": true
+   },
+   {
+    "asin": "B0HGP93NJD",
+    "t": "Album Couro 10x15 500 Fotos Alegre Familia Amigos Colorido Premium Top (Azul)",
+    "p": "R$ 75,04",
+    "r": "5,0",
+    "patro": false
+   },
+   {
+    "asin": "B0HGHV5YY9",
+    "t": "Album Couro 10x15 500 Fotos Alegre Familia Amigos Colorido Premium Top (Roxo)",
+    "p": "R$ 75,04",
+    "r": "5,0",
+    "patro": false
+   },
+   {
+    "asin": "B0FM4XDJB6",
+    "t": "Álbum de Fotos 500 Fotos 10x15 Capa Lisa (Areia)",
+    "p": "R$ 56,90",
+    "r": "4,5",
+    "patro": false
+   },
+   {
+    "asin": "B0GT62RZ3V",
+    "t": "Álbum de Fotos 512 Fotos 10x15, Família, Preto Fosco, Folhas Plástico Transparente, com Memo para Descrição (HISTORIAS)",
+    "p": "R$ 58,80",
+    "r": "4,8",
+    "patro": false
+   },
+   {
+    "asin": "B07V959Y1P",
+    "t": "Álbum de Fotos ICAL, Clássico 409, 10x15, 200 Fotos",
+    "p": "R$ 61,40",
+    "r": "4,7",
+    "patro": false
+   },
+   {
+    "asin": "B0GHSYLQQM",
+    "t": "Álbum de Fotos Pocket Formato10x15cm Capacidade 120 Fotos Capa Dura Plastificada e Plástico Transparente (Preto)",
+    "p": "R$ 20,59",
+    "r": "4,6",
+    "patro": false
+   },
+   {
+    "asin": "B0DM9PLZJM",
+    "t": "Álbum de Fotos Ical, Floral, 10x15cm, 500 Fotos",
+    "p": "R$ 84,59",
+    "r": "4,7",
+    "patro": false
+   }
+  ],
+  "porta retrato digital wifi": [
+   {
+    "asin": "B0CSDR9S3Z",
+    "t": "Porta-retrato Digital Grande TIKVITO 39,6 cm WiFi Eletrônico Inteligente com Tela IPS de Toque de 15,6 Polegadas 32GB 1920x1080 Para Montagem na Parede Rotação Automática iOS",
+    "p": "R$ 1.329,88",
+    "r": "4,4",
+    "patro": true
+   },
+   {
+    "asin": "B0GT2VXTCJ",
+    "t": "Porta-retratos Digital 10,1 Polegadas com Tela Sensível ao Toque HD IPS",
+    "p": "R$ 426,64",
+    "r": "5,0",
+    "patro": false
+   },
+   {
+    "asin": "B0HHRJP7WM",
+    "t": "LucZeng Porta-Retrato Digital 10,1 Polegadas IPS HD 1280x800",
+    "p": "R$ 360,05",
+    "r": "5,0",
+    "patro": false
+   },
+   {
+    "asin": "B0DWWFQPZ9",
+    "t": "Porta-retrato digital Frameo com tela IPS HD de 10 polegadas e 1280x800, porta-retrato digital Wi-Fi com memória interna de 32GB, suporte para até 1TB, rotação automática e montagem na parede, envie",
+    "p": "R$ 466,52",
+    "r": "4,4",
+    "patro": false
+   },
+   {
+    "asin": "B09T355RD7",
+    "t": "Frameo Porta-Retratos Digital Wifi de 10,1\", Porta-Retratos Digital Inteligente Em Nuvem Hd 1280 * 800Ips, Armazenamento de 32 Gb, Montável Na Parede, Rotação Automática, Fácil de Compartilhar Fo",
+    "p": "R$ 380,16",
+    "r": "4,6",
+    "patro": false
+   },
+   {
+    "asin": "B0GTGFSLXY",
+    "t": "Porta-Retrato Digital 10 Polegadas, com Controle Remoto, Suporte a MP3, WMA, JPEG e AVI",
+    "p": "R$ 322,05",
+    "r": "5,0",
+    "patro": false
+   },
+   {
+    "asin": "B0DFPC3HSR",
+    "t": "RCA Moldura digital WiFi de 10,1 polegadas, molduras eletrônicas de armazenamento de 32 GB, tela sensível ao toque HD IPS, moldura WiFi/rotação automática/montagem na parede, fácil configuração no",
+    "p": "R$ 337,45",
+    "r": "4,7",
+    "patro": false
+   },
+   {
+    "asin": "B0GT2VXTCJ",
+    "t": "Porta-retratos Digital 10,1 Polegadas com Tela Sensível ao Toque HD IPS",
+    "p": "R$ 426,64",
+    "r": "5,0",
+    "patro": true
+   }
+  ],
+  "camera instantanea instax mini": [
+   {
+    "asin": "B004U7JYS8",
+    "t": "Filme Instax Mini com 10 Fotos, Fujifilm",
+    "p": "R$ 63,43",
+    "r": "4,8",
+    "patro": true
+   },
+   {
+    "asin": "B0HKXH3KJR",
+    "t": "KIT CÂMERA INSTAX MINI 13 DREAMY PURPLE COM PACK 10 FOTOS PASTEL GALAXY BOLSA LILÁS TIE DYE E PHOTO TAG",
+    "p": "R$ 674,49",
+    "r": "5,0",
+    "patro": false
+   },
+   {
+    "asin": "B0BX8V5SDW",
+    "t": "CAMERA INSTAX MINI 12 LILAS CANDY",
+    "p": "R$ 453,15",
+    "r": "4,8",
+    "patro": false
+   },
+   {
+    "asin": "B0BX8XKNYK",
+    "t": "CAMERA INSTAX MINI 12 BRANCO MARFIM",
+    "p": "R$ 436,99",
+    "r": "4,8",
+    "patro": false
+   },
+   {
+    "asin": "B0G5NZ82TJ",
+    "t": "Câmera instax mini 13 Dreamy Purple",
+    "p": "R$ 513,85",
+    "r": "4,7",
+    "patro": false
+   },
+   {
+    "asin": "B0HKXL1YVJ",
+    "t": "KIT CÂMERA INSTAX MINI 13 CANDY PINK COM PACK 10 FOTOS PASTEL GALAXY BOLSA ROSA TIE DYE E PHOTO TAG",
+    "p": "R$ 651,00",
+    "r": "5,0",
+    "patro": false
+   },
+   {
+    "asin": "B0HKY2DWP1",
+    "t": "KIT CÂMERA INSTAX MINI 13 CLAY WHITE COM PACK 10 FOTOS PASTEL GALAXY BOLSA BRANCA TIE DYE E PHOTO TAG",
+    "p": "R$ 662,15",
+    "r": "5,0",
+    "patro": false
+   },
+   {
+    "asin": "B0G5NZV7SV",
+    "t": "Câmera instax mini 13 Clay White",
+    "p": "R$ 505,90",
+    "r": "4,7",
+    "patro": false
+   }
+  ],
+  "toca discos vitrola maleta retro": [
+   {
+    "asin": "B0HCBQWQM7",
+    "t": "VEDO Toca-Discos Retro, Bluetooth 5.4, com Alto-Falantes, RPM 33/45 / 78, Conversor AUX, Entradas AUX, RCA e LP, Design Leve e Alça Portátil, Madeira Elegante, Escolha dos Amantes da Música, Verde",
+    "p": "R$ 398,05",
+    "r": "4,8",
+    "patro": true
+   },
+   {
+    "asin": "B0HPF4CVLB",
+    "t": "VEDO Toca-Discos 10 em 1, BT 5.3, Giradiscos 3 Velocidades (33/45/78 RPM), Conversor LP, CD em formato MP3, Cassete, Rádio FM - Madeira Mogno| Presente Retro Para Colecionadores, 110V/220V, Preto",
+    "p": "R$ 901,59",
+    "r": "5,0",
+    "patro": true
+   },
+   {
+    "asin": "B0FL7VG76J",
+    "t": "Toca Disco Vinil, Vitrola, Equipado com Porta USB, Saída para Fones de Ouvido, com Função Alto-Falantes, Compatível com Discos de 7, 10 e 12 Polegadas, Tocador de Vinil, Toca Discos, Bivolt, Preto",
+    "p": "R$ 449,99",
+    "r": "4,5",
+    "patro": true
+   },
+   {
+    "asin": "B08DFD5NFZ",
+    "t": "RETRO Pulse SUITCASE VITROLA 5W BT/AUX/USB – SP364",
+    "p": "R$ 499,00",
+    "r": "4,6",
+    "patro": false
+   },
+   {
+    "asin": "B00Z0IBLH8",
+    "t": "Victrola VSC-550BT-Red Journey Bluetooth Mala de 3 velocidades toca-discos vermelha",
+    "p": "R$ 803,05",
+    "r": "4,5",
+    "patro": false
+   },
+   {
+    "asin": "B0F8QV2DJC",
+    "t": "Toca-discos de 3 velocidades Bluetooth portátil para mala de viagem com alto-falantes embutidos, toca-discos de áudio aprimorado, couro PU, vintage, toca-discos",
+    "p": "R$ 936,47",
+    "r": "4,4",
+    "patro": false
+   },
+   {
+    "asin": "B0BJ35JHXN",
+    "t": "Vitrola Retro Toca disco Bluetooth USB Pulse Morrison - SP613",
+    "p": "R$ 493,99",
+    "r": "4,6",
+    "patro": false
+   },
+   {
+    "asin": "B0BHXHKMRS",
+    "t": "Raveo Vitrola Studio MAPLE com Toca-discos, Rádio FM, USB, saída auxiliar e fone de ouvido e tecnologia de conexão Bluetooth., Cor: MARROM",
+    "p": "R$ 649,00",
+    "r": "4,7",
+    "patro": false
+   }
+  ],
+  "bolsa de viagem couro masculina": [
+   {
+    "asin": "B0HN3N7ZJP",
+    "t": "Genérico",
+    "p": "R$ 136,80",
+    "r": "5,0",
+    "patro": true
+   },
+   {
+    "asin": "B09ZKK57SC",
+    "t": "Le Voyage",
+    "p": "R$ 176,60",
+    "r": "4,9",
+    "patro": true
+   },
+   {
+    "asin": "B09ZK7WYSQ",
+    "t": "Le Voyage",
+    "p": "R$ 170,90",
+    "r": "4,8",
+    "patro": true
+   },
+   {
+    "asin": "B09ZRW4V4T",
+    "t": "Le Voyage",
+    "p": "R$ 493,90",
+    "r": "5,0",
+    "patro": false
+   },
+   {
+    "asin": "B09JZVP1DT",
+    "t": "Galvani",
+    "p": "R$ 461,41",
+    "r": "5,0",
+    "patro": false
+   },
+   {
+    "asin": "B0D9MN8FTP",
+    "t": "Galvani",
+    "p": "R$ 567,91",
+    "r": "5,0",
+    "patro": false
+   },
+   {
+    "asin": "B0G3SQCYNK",
+    "t": "Genérico",
+    "p": "R$ 246,90",
+    "r": "5,0",
+    "patro": false
+   },
+   {
+    "asin": "B0836HNJWC",
+    "t": "Baosha",
+    "p": "R$ 520,56",
+    "r": "4,6",
+    "patro": false
+   }
+  ],
+  "necessaire masculina couro": [
+   {
+    "asin": "B0FL2YHF3F",
+    "t": "Capiau",
+    "p": "R$ 123,40",
+    "r": "5,0",
+    "patro": true
+   },
+   {
+    "asin": "B0CCBS5XFF",
+    "t": "Necessaire Masculina Organizador P/Viagem Couro Legítimo Marrom",
+    "p": "R$ 142,40",
+    "r": "4,6",
+    "patro": true
+   },
+   {
+    "asin": "B0CCBR8WF6",
+    "t": "Necessaire Masculina Organizador P/viagem Couro Legítimo (MARROM)",
+    "p": "R$ 142,40",
+    "r": "4,5",
+    "patro": true
+   },
+   {
+    "asin": "B0GYZL92P1",
+    "t": "Genérico",
+    "p": "R$ 34,89",
+    "r": "4,6",
+    "patro": true
+   },
+   {
+    "asin": "B0HHWC2XPF",
+    "t": "Genérico",
+    "p": "R$ 39,87",
+    "r": "4,7",
+    "patro": false
+   },
+   {
+    "asin": "B0FLM3PMRK",
+    "t": "MONOLO",
+    "p": "R$ 170,90",
+    "r": "4,6",
+    "patro": false
+   },
+   {
+    "asin": "B0HK8JPHBP",
+    "t": "Genérico",
+    "p": "R$ 52,69",
+    "r": "4,4",
+    "patro": false
+   },
+   {
+    "asin": "B0GYZL92P1",
+    "t": "Genérico",
+    "p": "R$ 34,89",
+    "r": "4,6",
+    "patro": false
+   }
+  ],
+  "travesseiro de pescoco viagem memory foam": [
+   {
+    "asin": "B0H3QS1T4R",
+    "t": "Travesseiro de Pescoço para viagem Memory Foam com Capa em Poliéster | Desing Ergonômico - Silent (Rosa)",
+    "p": "R$ 77,99",
+    "r": "4,4",
+    "patro": true
+   },
+   {
+    "asin": "B0GWNKLR41",
+    "t": "Almofada de Pescoço 360° Ajustável com Espuma de Memória | Cor Cinza",
+    "p": "R$ 47,40",
+    "r": "4,5",
+    "patro": true
+   },
+   {
+    "asin": "B0H7MC64W4",
+    "t": "Almofada de Pescoço, Travesseiro Viagem, 360° Espuma Memória",
+    "p": "R$ 109,99",
+    "r": "5,0",
+    "patro": true
+   },
+   {
+    "asin": "B0FPTL27ZG",
+    "t": "Almofada de Pescoço U em Espuma de Memória para Viagem | Cor Preto",
+    "p": "R$ 61,65",
+    "r": "4,6",
+    "patro": true
+   },
+   {
+    "asin": "B0H3QWXBFC",
+    "t": "Travesseiro de Pescoço para viagem Memory Foam com Capa em Poliéster | Desing Ergonômico - Silent (Azul Marinho)",
+    "p": "R$ 77,99",
+    "r": "4,4",
+    "patro": false
+   },
+   {
+    "asin": "B0H3QYKHYX",
+    "t": "Travesseiro de Pescoço para viagem Memory Foam com Capa em Poliéster | Desing Ergonômico - Silent (Cinza)",
+    "p": "R$ 77,99",
+    "r": "4,4",
+    "patro": false
+   },
+   {
+    "asin": "B0GWNCSZJ8",
+    "t": "Almofada de Pescoço 360° Ajustável com Espuma de Memória | Cor Preto",
+    "p": "R$ 47,40",
+    "r": "4,5",
+    "patro": false
+   },
+   {
+    "asin": "B0HQQ3G4NB",
+    "t": "Almofada de Pescoço com Bolso em U Travesseiro Cervical para Viagem e Avião",
+    "p": "R$ 38,85",
+    "r": "4,7",
+    "patro": false
+   }
+  ],
+  "mala de bordo rigida": [
+   {
+    "asin": "B07QN1H9TK",
+    "t": "Santino",
+    "p": "R$ 379,05",
+    "r": "4,7",
+    "patro": true
+   },
+   {
+    "asin": "B0GTXPV4XB",
+    "t": "Santino",
+    "p": "R$ 379,99",
+    "r": "4,4",
+    "patro": true
+   },
+   {
+    "asin": "B089J6MGB2",
+    "t": "Santino",
+    "p": "R$ 315,40",
+    "r": "4,6",
+    "patro": true
+   },
+   {
+    "asin": "B0D84J12QW",
+    "t": "Santino",
+    "p": "R$ 312,55",
+    "r": "4,5",
+    "patro": true
+   },
+   {
+    "asin": "B0H9JN7WQQ",
+    "t": "Genérico",
+    "p": "R$ 161,40",
+    "r": "4,5",
+    "patro": false
+   },
+   {
+    "asin": "B0DHHW695K",
+    "t": "Vincs",
+    "p": "R$ 190,00",
+    "r": "4,5",
+    "patro": false
+   },
+   {
+    "asin": "B0H9JSH1GT",
+    "t": "Genérico",
+    "p": "R$ 161,40",
+    "r": "4,5",
+    "patro": false
+   },
+   {
+    "asin": "B0HJJSPHN3",
+    "t": "Genérico",
+    "p": "R$ 199,40",
+    "r": "4,7",
+    "patro": false
+   }
+  ],
+  "kit chimarrao presente cuia bomba garrafa": [
+   {
+    "asin": "B0G6151BV1",
+    "t": "Kit Chimarrão com Erva 1Kg Garrafa Térmica 1,8L Inox Cuia Porongo Bomba Inox 23 CM (TRADICIONAL)",
+    "p": "R$ 189,76",
+    "r": "5,0",
+    "patro": false
+   },
+   {
+    "asin": "B0H73K4J4T",
+    "t": "Kit Cuia Chimarrão Preta Verniz e Bomba Inox Preta, Design Moderno, Uso Diário ou Presente",
+    "p": "R$ 75,99",
+    "r": "5,0",
+    "patro": false
+   },
+   {
+    "asin": "B0H7T9253V",
+    "t": "Barão de Cotegipe Kit Chimarrão Completo com Erva-Mate 1kg",
+    "p": "R$ 64,12",
+    "r": "5,0",
+    "patro": false
+   },
+   {
+    "asin": "B0H9V2VJP1",
+    "t": "kit Cuia de Chimarrão com Bomba Inox Cavalo 23 cm",
+    "p": "R$ 63,65",
+    "r": "5,0",
+    "patro": false
+   },
+   {
+    "asin": "B0H1XTP617",
+    "t": "Kit Cuia Chimarrão Branca e Bomba Inox Nossa Senhora, Design Moderno, Uso Diário ou Presente",
+    "p": "R$ 75,99",
+    "r": "5,0",
+    "patro": false
+   },
+   {
+    "asin": "B0H9ZQ41RC",
+    "t": "kit Cuia de Chimarrão Resina Cavalo e Bomba cavalo Inox",
+    "p": "R$ 56,05",
+    "r": "5,0",
+    "patro": false
+   },
+   {
+    "asin": "B0H845TN5L",
+    "t": "Kit Cuia Chimarrão Preta e Bomba Inox Cavalo Crioulo, Design Moderno, Uso Diário ou Presente",
+    "p": "R$ 75,99",
+    "r": "5,0",
+    "patro": false
+   },
+   {
+    "asin": "B0CHDB8X52",
+    "t": "Kit De Tereré Cuia Térmica Parede Dupla De Alumínio 300ml Bomba De Inox Polida Mola Externa Old Barn Cor:Chumbo",
+    "p": "R$ 68,68",
+    "r": "4,5",
+    "patro": false
+   }
+  ],
+  "taça de cerveja jogo presente": [
+   {
+    "asin": "B08DT66C7L",
+    "t": "RUVOLO, Taça de Vidro, Taça para Cerveja Claras 380ml 6 Peças",
+    "p": "R$ 75,04",
+    "r": "4,9",
+    "patro": true
+   },
+   {
+    "asin": "B08DRXLZVG",
+    "t": "Ruvolo, Kit 6 Taça para Cerveja de Vidro Barcelona Logos, Kit Taças de Vidro Estampadas Cerveja Bar 370 ml",
+    "p": "R$ 75,04",
+    "r": "4,7",
+    "patro": true
+   },
+   {
+    "asin": "B08DRXLZVG",
+    "t": "Ruvolo, Kit 6 Taça para Cerveja de Vidro Barcelona Logos, Kit Taças de Vidro Estampadas Cerveja Bar 370 ml",
+    "p": "R$ 75,04",
+    "r": "4,7",
+    "patro": false
+   },
+   {
+    "asin": "B08DRVSMMF",
+    "t": "Ruvolo, Jogo de Taça Beer Master para Cerveja, Taça de Vidro Estampado 380ml",
+    "p": "R$ 29,99",
+    "r": "4,8",
+    "patro": false
+   },
+   {
+    "asin": "B0FW7L7C4S",
+    "t": "Kit de Cerveja Artesanal para Presente - Schornstein 3 Garrafas 500 ml + Taça 350 ml",
+    "p": "R$ 140,60",
+    "r": "5,0",
+    "patro": false
+   },
+   {
+    "asin": "B0G3CKQYPQ",
+    "t": "Kit de Cerveja Artesanal para Presente - Schornstein 1 Garrafas 500 ml + Taça 350 ml",
+    "p": "R$ 69,22",
+    "r": "5,0",
+    "patro": false
+   },
+   {
+    "asin": "B0F1CGKJN5",
+    "t": "Presente Degustação de Cerveja Artesanal Schornstein: Bock + Pilsen + IPA + Weiss + Taça 350 ml",
+    "p": "R$ 167,20",
+    "r": "5,0",
+    "patro": false
+   },
+   {
+    "asin": "B0F113K52D",
+    "t": "Kit Presente Cerveja Artesanal Churrasco 4 garrafas Cerveja 500 ml e Taça - Schornstein",
+    "p": "R$ 167,20",
+    "r": "5,0",
+    "patro": false
+   }
+  ],
+  "kit caipirinha presente tabua": [
+   {
+    "asin": "B0BSHCYV49",
+    "t": "Kit Caipirinha Profissional Coqueteleira 500ml 5 Peças Inox",
+    "p": "R$ 61,65",
+    "r": "4,8",
+    "patro": false
+   },
+   {
+    "asin": "B0G6Y3PNDJ",
+    "t": "Kit Caipirinha 3pcs Tabua e socador Bambu colher inox",
+    "p": "R$ 39,89",
+    "r": "5,0",
+    "patro": false
+   },
+   {
+    "asin": "B0G4WZRQ24",
+    "t": "Kit Coqueteleira Caipirinha Bar Profissional Inox 12 Peças 550ml",
+    "p": "R$ 126,32",
+    "r": "4,8",
+    "patro": false
+   },
+   {
+    "asin": "B0772X9F7D",
+    "t": "Conjunto para Caipirinha Mor, 5 Peças",
+    "p": "R$ 49,27",
+    "r": "4,9",
+    "patro": false
+   },
+   {
+    "asin": "B0HJXVJRJL",
+    "t": "Kit Caipirinha Barman 750 ML 5 Peças Caipirinha e Drinks Barman- Para Batenders, Bares, Eventos - Uso Profissional- Drinks e Coquetéis",
+    "p": "R$ 50,34",
+    "r": "5,0",
+    "patro": false
+   },
+   {
+    "asin": "B07QRMN21C",
+    "t": "Kit Caipirinha Tramontina Copo de Vidro 450mL Tábua e Amassador 3 Peças",
+    "p": "R$ 55,28",
+    "r": "4,5",
+    "patro": false
+   },
+   {
+    "asin": "B0HCXG7FWD",
+    "t": "Kit Bartender Inox com Suporte Bambu Coqueteleira 550ml",
+    "p": "R$ 94,90",
+    "r": "5,0",
+    "patro": false
+   },
+   {
+    "asin": "B0FMS5GHQK",
+    "t": "WOODBULL Kit para Caipirinha e Drinks Barman Completo com Coqueteleira – Acessórios para Bartender e Preparo de Bebidas",
+    "p": "R$ 302,14",
+    "r": "5,0",
+    "patro": false
+   }
+  ],
+  "cooler termico stanley": [
+   {
+    "asin": "B0FHLWXQ52",
+    "t": "Stanley Jug Térmica de Cream Royal 7,5 litros",
+    "p": "R$ 474,90",
+    "r": "5,0",
+    "patro": false
+   },
+   {
+    "asin": "B0CZPTP9JX",
+    "t": "Stanley Can Cooler | 295ml",
+    "p": "R$ 142,49",
+    "r": "4,8",
+    "patro": false
+   },
+   {
+    "asin": "B0F5ZGTPNZ",
+    "t": "Stanley Copo Térmico 3 em 1 com Tampa e Canudo 296ml",
+    "p": "R$ 98,54",
+    "r": "4,8",
+    "patro": false
+   },
+   {
+    "asin": "B0F5YKW8VK",
+    "t": "Stanley Copo Térmico Slim 3 em 1 com Tampa e Canudo 296ml",
+    "p": "R$ 127,94",
+    "r": "4,9",
+    "patro": false
+   },
+   {
+    "asin": "B0DBM3ZJJW",
+    "t": "Stanley All Day Julienne Mini bolsa térmica macia e lancheira 7,4 qt | Refrigerador de 20 latas com alças e alça | Refrigeração 12 horas | Bolsa de viagem isolada com zíper | Sem BPA | Quartzo rosa",
+    "p": "R$ 1.579,90",
+    "r": "4,7",
+    "patro": false
+   },
+   {
+    "asin": "B0F5ZGSCQ5",
+    "t": "Stanley Copo Térmico 3 em 1 com Tampa e Canudo Stainless Steel 296ml",
+    "p": "R$ 98,54",
+    "r": "4,9",
+    "patro": false
+   },
+   {
+    "asin": "B0F5Z692DC",
+    "t": "Stanley Copo Térmico 3 em 1 com Tampa e Canudo 296ml",
+    "p": "R$ 123,40",
+    "r": "4,8",
+    "patro": false
+   },
+   {
+    "asin": "B0F5YVHTWG",
+    "t": "Stanley Copo Térmico 3 em 1 com Tampa e Canudo Rose Quartz 296ml",
+    "p": "R$ 98,54",
+    "r": "4,9",
+    "patro": false
+   }
+  ],
+  "radio portatil retro bluetooth fm": [
+   {
+    "asin": "B0CV91X2TK",
+    "t": "Rádio Portátil Fm/Am Bluetooth Usb Bivolt E Pilha - Caixa De Som 110V/220v Vintage Antigo Retro Recarregavel (VERMELHO)",
+    "p": "R$ 89,20",
+    "r": "4,5",
+    "patro": true
+   },
+   {
+    "asin": "B0HJHPPTYM",
+    "t": "Rádio Retrô Portátil Bluetooth Recarregável AM FM SW com USB, Cartão de Memória e AUX, Vermelho com Dourado",
+    "p": "R$ 113,90",
+    "r": "4,9",
+    "patro": true
+   },
+   {
+    "asin": "B0HLT6B84Y",
+    "t": "Rádio Retrô Portátil Bluetooth AM FM SW Recarregável",
+    "p": "R$ 80,65",
+    "r": "4,8",
+    "patro": false
+   },
+   {
+    "asin": "B0HJHTHGV3",
+    "t": "Rádio Retrô Portátil Bluetooth Recarregável AM FM SW com USB, Cartão de Memória e AUX, Marrom com Dourado",
+    "p": "R$ 113,90",
+    "r": "4,9",
+    "patro": false
+   },
+   {
+    "asin": "B092LVBR5S",
+    "t": "Rádio Vintage Am Fm Sw Usb Pen Drive Aux P2 Bluetooth",
+    "p": "R$ 94,43",
+    "r": "4,5",
+    "patro": false
+   },
+   {
+    "asin": "B08YLX642D",
+    "t": "Rádio Retrô Portátil Mp3 Usb Cartão Sd Am Fm C/bluetooth (Marrom Amarelado)",
+    "p": "R$ 113,99",
+    "r": "4,6",
+    "patro": false
+   },
+   {
+    "asin": "B08YNWLHHZ",
+    "t": "Rádio Retro A3199T Lanterna Bluetooth Fm Pendrive (Vermelho)",
+    "p": "R$ 100,70",
+    "r": "4,6",
+    "patro": false
+   },
+   {
+    "asin": "B08YM2JSN1",
+    "t": "Rádio Retrô Portátil Mp3 Usb Cartão Sd Am Fm C/bluetooth (Vermelho)",
+    "p": "R$ 126,30",
+    "r": "4,6",
+    "patro": false
+   }
+  ],
+  "echo show 5": [
+   {
+    "asin": "B09B2TSNNN",
+    "t": "Echo Show 5 (Geração mais recente) | Smart display com Alexa, graves 2x mais potentes e som mais nítido | Cor Preta, com Acesso Antecipado à Alexa+",
+    "p": "R$ 628,97",
+    "r": "4,4",
+    "patro": false
+   },
+   {
+    "asin": "B09B2S9PH4",
+    "t": "Echo Show 5 (Geração mais recente) | Smart display com Alexa, graves 2x mais potentes e som mais nítido | Cor Branca, com Acesso Antecipado à Alexa+",
+    "p": "R$ 719,09",
+    "r": "4,4",
+    "patro": false
+   },
+   {
+    "asin": "B0DYC2GV1Z",
+    "t": "Amazon Echo Show 8 (Geração mais recente) - Com novo design, tela vibrante HD de 8,7\", áudio espacial e Alexa, Cor Grafite, com Acesso Antecipado à Alexa+",
+    "p": "R$ 1.999,00",
+    "r": "4,5",
+    "patro": false
+   },
+   {
+    "asin": "B0DYC5S7DK",
+    "t": "Amazon Echo Show 11 - Smart display Full HD de 11\" redesenhado com mais área de visualização, áudio espacial e Alexa, Cor Grafite, com Acesso Antecipado à Alexa+",
+    "p": "R$ 2.298,99",
+    "r": "4,5",
+    "patro": false
+   },
+   {
+    "asin": "B09Z48TGPH",
+    "t": "Suporte ajustável para Echo Show 5 (3ª geração) com porta de carregamento USB-C | Cor Preta",
+    "p": "R$ 179,00",
+    "r": "4,7",
+    "patro": false
+   },
+   {
+    "asin": "B0C7XPTW5K",
+    "t": "Echo Show 15 (Geração mais recente) | Smart display Full HD de 15,6” com Alexa, experiência Fire TV e controle remoto por voz, com Acesso Antecipado à Alexa+",
+    "p": "R$ 2.999,00",
+    "r": "4,7",
+    "patro": false
+   },
+   {
+    "asin": "B09Z445488",
+    "t": "Suporte ajustável para Echo Show 5 (3ª geração) com porta de carregamento USB-C | Cor Branca",
+    "p": "R$ 179,00",
+    "r": "4,7",
+    "patro": false
+   },
+   {
+    "asin": "B0CJ5LTXQ2",
+    "t": "Película Para Echo Show 5 3 Geração (2023) Kingshield Hydrogel",
+    "p": "R$ 40,84",
+    "r": "4,4",
+    "patro": false
+   }
+  ],
+  "fire tv stick 4k": [
+   {
+    "asin": "B0DVK166SV",
+    "t": "Amazon Fire TV Stick HD (modelo mais recente), Controle Remoto por Voz com Alexa, alimentado pela TV, com configuração simples e Acesso Antecipado à Alexa+",
+    "p": "R$ 449,00",
+    "r": "4,4",
+    "patro": false
+   },
+   {
+    "asin": "B0FH7LY3R4",
+    "t": "Roku Streaming Stick HD 2025 | Dispositivo de streaming para TV HD/FHD com controle remoto por comando de voz compatível com Alexa, Siri e Google",
+    "p": "R$ 256,40",
+    "r": "4,8",
+    "patro": false
+   },
+   {
+    "asin": "B006EWE3DI",
+    "t": "Compatível com a tampa remota Fire-TV-Stick 4K Max/3rd Gen | Estojo de controle remoto de silicone macio com cordão | Capa protetora luminosa à prova de choque para -Stick 4k Max (10 cores)",
+    "p": "R$ 20,46",
+    "r": "4,7",
+    "patro": false
+   },
+   {
+    "asin": "B0H943PRHM",
+    "t": "Controle Remoto Compatível com Fire Stick 4K Max, TV Cube e Fire Stick - Modelo Pro Iluminado com Bluetooth, Localizador de Controle e Comando de TV, Teclas atalho, botões personalizáveis - Novo",
+    "p": "R$ 74,95",
+    "r": "5,0",
+    "patro": false
+   },
+   {
+    "asin": "B0HGJ4LQVR",
+    "t": "Capa de Silicone para Controle TV Stick 4K 3ª Geração, AZUL",
+    "p": "R$ 33,66",
+    "r": "5,0",
+    "patro": false
+   },
+   {
+    "asin": "B0HGJNBZCS",
+    "t": "Capa de Silicone para Controle TV Stick 4K 3ª Geração, VERDE",
+    "p": "R$ 33,66",
+    "r": "5,0",
+    "patro": false
+   },
+   {
+    "asin": "B0HJSZ8P42",
+    "t": "Controle Remoto LELONG LE-7673 para Fiiree TV Stick Lite 4K Max 2ª 3ª Geração",
+    "p": "R$ 61,74",
+    "r": "5,0",
+    "patro": false
+   },
+   {
+    "asin": "B09L3QFG2M",
+    "t": "Fintie Capa de Silicone Para Fire Tv Stick 4K Max(2ª G)/Toshiba/Insignia/Pioneer/Fire Tv 2-Series/4-Series/Omni Series Tv Remote - Capa Antiderrapante À Prova de Choque Para Alexa Voice Remote Aprimor",
+    "p": "R$ 183,51",
+    "r": "4,7",
+    "patro": false
+   }
+  ],
+  "smartwatch tela grande gps": [
+   {
+    "asin": "B0HNN45QMB",
+    "t": "Smartwatch GPS, 3ATM, Bateria 530mAh, Tela Tátil HD 1,43\", Corpo Robusto, Relógio Smartwatch Masculino e Feminino, Chamadas Bluetooth, 100+ Modos, Bússola e Lanterna LED, Android e iOS",
+    "p": "R$ 196,63",
+    "r": "4,9",
+    "patro": true
+   },
+   {
+    "asin": "B0FQJVM2YD",
+    "t": "Bettdow SmartWatch GPS, Relogio Smartwatch Masculino e Feminino, 1,43 polegadas HD AMOLED, chamada Bluetooth, Esportivos relógio com voz por IA, Compatível com Android iOS, 2 Pulseiras (preto)",
+    "p": "R$ 305,94",
+    "r": "4,4",
+    "patro": true
+   },
+   {
+    "asin": "B0HT5TT27C",
+    "t": "Zeblaze Stratos 4 Pro Smartwatch GPS com Tela AMOLED 1,43\", Mapas Offline, ChatGPT por Voz, 170+ Modos Esportivos, Lanterna LED de Duas Cores, Chamadas Bluetooth e 5 ATM Bronze",
+    "p": "R$ 502,55",
+    "r": "5,0",
+    "patro": true
+   },
+   {
+    "asin": "B0CVCLGV1W",
+    "t": "Smartwatch Samsung Galaxy Fit3 Display 1.6\" Grafite",
+    "p": "R$ 198,55",
+    "r": "4,8",
+    "patro": false
+   },
+   {
+    "asin": "B0GXZNVQQN",
+    "t": "SmartWatch GPS FB050, Relogio Smartwatch Masculino e Feminino, 1,43 polegadas HD AMOLED, chamada Bluetooth, Esportivos relógio com voz por IA, Compatível com Android iOS, 2 Pulseiras Titânio",
+    "p": "R$ 275,34",
+    "r": "5,0",
+    "patro": false
+   },
+   {
+    "asin": "B0FY6H3HVR",
+    "t": "Bettdow Smartwatch GPS FB041, Relogio Smartwatch Feminino e Masculino,Tela HD de 1,85\", Alexa, 100 Esportes,3ATM à rova d'água, Chamada Bluetooth, Compatível com Android iOS(Preto)",
+    "p": "R$ 227,05",
+    "r": "4,5",
+    "patro": false
+   },
+   {
+    "asin": "B0GFDR29GK",
+    "t": "Bettdow SmartWatch GPS, Relogio Smartwatch Feminino e Masculino, 1,85 polegadas HD AMOLED, chamada Bluetooth, Esportivos relógio com voz por IA, Compatível com Android iOS, 2 Pulseiras (preto)",
+    "p": "R$ 275,50",
+    "r": "4,6",
+    "patro": false
+   },
+   {
+    "asin": "B0FQJVM2YD",
+    "t": "Bettdow SmartWatch GPS, Relogio Smartwatch Masculino e Feminino, 1,43 polegadas HD AMOLED, chamada Bluetooth, Esportivos relógio com voz por IA, Compatível com Android iOS, 2 Pulseiras (preto)",
+    "p": "R$ 305,94",
+    "r": "4,4",
+    "patro": false
+   }
+  ],
+  "roupao masculino atoalhado": [
+   {
+    "asin": "B0F536DH98",
+    "t": "Genérico",
+    "p": "R$ 151,90",
+    "r": "4,7",
+    "patro": true
+   },
+   {
+    "asin": "B0FGRJL3LD",
+    "t": "Kouk Authentic",
+    "p": "R$ 171,75",
+    "r": "4,7",
+    "patro": true
+   },
+   {
+    "asin": "B0GQCBMSM3",
+    "t": "WOLFF",
+    "p": "R$ 127,14",
+    "r": "4,9",
+    "patro": false
+   },
+   {
+    "asin": "B0GQC55HRT",
+    "t": "WOLFF",
+    "p": "R$ 125,99",
+    "r": "4,9",
+    "patro": false
+   },
+   {
+    "asin": "B0F532QWGD",
+    "t": "Genérico",
+    "p": "R$ 132,90",
+    "r": "4,7",
+    "patro": false
+   },
+   {
+    "asin": "B0G1CBZHZR",
+    "t": "Teka",
+    "p": "R$ 167,71",
+    "r": "5,0",
+    "patro": false
+   },
+   {
+    "asin": "B0F534M11X",
+    "t": "Genérico",
+    "p": "R$ 151,90",
+    "r": "4,7",
+    "patro": false
+   },
+   {
+    "asin": "B0G6TSKS36",
+    "t": "Allstate",
+    "p": "R$ 80,56",
+    "r": "5,0",
+    "patro": false
+   }
+  ],
+  "chinelo masculino couro confortavel": [
+   {
+    "asin": "B0CR1SBMVF",
+    "t": "Franboots",
+    "p": "R$ 151,90",
+    "r": "4,7",
+    "patro": true
+   },
+   {
+    "asin": "B0FJNZGVSX",
+    "t": "OluKai",
+    "p": "R$ 2.982,39",
+    "r": "4,5",
+    "patro": true
+   },
+   {
+    "asin": "B0FJP3BK2G",
+    "t": "OluKai",
+    "p": "R$ 3.985,69",
+    "r": "4,5",
+    "patro": true
+   },
+   {
+    "asin": "B0F9PV676Y",
+    "t": "CASUAL STOCK",
+    "p": "R$ 74,95",
+    "r": "4,7",
+    "patro": false
+   },
+   {
+    "asin": "B0DCW9KPX5",
+    "t": "Pegada",
+    "p": "R$ 147,06",
+    "r": "4,7",
+    "patro": false
+   },
+   {
+    "asin": "B0CZTZ62V2",
+    "t": "netbarbas",
+    "p": "R$ 147,24",
+    "r": "4,6",
+    "patro": false
+   },
+   {
+    "asin": "B0DCH4722D",
+    "t": "Nathos Brasil",
+    "p": "R$ 189,90",
+    "r": "4,6",
+    "patro": false
+   },
+   {
+    "asin": "B09WZ6SS12",
+    "t": "Genérico",
+    "p": "R$ 123,42",
+    "r": "4,6",
+    "patro": false
+   }
+  ],
+  "cadeira de praia reclinavel aluminio": [
+   {
+    "asin": "B076WXPCYM",
+    "t": "Mor - Cadeira Reclinável 8 Posições Alumínio Azul",
+    "p": "R$ 121,00",
+    "r": "4,6",
+    "patro": false
+   },
+   {
+    "asin": "B0779LB8QP",
+    "t": "Mor - Cadeira Reclinável 8 Posições Alumínio Lilás",
+    "p": "R$ 147,92",
+    "r": "4,6",
+    "patro": false
+   },
+   {
+    "asin": "B0B6D3VLQ8",
+    "t": "Cadeira de Praia Reclinável Tramontina Bali Baixa em Alumínio com Assento Azul",
+    "p": "R$ 119,90",
+    "r": "4,4",
+    "patro": false
+   },
+   {
+    "asin": "B076WYN93W",
+    "t": "Mor - Cadeira Reclinável 8 Posições Aço Lilás",
+    "p": "R$ 130,00",
+    "r": "4,5",
+    "patro": false
+   },
+   {
+    "asin": "B0779M2LK6",
+    "t": "Mor - Cadeira Reclinável 8 Posições Alumínio Anis",
+    "p": "R$ 148,00",
+    "r": "4,6",
+    "patro": false
+   },
+   {
+    "asin": "B078SFDJPV",
+    "t": "Mor - Cadeira Reclinável 8 Posições Alumínio Sortido",
+    "p": "R$ 113,05",
+    "r": "4,5",
+    "patro": false
+   },
+   {
+    "asin": "B07DP145MH",
+    "t": "Mor - Cadeira Reclinável Alumínio 6 Posições Summer Azul Royal",
+    "p": "R$ 206,11",
+    "r": "4,6",
+    "patro": false
+   },
+   {
+    "asin": "B0B6D78RT2",
+    "t": "Cadeira de Praia Reclinável Tramontina Bali Baixa em Alumínio com Assento Azul Escuro e Laranja",
+    "p": "R$ 135,28",
+    "r": "4,4",
+    "patro": false
+   }
+  ],
+  "rede de descanso casal premium": [
+   {
+    "asin": "B0FFQ6L2GH",
+    "t": "Rede de Dormir e Descanso Duquesa Casal Extra 100% Algodão Jaguaruana Preto e Branco",
+    "p": "R$ 283,10",
+    "r": "5,0",
+    "patro": true
+   },
+   {
+    "asin": "B0FZNZDHQL",
+    "t": "Rede de Dormir e Descanso Super Casal Marquesa Algodão Jaguaruana. (Mostarda e Branco)",
+    "p": "R$ 274,55",
+    "r": "5,0",
+    "patro": true
+   },
+   {
+    "asin": "B0FFNDMK49",
+    "t": "Rede de Dormir e Descanso Super Tijubana Casal Extra 100% Algodão Jaguaruana. (Telha)",
+    "p": "R$ 179,55",
+    "r": "4,5",
+    "patro": true
+   },
+   {
+    "asin": "B0DWWNBSSR",
+    "t": "Rede de Dormir Descanso Casal Algodão Luxo Gigante Suporta 300 Kg",
+    "p": "R$ 132,71",
+    "r": "4,6",
+    "patro": false
+   },
+   {
+    "asin": "B0FFN9YJCG",
+    "t": "Rede de Dormir e Descanso Safira Casal Extra 100% Algodão Jaguaruana. (Caramelo)",
+    "p": "R$ 274,55",
+    "r": "4,7",
+    "patro": false
+   },
+   {
+    "asin": "B0FFLLW1Q9",
+    "t": "Rede de Dormir e Descanso Suprema Casal Extra 100% Algodão Jaguaruana (Laranja)",
+    "p": "R$ 274,55",
+    "r": "4,7",
+    "patro": false
+   },
+   {
+    "asin": "B0H848R4YG",
+    "t": "Rede de Dormir e Descanso Siesta Casal 100% Algodão Jaguaruana. (Bege - Fio Cru)",
+    "p": "R$ 178,60",
+    "r": "5,0",
+    "patro": false
+   },
+   {
+    "asin": "B0DX3LFXK2",
+    "t": "Rede de Dormir Casal King de Algodão Reforçada Luxo Gigante Crua",
+    "p": "R$ 137,46",
+    "r": "4,4",
+    "patro": false
+   }
+  ],
+  "oculos de sol polarizado masculino": [
+   {
+    "asin": "B0FX8FHGF5",
+    "t": "Óculos de Sol Quadrado Masculino Feminino Estilo Clássico Polarizados Proteção UV400 Premium",
+    "p": "R$ 87,30",
+    "r": "4,5",
+    "patro": true
+   },
+   {
+    "asin": "B0FX9LNB71",
+    "t": "Genérico",
+    "p": "R$ 42,65",
+    "r": "4,4",
+    "patro": false
+   },
+   {
+    "asin": "B0FX8FHGF5",
+    "t": "Óculos de Sol Quadrado Masculino Feminino Estilo Clássico Polarizados Proteção UV400 Premium",
+    "p": "R$ 87,30",
+    "r": "4,5",
+    "patro": false
+   },
+   {
+    "asin": "B0HRSS94JR",
+    "t": "Genérico",
+    "p": "R$ 39,90",
+    "r": "4,4",
+    "patro": false
+   },
+   {
+    "asin": "B0DZTWQBLB",
+    "t": "Village Heaven",
+    "p": "R$ 78,96",
+    "r": "4,6",
+    "patro": false
+   },
+   {
+    "asin": "B01FCZXC20",
+    "t": "Ray-Ban",
+    "p": "R$ 549,90",
+    "r": "4,6",
+    "patro": false
+   },
+   {
+    "asin": "B0GQGQT3K6",
+    "t": "Genérico",
+    "p": "R$ 45,50",
+    "r": "4,4",
+    "patro": false
+   },
+   {
+    "asin": "B07ZRWVG38",
+    "t": "VEITHDIA",
+    "p": "R$ 66,78",
+    "r": "4,5",
+    "patro": false
+   }
+  ],
+  "chapeu panama masculino": [
+   {
+    "asin": "B0G728BXR5",
+    "t": "Kouk Authentic",
+    "p": "R$ 81,69",
+    "r": "4,5",
+    "patro": true
+   },
+   {
+    "asin": "B0G2N9DPK4",
+    "t": "Kouk Authentic",
+    "p": "R$ 47,49",
+    "r": "4,4",
+    "patro": false
+   },
+   {
+    "asin": "B0H2ZKGFCY",
+    "t": "Kouk Authentic",
+    "p": "R$ 199,49",
+    "r": "5,0",
+    "patro": false
+   },
+   {
+    "asin": "B0G2PDZNW5",
+    "t": "Kouk Authentic",
+    "p": "R$ 47,49",
+    "r": "4,4",
+    "patro": false
+   },
+   {
+    "asin": "B0DS6J2FR1",
+    "t": "Kouk Authentic",
+    "p": "R$ 68,39",
+    "r": "4,4",
+    "patro": false
+   },
+   {
+    "asin": "B0DS6GZFF7",
+    "t": "Kouk Authentic",
+    "p": "R$ 62,69",
+    "r": "4,4",
+    "patro": false
+   },
+   {
+    "asin": "B0HF6C672H",
+    "t": "Kouk Authentic",
+    "p": "R$ 42,55",
+    "r": "4,4",
+    "patro": false
+   },
+   {
+    "asin": "B0HF5H1DWJ",
+    "t": "Genérico",
+    "p": "R$ 37,99",
+    "r": "4,5",
+    "patro": false
+   }
+  ],
+  "camisa polo masculina premium": [
+   {
+    "asin": "B0FSH5MG9F",
+    "t": "Tommy Hilfiger",
+    "p": "R$ 446,95",
+    "r": "4,7",
+    "patro": false
+   },
+   {
+    "asin": "B000SEBMJQ",
+    "t": "Lacoste",
+    "p": "R$ 1.022,30",
+    "r": "4,4",
+    "patro": false
+   },
+   {
+    "asin": "B0BHPYRLMM",
+    "t": "John Pull",
+    "p": "R$ 74,95",
+    "r": "4,5",
+    "patro": false
+   },
+   {
+    "asin": "B09X3R2XSB",
+    "t": "John Pull",
+    "p": "R$ 74,95",
+    "r": "4,5",
+    "patro": false
+   },
+   {
+    "asin": "B0DGVT69N8",
+    "t": "BOSS",
+    "p": "R$ 739,55",
+    "r": "4,5",
+    "patro": false
+   },
+   {
+    "asin": "B0C7WPN7QT",
+    "t": "Brooks Brothers",
+    "p": "R$ 579,99",
+    "r": "4,4",
+    "patro": false
+   },
+   {
+    "asin": "B0DJDPZL8C",
+    "t": "Brooks Brothers",
+    "p": "R$ 629,15",
+    "r": "4,5",
+    "patro": false
+   },
+   {
+    "asin": "B0DJDPHGC5",
+    "t": "Brooks Brothers",
+    "p": "R$ 796,92",
+    "r": "4,5",
+    "patro": false
+   }
+  ],
+  "relogio masculino analogico couro citizen orient": [
+   {
+    "asin": "B0FC2LKVZH",
+    "t": "OLEVS",
+    "p": "R$ 210,52",
+    "r": "4,5",
+    "patro": true
+   },
+   {
+    "asin": "B0D5TYK7YM",
+    "t": "Genérico",
+    "p": "R$ 747,74",
+    "r": "5,0",
+    "patro": true
+   },
+   {
+    "asin": "B08W2HVRRG",
+    "t": "Orient",
+    "p": "R$ 529,72",
+    "r": "4,8",
+    "patro": false
+   },
+   {
+    "asin": "B0H2FBNZQF",
+    "t": "Orient",
+    "p": "R$ 758,10",
+    "r": "5,0",
+    "patro": false
+   },
+   {
+    "asin": "B089GY3C7J",
+    "t": "Orient",
+    "p": "R$ 284,05",
+    "r": "4,8",
+    "patro": false
+   },
+   {
+    "asin": "B0G31J1JS2",
+    "t": "Orient",
+    "p": "R$ 798,00",
+    "r": "5,0",
+    "patro": false
+   },
+   {
+    "asin": "B07GMM79KN",
+    "t": "Orient",
+    "p": "R$ 265,38",
+    "r": "4,7",
+    "patro": false
+   },
+   {
+    "asin": "B07GMN3P3D",
+    "t": "Orient",
+    "p": "R$ 284,05",
+    "r": "4,8",
+    "patro": false
+   }
+  ],
+  "jogo de xadrez de madeira macica tabuleiro grande": [
+   {
+    "asin": "B0DKZX239Y",
+    "t": "Jogo Xadrez 3 em 1 Magnético com Damas Gamão Tabuleiro Dobrável 39x39 cm",
+    "p": "R$ 132,90",
+    "r": "4,8",
+    "patro": true
+   },
+   {
+    "asin": "B0HMXVY4RX",
+    "t": "Jogo Xadrez Clássico Profissional Grande Luxo 39x39 cm (Magnético)",
+    "p": "R$ 303,90",
+    "r": "4,8",
+    "patro": true
+   },
+   {
+    "asin": "B0H57RJWKB",
+    "t": "Jogo de Xadrez Magnético em Madeira Premium 39x39cm Dobrável [VALUANCE]",
+    "p": "R$ 227,90",
+    "r": "4,7",
+    "patro": true
+   },
+   {
+    "asin": "B0H469S6WM",
+    "t": "Jogo Xadrez Magnético Madeira Dobrável 29cm Tabuleiro Portátil",
+    "p": "R$ 142,40",
+    "r": "4,5",
+    "patro": true
+   },
+   {
+    "asin": "B0HDV11T4L",
+    "t": "Jogo de Xadrez e Dama, Grande 39cm Profissional Magnetico Tabuleiro Madeira",
+    "p": "R$ 256,21",
+    "r": "4,6",
+    "patro": false
+   },
+   {
+    "asin": "B0D33VG78Q",
+    "t": "Jogo Xadrez Clássico Profissional Grande Luxo 39x39 cm",
+    "p": "R$ 224,19",
+    "r": "4,7",
+    "patro": false
+   },
+   {
+    "asin": "B0HMXVY4RX",
+    "t": "Jogo Xadrez Clássico Profissional Grande Luxo 39x39 cm (Magnético)",
+    "p": "R$ 303,90",
+    "r": "4,8",
+    "patro": false
+   },
+   {
+    "asin": "B0DQ5XCZZG",
+    "t": "Jogo de Xadrez de Madeira 39x39 Dobrável com Estojo, Peças Vernizadas, Tabuleiro Premium 100% Madeira, 2 Rainhas Extras",
+    "p": "R$ 284,95",
+    "r": "4,6",
+    "patro": false
+   }
+  ],
+  "kit pintura em tela adulto cavalete maleta": [
+   {
+    "asin": "B0B532Z22V",
+    "t": "ESRICH Conjunto de Tela de Tinta Acrílica, Kit de Pintura Profissional Premium de 42 Peças com 1 Cavalete de Madeira, 24 Cores, 10 Pincéis, 6 Telas, Kit de Materiais de Pintura para Crianças, Estudant",
+    "p": "R$ 271,46",
+    "r": "4,6",
+    "patro": false
+   },
+   {
+    "asin": "B0H8M84JRH",
+    "t": "Kit de Pintura Artístico Completo com Cavalete de Madeira, Tela 15x15 cm, 6 Tintas Guache, 6 Pincéis e Paleta Godê com 10 Cavidades para Crianças, Iniciantes e Hobby",
+    "p": "R$ 47,40",
+    "r": "4,8",
+    "patro": false
+   },
+   {
+    "asin": "B0FCFD52VD",
+    "t": "Kit profissional de pintura de arte multifuncional de 179 peças com cavalete de alumínio e madeira de faia, conjunto de acrílico 96, aquarela e tinta a óleo, conjunto completo de pintura para adultos",
+    "p": "R$ 1.318,03",
+    "r": "4,7",
+    "patro": false
+   },
+   {
+    "asin": "B0DCBBPVRS",
+    "t": "Conjunto de Tintas Acrílicas para Crianças e Adultos, Kit de Materiais de Pintura com 52 Peças com 2 Cavaletes de Madeira de Faia, 2 Conjuntos de 12 Tintas Acrílicas, 20 Pincéis, 4 Telas",
+    "p": "R$ 194,66",
+    "r": "4,7",
+    "patro": false
+   },
+   {
+    "asin": "B0D5YVKB37",
+    "t": "Kit Pintura Infantil C/Cavalete + Tela Riscada + Tinta",
+    "p": "R$ 265,90",
+    "r": "5,0",
+    "patro": false
+   },
+   {
+    "asin": "B0BZZ2FQXB",
+    "t": "ESRICH Conjunto de 74 peças de tinta acrílica para adultos com cavalete de",
+    "p": "R$ 685,32",
+    "r": "4,6",
+    "patro": false
+   },
+   {
+    "asin": "B0H29WPDL3",
+    "t": "Kit de pintura artística com cavalete de armazenamento móvel, conjunto de tinta a óleo em aquarela acrílica, suprimentos de arte de desenho tudo em um com pincéis, tela para artistas iniciantes e",
+    "p": "R$ 1.407,27",
+    "r": "4,5",
+    "patro": false
+   },
+   {
+    "asin": "B0D54Q6GXG",
+    "t": "Supertela Artefatos de Madeira - KIT TELA RISCADA 30X40 + CAVALETE 70 CM+ PINCEL + GUACHE",
+    "p": "R$ 69,40",
+    "r": "5,0",
+    "patro": false
+   }
+  ],
+  "bolsa de viagem lona e couro masculina": [
+   {
+    "asin": "B096L2Z4SY",
+    "t": "American Tourister",
+    "p": "R$ 418,99",
+    "r": "4,7",
+    "patro": true
+   },
+   {
+    "asin": "B0D8VG5FPG",
+    "t": "Vincs",
+    "p": "R$ 162,45",
+    "r": "4,6",
+    "patro": true
+   },
+   {
+    "asin": "B09ZK7WYSQ",
+    "t": "Le Voyage",
+    "p": "R$ 170,90",
+    "r": "4,8",
+    "patro": true
+   },
+   {
+    "asin": "B0HN3N7ZJP",
+    "t": "Genérico",
+    "p": "R$ 136,80",
+    "r": "5,0",
+    "patro": true
+   },
+   {
+    "asin": "B0CF72HKG5",
+    "t": "Genérico",
+    "p": "R$ 144,31",
+    "r": "5,0",
+    "patro": false
+   },
+   {
+    "asin": "B078S4DWCT",
+    "t": "NEWHEY",
+    "p": "R$ 570,63",
+    "r": "4,5",
+    "patro": false
+   },
+   {
+    "asin": "B0D8V4ZLHL",
+    "t": "Zafin",
+    "p": "R$ 237,40",
+    "r": "5,0",
+    "patro": false
+   },
+   {
+    "asin": "B08P6661YS",
+    "t": "Lenna's",
+    "p": "R$ 189,05",
+    "r": "4,4",
+    "patro": false
+   }
+  ],
+  "mochila para caminhada impermeavel 30l": [
+   {
+    "asin": "B0HHSRT9JW",
+    "t": "Mochila de Hidratação para Trilhas, Caminhadas e Ciclismo",
+    "p": "R$ 56,90",
+    "r": "4,8",
+    "patro": true
+   },
+   {
+    "asin": "B0CNPST9D2",
+    "t": "THURAM Mochila Tática 50L, Sistema MOLLE, Grande Capacidade para Trilhas, Acampamentos, Caça e Aventura - Mochila Resistente para 3 Dias de Emergência e Atividades ao Ar Livre",
+    "p": "R$ 236,06",
+    "r": "4,5",
+    "patro": true
+   },
+   {
+    "asin": "B09D36D7QP",
+    "t": "INSMEER Bolsa Térmica 25L/48L Grande, Impermeável, Cooler para Marmita, Caixa Térmica com Alça Desmontável - Ideal para Praia, Acampamento",
+    "p": "R$ 126,31",
+    "r": "4,7",
+    "patro": true
+   },
+   {
+    "asin": "B0GJ5T14CS",
+    "t": "Mochila Leve para Atividades ao ar Livre 20L, Resistente à Água, Mochilas de Trilha, Caminhadas e Acampamentos, com Compartimento para Notebook",
+    "p": "R$ 78,48",
+    "r": "4,9",
+    "patro": true
+   },
+   {
+    "asin": "B0HSFDCXC9",
+    "t": "Mochila Tática Impermeável Camuflada 30 Litros Reforçada",
+    "p": "R$ 85,40",
+    "r": "4,4",
+    "patro": false
+   },
+   {
+    "asin": "B0H7N129XP",
+    "t": "Mochila Impermeável 30L Reforçada",
+    "p": "R$ 64,10",
+    "r": "4,6",
+    "patro": false
+   },
+   {
+    "asin": "B0H82YX5SY",
+    "t": "Mochila de caminhada impermeável de 30L com alça peitoral para homens e mulheres, mochila de camping Viagem leve e acolchoada",
+    "p": "R$ 151,05",
+    "r": "5,0",
+    "patro": false
+   },
+   {
+    "asin": "B0H5C8BP3S",
+    "t": "Mochila grande de caminhada 30L para homens e mulheres, mochila dobrável embalável, leve, impermeável, dobrável, para esportes ao ar livre, azul escuro",
+    "p": "R$ 113,09",
+    "r": "5,0",
+    "patro": false
+   }
+  ],
+  "decantador whisky com copos conjunto": [
+   {
+    "asin": "B0FDHZ6MRT",
+    "t": "Conjunto Garrafa Luxo Decanter Whisky Licor Bar Com 6 Copos",
+    "p": "R$ 304,73",
+    "r": "5,0",
+    "patro": true
+   },
+   {
+    "asin": "B0H7CGBTCC",
+    "t": "Decanter de Vidro Transparente com Revestimento Rattan Marrom, 1 Litro",
+    "p": "R$ 75,05",
+    "r": "5,0",
+    "patro": true
+   },
+   {
+    "asin": "B0837436BH",
+    "t": "Conjunto de garrafa de uísque para presente da Royal Reserve – Decantador de licor Bourbon 680.4 g 750 ml com copos, pedras frias, porta-copos e pinça – presentes de uísque para homens, marido, pai",
+    "p": "R$ 409,50",
+    "r": "4,8",
+    "patro": false
+   },
+   {
+    "asin": "B0D5DTHPM8",
+    "t": "Kit Licoreira Garrafa De Vidro Para Whisky 2 Copos De Whisky Mini Bar Em Casa Decoração Uisque",
+    "p": "R$ 48,45",
+    "r": "4,6",
+    "patro": false
+   },
+   {
+    "asin": "B0CSTCPW13",
+    "t": "Decantador De Uísque Globo Criativo Conjunto Com Jarra Requintado Suporte De Madeira, 2 Copos De Uísque",
+    "p": "R$ 268,58",
+    "r": "4,6",
+    "patro": false
+   },
+   {
+    "asin": "B09GXV6JLT",
+    "t": "LIGHTEN LIFE Conjunto de decantador de uísque com acessórios de bar, decantador de uísque de cristal e conjunto de vidro em caixa de presente, conjunto de decantadores de bourbon sem chumbo para rum",
+    "p": "R$ 614,51",
+    "r": "4,8",
+    "patro": false
+   },
+   {
+    "asin": "B0HHFVTGLR",
+    "t": "Kit Whisky Licoreira 1L com 2 Copos 220ml de Vidro HABITARA HOME",
+    "p": "R$ 53,90",
+    "r": "5,0",
+    "patro": false
+   },
+   {
+    "asin": "B07H1VCH5K",
+    "t": "Conjunto de globo de decantador de uísque com 2 copos de uísque gravados | Decantador de bebidas | Pedras de uísque, pinça de gelo, funil - presentes para homens, pai, marido - licor, bourbon, uísque",
+    "p": "R$ 587,92",
+    "r": "4,6",
+    "patro": false
+   }
+  ],
+  "conjunto copos de whisky cristal caixa presente": [
+   {
+    "asin": "B0GR1T4778",
+    "t": "2 Peças Copos Baixos de Cristal para Whisky 410 ml Larus Bohemia Crystal",
+    "p": "R$ 80,65",
+    "r": "5,0",
+    "patro": true
+   },
+   {
+    "asin": "B0GR1QL5FL",
+    "t": "2 Peças Copos Baixos de Cristal para Whisky 320 ml Ardea Bohemia Crystal",
+    "p": "R$ 74,95",
+    "r": "5,0",
+    "patro": true
+   },
+   {
+    "asin": "B0GWNJLFNL",
+    "t": "Jogo 6 Copos Cristal Ray 300ml Alta Resistência para Whisky e Drinks",
+    "p": "R$ 170,92",
+    "r": "5,0",
+    "patro": true
+   },
+   {
+    "asin": "B07PNKVHD4",
+    "t": "Conjunto de 2 Copos de Cristal Old Fashioned para Whisky 300 ml para Scotch ou Bourbon em Caixa de Presente (9 Pedras de Granito para Gelar Whisky Grátis + Bolsa de Veludo)",
+    "p": "R$ 139,21",
+    "r": "4,6",
+    "patro": false
+   },
+   {
+    "asin": "B0FSZJXSMX",
+    "t": "Conjunto de decantadores de uísque de cristal em caixa de presente – Inclui 4 copos de uísque de cristal e 4 moldes grandes de bola de gelo – Presente exclusivo de uísque para homens",
+    "p": "R$ 323,59",
+    "r": "4,7",
+    "patro": false
+   },
+   {
+    "asin": "B08F7L8S2R",
+    "t": "Mixology & Craft Conjunto de copos de uísque para presente | Conjunto de",
+    "p": "R$ 294,41",
+    "r": "4,8",
+    "patro": false
+   },
+   {
+    "asin": "B0HHSTNW49",
+    "t": "Conjunto de 4 copos de uísque de cristal giratório (270 ml), caixa de presente com bases giratórias, copos de corte diamante sem chumbo, rotação suave, design para Bourbon, Coctail",
+    "p": "R$ 285,20",
+    "r": "4,9",
+    "patro": false
+   },
+   {
+    "asin": "B0CXD3DXM4",
+    "t": "Conjunto de copos Whiskey Rocks em caixa de presente - Inclui 2 copos de cristal Bourbon e 2 moldes grandes de bola de gelo - Copos antiquados de 293 ml para uísque, coquetéis, rum, conhaque, vodka -",
+    "p": "R$ 164,13",
+    "r": "4,8",
+    "patro": false
+   }
+  ],
+  "faca do chef profissional presente estojo": [
+   {
+    "asin": "B0HLBJKQYF",
+    "t": "Kit 5 Facas em Aço Inox, Jogo de Facas Cozinha",
+    "p": "R$ 105,35",
+    "r": "5,0",
+    "patro": true
+   },
+   {
+    "asin": "B0HLQ6FJB6",
+    "t": "Kit de Facas de Cozinha 5 Peças, Facas de Chef em Aço Inoxidável",
+    "p": "R$ 99,63",
+    "r": "5,0",
+    "patro": true
+   },
+   {
+    "asin": "B0HLH8WN36",
+    "t": "Kit 5 Facas de Cozinha Aço Inox 304 Monobloco sem Emendas com Estojo, Ótimo para Presente – Chef 20 cm, Santoku 17,5 cm, Pão 20 cm, Utilitária 12,5 cm e Descascar 9 cm",
+    "p": "R$ 99,79",
+    "r": "5,0",
+    "patro": true
+   },
+   {
+    "asin": "B0FPWPGFN2",
+    "t": "Conjunto de facas de chef com saco, conjunto de facas de cozinha de aço de | O estojo de transporte premium com facas completas oferece armazenamento seguro, manuseio equilibrado e desempenho de corte",
+    "p": "R$ 1.030,10",
+    "r": "4,4",
+    "patro": false
+   },
+   {
+    "asin": "B0HLH8WN36",
+    "t": "Kit 5 Facas de Cozinha Aço Inox 304 Monobloco sem Emendas com Estojo, Ótimo para Presente – Chef 20 cm, Santoku 17,5 cm, Pão 20 cm, Utilitária 12,5 cm e Descascar 9 cm",
+    "p": "R$ 99,79",
+    "r": "5,0",
+    "patro": false
+   },
+   {
+    "asin": "B0F2N45VN7",
+    "t": "TENDEN Jogo de Facas Profissional 6 Peças em Aço Inox e Caixa Magnética",
+    "p": "R$ 169,90",
+    "r": "4,5",
+    "patro": false
+   },
+   {
+    "asin": "B07BJZ8WSP",
+    "t": "KYOKU Faca de chef - 20 cm - Faca de cozinha estilo japonês VG10 com lâmina de damasco martelada com núcleo de aço - com bainha e estojo",
+    "p": "R$ 490,89",
+    "r": "4,6",
+    "patro": false
+   },
+   {
+    "asin": "B097CF6KCF",
+    "t": "Faca para Carne Moda do Chef, Aço Inox Alemão, 8 Polegadas",
+    "p": "R$ 83,59",
+    "r": "5,0",
+    "patro": false
+   }
+  ],
+  "roupao masculino algodao karsten buddemeyer": [
+   {
+    "asin": "B0BH18CSTK",
+    "t": "Buettner",
+    "p": "R$ 208,90",
+    "r": "4,7",
+    "patro": true
+   },
+   {
+    "asin": "B077V1DL15",
+    "t": "Buddemeyer",
+    "p": "R$ 379,90",
+    "r": "4,7",
+    "patro": false
+   },
+   {
+    "asin": "B07GVTR1H7",
+    "t": "Buddemeyer",
+    "p": "R$ 467,30",
+    "r": "5,0",
+    "patro": false
+   },
+   {
+    "asin": "B07GVPHSR3",
+    "t": "Buddemeyer",
+    "p": "R$ 489,99",
+    "r": "4,5",
+    "patro": false
+   },
+   {
+    "asin": "B0FLG85FSQ",
+    "t": "Karsten",
+    "p": "R$ 319,99",
+    "r": "5,0",
+    "patro": false
+   },
+   {
+    "asin": "B0FX5ZF9XT",
+    "t": "Buddemeyer",
+    "p": "R$ 538,63",
+    "r": "5,0",
+    "patro": false
+   },
+   {
+    "asin": "B0C7SLY2XN",
+    "t": "Buddemeyer",
+    "p": "R$ 599,90",
+    "r": "5,0",
+    "patro": false
+   },
+   {
+    "asin": "B0FLGCRY31",
+    "t": "Karsten",
+    "p": "R$ 303,99",
+    "r": "5,0",
+    "patro": false
+   }
+  ],
+  "carteira masculina couro fossil": [
+   {
+    "asin": "B0F9VVXNZG",
+    "t": "Celtigar",
+    "p": "R$ 104,40",
+    "r": "4,8",
+    "patro": true
+   },
+   {
+    "asin": "B0F79NFMXJ",
+    "t": "Celtigar",
+    "p": "R$ 104,40",
+    "r": "4,6",
+    "patro": true
+   },
+   {
+    "asin": "B0F7HXHDTS",
+    "t": "Celtigar",
+    "p": "R$ 113,90",
+    "r": "5,0",
+    "patro": true
+   },
+   {
+    "asin": "B0C19TCG3J",
+    "t": "Le Voyage",
+    "p": "R$ 104,40",
+    "r": "4,4",
+    "patro": true
+   },
+   {
+    "asin": "B072J2LJ97",
+    "t": "FOSSIL",
+    "p": "R$ 387,52",
+    "r": "4,7",
+    "patro": false
+   },
+   {
+    "asin": "B013L5II3G",
+    "t": "FOSSIL",
+    "p": "R$ 423,89",
+    "r": "4,7",
+    "patro": false
+   },
+   {
+    "asin": "B00XOXFBWM",
+    "t": "FOSSIL",
+    "p": "R$ 200,26",
+    "r": "4,6",
+    "patro": false
+   },
+   {
+    "asin": "B01EKBJ9Y2",
+    "t": "FOSSIL",
+    "p": "R$ 209,52",
+    "r": "4,7",
+    "patro": false
+   }
+  ],
+  "relogio casio edifice masculino": [
+   {
+    "asin": "B0HSC5YGT9",
+    "t": "AURAFIT",
+    "p": "R$ 237,33",
+    "r": "4,6",
+    "patro": true
+   },
+   {
+    "asin": "B0FC2LKVZH",
+    "t": "OLEVS",
+    "p": "R$ 210,52",
+    "r": "4,5",
+    "patro": true
+   },
+   {
+    "asin": "B07HP8YHC3",
+    "t": "Casio",
+    "p": "R$ 601,96",
+    "r": "4,6",
+    "patro": true
+   },
+   {
+    "asin": "B0B9TTCK88",
+    "t": "Technos",
+    "p": "R$ 415,54",
+    "r": "4,4",
+    "patro": true
+   },
+   {
+    "asin": "B07HP8YHC3",
+    "t": "Casio",
+    "p": "R$ 601,96",
+    "r": "4,6",
+    "patro": false
+   },
+   {
+    "asin": "B003URUM6W",
+    "t": "Edifice",
+    "p": "R$ 1.683,77",
+    "r": "4,6",
+    "patro": false
+   },
+   {
+    "asin": "B08WZ6Y6DN",
+    "t": "Casio",
+    "p": "R$ 1.262,55",
+    "r": "4,5",
+    "patro": false
+   },
+   {
+    "asin": "B0GSVQ9LYP",
+    "t": "Casio",
+    "p": "R$ 1.090,60",
+    "r": "4,8",
+    "patro": false
+   }
+  ],
+  "perfume azzaro pour homme 100ml": [
+   {
+    "asin": "B000CNKITS",
+    "t": "Azzaro Pour Homme Perfume Masculino Eau de Toilette",
+    "p": "R$ 158,37",
+    "r": "4,5",
+    "patro": false
+   },
+   {
+    "asin": "B09532P5P4",
+    "t": "Azzaro Pour Homme Perfume Masculino Eau de Toilette",
+    "p": "R$ 299,00",
+    "r": "4,5",
+    "patro": false
+   },
+   {
+    "asin": "B000P20TAY",
+    "t": "Azzaro Pour Homme Perfume Masculino Eau de Toilette",
+    "p": "R$ 686,00",
+    "r": "4,5",
+    "patro": false
+   },
+   {
+    "asin": "B088WCR8M3",
+    "t": "Perfume Masculino Azzaro Sport, Eau de Toilette, 100ml",
+    "p": "R$ 309,90",
+    "r": "4,6",
+    "patro": false
+   },
+   {
+    "asin": "B01I54ITP0",
+    "t": "Nautica Perfume Voyage Eau de Toilette Masculino 100ml",
+    "p": "R$ 111,14",
+    "r": "4,6",
+    "patro": false
+   },
+   {
+    "asin": "B001PTFWG2",
+    "t": "Versace Perfume Pour Homme Edt 100Ml",
+    "p": "R$ 475,00",
+    "r": "4,6",
+    "patro": false
+   },
+   {
+    "asin": "B000ARM3N0",
+    "t": "Azzaro Pour Homme Edt 50ml",
+    "p": "R$ 283,95",
+    "r": "4,5",
+    "patro": false
+   },
+   {
+    "asin": "B000C237HO",
+    "t": "Ted Lapidus Lapidus Pour Homme Edt 100Ml",
+    "p": "R$ 161,50",
+    "r": "4,5",
+    "patro": false
+   }
+  ]
+ }
+}

@@ -39,4 +39,5 @@ Fotos do Magnific baixadas com a conta da A.G. em 19/11/2026 (licença gratuita:
 | capa-presente-de-casamento-elegante.webp | Lummi, licença gratuita | https://www.lummi.ai/photo/bride-and-groom-on-a-cliff-uwn9x |
 | capa-presente-de-batizado.webp | magnific (Magnific), licença gratuita com crédito | https://www.magnific.com/br/fotos-gratis/vista-superior-maos-segurando-o-pe-do-bebe_28285307.htm |
 | capa-presente-para-menino-de-9-anos.webp | magnific (gpointstudio), licença gratuita com crédito | https://www.magnific.com/br/fotos-gratis/dar-presentes-e-o-costume-de-nossa-familia_11799257.htm |
+| capa-presente-para-homem-de-60-anos.webp | magnific (Magnific), licença gratuita com crédito | https://www.magnific.com/br/fotos-gratis/um-idoso-a-celebrar-o-seu-aniversario_25625009.htm |
 | capa-presente-para-ficante.webp | magnific (Magnific), licença gratuita com crédito | https://www.magnific.com/br/fotos-gratis/close-up-casal-fofo-com-flor_14121021.htm |
