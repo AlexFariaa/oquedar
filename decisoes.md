@@ -579,3 +579,11 @@ Decisões da A.G.: fotos da Amazon podem ter o fundo retirado; preços atualizad
 - Post e case da A2 no ar, com links sem nofollow para oquedar.com (3 no post, 1 no case).
 - Posts antigos: homens de 30 anos recuperou o FAQ que perdeu as perguntas na migração e ganhou a parte do aniversário; 1 mês de namoro ganhou a parte para namorado/namorada, presente simples e 2 perguntas; descrições próprias nos dois. Títulos novos: basquete ("Presentes de basquete"), correr ("Presentes para corredores") e cerveja, pelas buscas do Search Console. Links internos no fechamento de 1 mês, homens, correr e Dia dos Namorados.
 - Atenção no fechamento dos posts: o parágrafo com `pensar: "..."` vira citação e o resto dele é descartado. Link nunca vai nesse parágrafo.
+
+## Post "Presente de batizado": Mercado Livre e Shopee (24/12/2026)
+- A A.G. decidiu em 23/12 que o batizado só sai com as três lojas pesquisadas.
+- Busca pelo Chrome com as contas dela, com pausas, só com anúncios que vendem e até ~40% acima da Amazon; produtos sem marca só quando a foto é a mesma. A Shopee pediu login e depois uma verificação de tráfego (ela liberou as duas).
+- Mercado Livre em 17 dos 39 (`pesquisa-batizado-ml.js`, links meli.la pelo gerador em lote; os 17 conferidos até o produto). Shopee em 19 dos 39 (`pesquisa-batizado-shopee.js`, links pelo "Link personalizado"; os 19 conferidos com `an_18314191071`). 16 têm as duas, 19 ficaram só com Amazon; motivos anotados nos arquivos.
+- Aplicado em `lojas.ml` e `lojas.shopee` do `post.json` e o fato "Preços da Amazon" virou "3 lojas comparadas". Atenção: rodar `monta-batizado.js` de novo regrava o `post.json` sem essas duas lojas.
+- Conferido numa cópia do site com `CI=1 OQD_AGORA=2026-12-25T10:05:00Z`: 39 links da Amazon, 17 meli.la e 19 s.shopee na página, capa e 39 fotos presentes, links internos sem quebra.
+- Para copiar o site para teste, clonar com `core.autocrlf=false` (com CRLF o `base.js` não lê o `basquete.txt`).

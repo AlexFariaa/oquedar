@@ -1,0 +1,1322 @@
+{
+  "slug": "presente-de-batizado",
+  "status": "agendado",
+  "data": "2026-12-25",
+  "publicar": "2026-12-25T07:00:00-03:00",
+  "titulo": "Presente de batizado: o que dar, com 39 ideias",
+  "titleTagCompleto": "Presente de batizado: o que dar ao afilhado (39 ideias)",
+  "desc": "Presente de batizado para afilhado ou afilhada: terços, Bíblias infantis, joias, pelúcias que rezam e lembranças para guardar a vida toda.",
+  "palavraChave": "presente de batizado",
+  "categorias": [
+    "ocasiao",
+    "idade"
+  ],
+  "cat": "Ocasião",
+  "trilha": "ocasiao",
+  "trilhaAtual": "Batizado",
+  "cor": "lavanda",
+  "pre": "bat-",
+  "capa": {
+    "src": "imagens/capa-presente-de-batizado.webp",
+    "alt": "Mãos segurando o pé do bebê com uma cruz delicada e roupa branca de renda, ideias de presente de batizado",
+    "largura": 1400,
+    "altura": 933,
+    "credito": "Magnific"
+  },
+  "cartao": {
+    "src": "imagens/capa-presente-de-batizado.webp",
+    "alt": "Mãos segurando o pé do bebê com uma cruz delicada e roupa branca de renda, ideias de presente de batizado",
+    "largura": 1400,
+    "altura": 933,
+    "credito": "Magnific"
+  },
+  "fatos": [
+    [
+      "39 ideias",
+      "de presente para batizado de menino e menina"
+    ],
+    [
+      "3 faixas de preço",
+      "até R$ 60, de R$ 60 a R$ 150 e acima de R$ 150"
+    ],
+    [
+      "3 lojas comparadas",
+      "Amazon, Mercado Livre e Shopee"
+    ]
+  ],
+  "pouco": [
+    [
+      11,
+      "Mais tradicional",
+      "Terço com caixinha e a oração do Anjo da Guarda."
+    ],
+    [
+      0,
+      "Melhor custo",
+      "A primeira Bíblia, fofinha, por cerca de R$ 10."
+    ],
+    [
+      18,
+      "Para guardar",
+      "Livro do bebê com pop-ups e espaço para as fotos."
+    ]
+  ],
+  "posNemTodo": null,
+  "marcas": [
+    "ter um pouco de você dentro",
+    "um cartão escrito à mão"
+  ],
+  "links": [
+    [
+      "presente para maternidade",
+      "presente-para-maternidade.html"
+    ],
+    [
+      "presente para menino de 3 anos",
+      "melhor-presente-menino-3-anos.html"
+    ],
+    [
+      "presente barato",
+      "presente-barato.html"
+    ],
+    [
+      "presente para casa",
+      "presente-para-casa.html"
+    ]
+  ],
+  "produtos": [
+    {
+      "nome": "Bíblia do Bebê com páginas fofinhas",
+      "img": "imagens/posts/presente-de-batizado/biblia-do-bebe-livro-fofinho.webp",
+      "alt": "Livro Bíblia do Bebê com capa fofinha e animais, presente de batizado barato",
+      "cheia": false,
+      "cor": "pessego",
+      "perfil": [
+        "Bíblia",
+        "Primeira leitura"
+      ],
+      "pros": [
+        "Bem em conta",
+        "Aguenta mãos pequenas"
+      ],
+      "contras": [
+        "Histórias bem resumidas"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/6556178292?tag=oquedar09-20",
+          "preco": 9.56,
+          "verificado": "2026-12-10",
+          "nota": 4.9,
+          "avaliacoes": 1755
+        },
+        "ml": {
+          "url": "https://meli.la/2jZtZrE",
+          "preco": 11.5,
+          "verificado": "2026-12-24"
+        },
+        "shopee": {
+          "url": "https://s.shopee.com.br/80FGmOOtUA",
+          "preco": 12.63,
+          "verificado": "2026-12-24"
+        }
+      }
+    },
+    {
+      "nome": "Naninha de leãozinho Buba",
+      "img": "imagens/posts/presente-de-batizado/buba-naninha-leaozinho.webp",
+      "alt": "Naninha Buba de leãozinho marrom em tecido macio",
+      "cheia": false,
+      "cor": "lavanda",
+      "perfil": [
+        "Sono",
+        "Pelúcia"
+      ],
+      "pros": [
+        "Macia",
+        "Serve para menino ou menina"
+      ],
+      "contras": [
+        "Sem tema religioso"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B088H6T1MS?tag=oquedar09-20",
+          "preco": 39,
+          "verificado": "2026-12-10",
+          "nota": 4.9,
+          "avaliacoes": 2414
+        },
+        "ml": {
+          "url": "https://meli.la/2Q8cW5S",
+          "preco": 41.1,
+          "verificado": "2026-12-24"
+        },
+        "shopee": {
+          "url": "https://s.shopee.com.br/8AYgyhOG9D",
+          "preco": 54,
+          "verificado": "2026-12-24"
+        }
+      }
+    },
+    {
+      "nome": "Álbum Meu Batismo encadernado",
+      "img": "imagens/posts/presente-de-batizado/album-meu-batismo-luxo.webp",
+      "alt": "Álbum Meu Batismo encadernado com letras douradas na capa",
+      "cheia": false,
+      "cor": "rosa",
+      "perfil": [
+        "Recordação",
+        "Fé"
+      ],
+      "pros": [
+        "Feito para a data",
+        "Textos bíblicos"
+      ],
+      "contras": [
+        "Fotos precisam ser impressas"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/8535622446?tag=oquedar09-20",
+          "preco": 46.07,
+          "verificado": "2026-12-10",
+          "nota": 4.7,
+          "avaliacoes": 28
+        }
+      }
+    },
+    {
+      "nome": "Luminária de cristal de Nossa Senhora Aparecida",
+      "img": "imagens/posts/presente-de-batizado/luminaria-cristal-nossa-senhora-aparecida.webp",
+      "alt": "Luminária de cristal com Nossa Senhora Aparecida, presente de batizado religioso",
+      "cheia": false,
+      "cor": "pessego",
+      "perfil": [
+        "Devoção",
+        "Quarto"
+      ],
+      "pros": [
+        "Luz suave",
+        "Preço baixo"
+      ],
+      "contras": [
+        "É decoração, não brinquedo"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0DK61QQBX?tag=oquedar09-20",
+          "preco": 29.99,
+          "verificado": "2026-12-10",
+          "nota": 4.7,
+          "avaliacoes": 48
+        },
+        "shopee": {
+          "url": "https://s.shopee.com.br/907nyEL5SO",
+          "preco": 29.9,
+          "verificado": "2026-12-24"
+        }
+      }
+    },
+    {
+      "nome": "Talheres infantis Tramontina com estojo",
+      "img": "imagens/posts/presente-de-batizado/tramontina-talheres-infantis-estojo.webp",
+      "alt": "Conjunto de talheres infantis Tramontina em inox com estojo",
+      "cheia": false,
+      "cor": "lavanda",
+      "perfil": [
+        "Alimentação",
+        "Dia a dia"
+      ],
+      "pros": [
+        "Estojo para passeio",
+        "Inox durável"
+      ],
+      "contras": [
+        "Só vai ser usado daqui a uns meses"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0CGG1QK3D?tag=oquedar09-20",
+          "preco": 49.49,
+          "verificado": "2026-12-10",
+          "nota": 4.8,
+          "avaliacoes": 243
+        },
+        "ml": {
+          "url": "https://meli.la/2os1BGH",
+          "preco": 60.2,
+          "verificado": "2026-12-24"
+        },
+        "shopee": {
+          "url": "https://s.shopee.com.br/9AREAXKS7R",
+          "preco": 55.9,
+          "verificado": "2026-12-24"
+        }
+      }
+    },
+    {
+      "nome": "Box Meu Primeiro Tesouro Bíblico",
+      "img": "imagens/posts/presente-de-batizado/box-meu-primeiro-tesouro-biblico.webp",
+      "alt": "Box Meu Primeiro Tesouro Bíblico com seis livrinhos infantis",
+      "cheia": false,
+      "cor": "rosa",
+      "perfil": [
+        "Bíblia",
+        "Brincar e ler"
+      ],
+      "pros": [
+        "Seis livrinhos",
+        "Vira quebra-cabeça"
+      ],
+      "contras": [
+        "Livrinhos pequenos"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/8537642630?tag=oquedar09-20",
+          "preco": 14.21,
+          "verificado": "2026-12-10",
+          "nota": 4.8,
+          "avaliacoes": 2292
+        }
+      }
+    },
+    {
+      "nome": "Almofada de Nossa Senhora Aparecida",
+      "img": "imagens/posts/presente-de-batizado/almofada-naninha-nossa-senhora-aparecida.webp",
+      "alt": "Almofada naninha de Nossa Senhora Aparecida com manto azul",
+      "cheia": false,
+      "cor": "pessego",
+      "perfil": [
+        "Devoção",
+        "Pelúcia"
+      ],
+      "pros": [
+        "Muito barata",
+        "Enfeita o quarto"
+      ],
+      "contras": [
+        "Mais indicada a famílias católicas"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0D8XDBKRP?tag=oquedar09-20",
+          "preco": 19.9,
+          "verificado": "2026-12-10",
+          "nota": 4.7,
+          "avaliacoes": 24
+        },
+        "ml": {
+          "url": "https://meli.la/2jkxPmk",
+          "preco": 19.9,
+          "verificado": "2026-12-24"
+        },
+        "shopee": {
+          "url": "https://s.shopee.com.br/8fUxZcMM8M",
+          "preco": 12.59,
+          "verificado": "2026-12-24"
+        }
+      }
+    },
+    {
+      "nome": "Cofrinho de dinossauro Baby Rex",
+      "img": "imagens/posts/presente-de-batizado/adijomar-cofrinho-baby-rex.webp",
+      "alt": "Cofrinho infantil Adijomar de dinossauro amarelo e azul",
+      "cheia": false,
+      "cor": "lavanda",
+      "perfil": [
+        "Poupança",
+        "Divertido"
+      ],
+      "pros": [
+        "Alegre",
+        "Não quebra fácil"
+      ],
+      "contras": [
+        "Sem tema religioso"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B07M8LJPSC?tag=oquedar09-20",
+          "preco": 40.04,
+          "verificado": "2026-12-10",
+          "nota": 4.7,
+          "avaliacoes": 510
+        },
+        "ml": {
+          "url": "https://meli.la/1TGVRLE",
+          "preco": 37.92,
+          "verificado": "2026-12-24"
+        },
+        "shopee": {
+          "url": "https://s.shopee.com.br/AKdBYhOPGl",
+          "preco": 38.67,
+          "verificado": "2026-12-24"
+        }
+      }
+    },
+    {
+      "nome": "Bíblia devocional da princesinha",
+      "img": "imagens/posts/presente-de-batizado/biblia-devocional-da-princesinha.webp",
+      "alt": "Capa da Bíblia devocional da princesinha em tons de rosa",
+      "cheia": false,
+      "cor": "rosa",
+      "perfil": [
+        "Bíblia",
+        "Para ela"
+      ],
+      "pros": [
+        "Orações para a noite",
+        "Acompanha o crescimento"
+      ],
+      "contras": [
+        "Os pais precisam ler no começo"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/8578604091?tag=oquedar09-20",
+          "preco": 34.63,
+          "verificado": "2026-12-10",
+          "nota": 4.9,
+          "avaliacoes": 946
+        },
+        "ml": {
+          "url": "https://meli.la/1GUDtMp",
+          "preco": 44.87,
+          "verificado": "2026-12-24"
+        },
+        "shopee": {
+          "url": "https://s.shopee.com.br/9V44ZARZxc",
+          "preco": 44.99,
+          "verificado": "2026-12-24"
+        }
+      }
+    },
+    {
+      "nome": "Boneca que faz a primeira oração",
+      "img": "imagens/posts/presente-de-batizado/milk-boneca-primeira-oracao.webp",
+      "alt": "Boneca Little Baby de vestido branco que faz a primeira oração",
+      "cheia": false,
+      "cor": "pessego",
+      "perfil": [
+        "Brinquedo",
+        "Fé"
+      ],
+      "pros": [
+        "Ensina a rezar brincando",
+        "Vestido branco"
+      ],
+      "contras": [
+        "Para crianças maiorzinhas"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B07FK38TYP?tag=oquedar09-20",
+          "preco": 43.15,
+          "verificado": "2026-12-10",
+          "nota": 4.6,
+          "avaliacoes": 513
+        },
+        "ml": {
+          "url": "https://meli.la/2YJhz1R",
+          "preco": 44.29,
+          "verificado": "2026-12-24"
+        },
+        "shopee": {
+          "url": "https://s.shopee.com.br/9KkeMrSDIb",
+          "preco": 45.9,
+          "verificado": "2026-12-24"
+        }
+      }
+    },
+    {
+      "nome": "Maletinha As Mais Belas Histórias da Bíblia",
+      "img": "imagens/posts/presente-de-batizado/maletinha-mais-belas-historias-da-biblia.webp",
+      "alt": "Maletinha com livros das mais belas histórias da Bíblia",
+      "cheia": false,
+      "cor": "lavanda",
+      "perfil": [
+        "Bíblia",
+        "Leitura em família"
+      ],
+      "pros": [
+        "Fácil de carregar",
+        "Vários livrinhos"
+      ],
+      "contras": [
+        "Ocupa espaço na estante"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/853763963X?tag=oquedar09-20",
+          "preco": 59.75,
+          "verificado": "2026-12-10",
+          "nota": 4.6,
+          "avaliacoes": 1088
+        },
+        "ml": {
+          "url": "https://meli.la/1CXGzaT",
+          "preco": 44.06,
+          "verificado": "2026-12-24"
+        },
+        "shopee": {
+          "url": "https://s.shopee.com.br/9pguxmQJHi",
+          "preco": 69.57,
+          "verificado": "2026-12-24"
+        }
+      }
+    },
+    {
+      "nome": "Terço infantil com caixinha do Anjo da Guarda",
+      "img": "imagens/posts/presente-de-batizado/terco-infantil-caixinha-anjo-da-guarda.webp",
+      "alt": "Terço infantil com caixinha da oração do Anjo da Guarda, presente de batizado tradicional",
+      "cheia": false,
+      "cor": "rosa",
+      "perfil": [
+        "Terço",
+        "Tradição"
+      ],
+      "pros": [
+        "Vem em caixinha",
+        "Muito significado"
+      ],
+      "contras": [
+        "Não é para o bebê manusear"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0DSD5MNF2?tag=oquedar09-20",
+          "preco": 65.55,
+          "verificado": "2026-12-10",
+          "nota": 5,
+          "avaliacoes": 11
+        }
+      }
+    },
+    {
+      "nome": "Toalha de banho com capuz bordado Papi",
+      "img": "imagens/posts/presente-de-batizado/papi-toalha-capuz-bordado-bebe.webp",
+      "alt": "Toalha de banho Papi com capuz bordado de ursinho",
+      "cheia": false,
+      "cor": "pessego",
+      "perfil": [
+        "Banho",
+        "Útil"
+      ],
+      "pros": [
+        "Forrada e macia",
+        "Dura bastante"
+      ],
+      "contras": [
+        "Presente mais prático que simbólico"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B07N26NZMG?tag=oquedar09-20",
+          "preco": 67.03,
+          "verificado": "2026-12-10",
+          "nota": 4.8,
+          "avaliacoes": 1267
+        },
+        "ml": {
+          "url": "https://meli.la/23G4Fs6",
+          "preco": 72.9,
+          "verificado": "2026-12-24"
+        },
+        "shopee": {
+          "url": "https://s.shopee.com.br/9fNUlTQwch",
+          "preco": 78.99,
+          "verificado": "2026-12-24"
+        }
+      }
+    },
+    {
+      "nome": "O Álbum do Meu Batismo",
+      "img": "imagens/posts/presente-de-batizado/o-album-do-meu-batismo.webp",
+      "alt": "Livro O Álbum do Meu Batismo com pomba e detalhes dourados na capa",
+      "cheia": false,
+      "cor": "lavanda",
+      "perfil": [
+        "Recordação",
+        "Fotos"
+      ],
+      "pros": [
+        "Delicado",
+        "Os convidados podem escrever"
+      ],
+      "contras": [
+        "Poucas unidades costumam aparecer"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/855070167X?tag=oquedar09-20",
+          "preco": 68.75,
+          "verificado": "2026-12-10",
+          "nota": 4.9,
+          "avaliacoes": 30
+        },
+        "ml": {
+          "url": "https://meli.la/33XpmmR",
+          "preco": 69.27,
+          "verificado": "2026-12-24"
+        }
+      }
+    },
+    {
+      "nome": "Brinco de argolinha Rommanel",
+      "img": "imagens/posts/presente-de-batizado/rommanel-brinco-argola-cristal-azul.webp",
+      "alt": "Brinco Rommanel de argola dourada com cristal azul pendurado",
+      "cheia": false,
+      "cor": "rosa",
+      "perfil": [
+        "Joia",
+        "Para ela"
+      ],
+      "pros": [
+        "Marca conhecida",
+        "Fecho firme"
+      ],
+      "contras": [
+        "Pede orelha já furada"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B07XYCMWB1?tag=oquedar09-20",
+          "preco": 93.1,
+          "verificado": "2026-12-10",
+          "nota": 4.7,
+          "avaliacoes": 45
+        },
+        "shopee": {
+          "url": "https://s.shopee.com.br/6L72nMqqEp",
+          "preco": 113,
+          "verificado": "2026-12-24"
+        }
+      }
+    },
+    {
+      "nome": "Ursinho que reza azul",
+      "img": "imagens/posts/presente-de-batizado/ursinho-que-reza-azul.webp",
+      "alt": "Ursinho de pelúcia que reza com pijama azul, presente de batizado para menino",
+      "cheia": false,
+      "cor": "pessego",
+      "perfil": [
+        "Pelúcia",
+        "Oração"
+      ],
+      "pros": [
+        "Reza junto com a criança",
+        "Encanta na hora"
+      ],
+      "contras": [
+        "Confira as pilhas"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0CWS19TQB?tag=oquedar09-20",
+          "preco": 103.45,
+          "verificado": "2026-12-10",
+          "nota": 4.9,
+          "avaliacoes": 130
+        },
+        "ml": {
+          "url": "https://meli.la/2XH5UJZ",
+          "preco": 95.48,
+          "verificado": "2026-12-24"
+        },
+        "shopee": {
+          "url": "https://s.shopee.com.br/6q3JOHowDw",
+          "preco": 116.9,
+          "verificado": "2026-12-24"
+        }
+      }
+    },
+    {
+      "nome": "Imagem do Anjo da Guarda em resina",
+      "img": "imagens/posts/presente-de-batizado/imagem-anjo-da-guarda-resina.webp",
+      "alt": "Imagem de resina do Anjo da Guarda com duas crianças",
+      "cheia": false,
+      "cor": "lavanda",
+      "perfil": [
+        "Devoção",
+        "Decoração"
+      ],
+      "pros": [
+        "Cheia de detalhes",
+        "Tradicional"
+      ],
+      "contras": [
+        "Precisa ficar no alto"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0CD9CWS8L?tag=oquedar09-20",
+          "preco": 103.55,
+          "verificado": "2026-12-10",
+          "nota": 4.8,
+          "avaliacoes": 14
+        },
+        "ml": {
+          "url": "https://meli.la/11PHAE4",
+          "preco": 109,
+          "verificado": "2026-12-24"
+        },
+        "shopee": {
+          "url": "https://s.shopee.com.br/6fjtBypZYv",
+          "preco": 99,
+          "verificado": "2026-12-24"
+        }
+      }
+    },
+    {
+      "nome": "Kit Natura Mamãe e Bebê",
+      "img": "imagens/posts/presente-de-batizado/natura-mamae-e-bebe-mini-kit.webp",
+      "alt": "Kit Natura Mamãe e Bebê com três frascos pequenos",
+      "cheia": false,
+      "cor": "rosa",
+      "perfil": [
+        "Cuidado",
+        "Cheirinho"
+      ],
+      "pros": [
+        "Marca querida",
+        "Tamanho de bolsa"
+      ],
+      "contras": [
+        "Acaba rápido"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B07X9JN4X6?tag=oquedar09-20",
+          "preco": 93.19,
+          "verificado": "2026-12-10",
+          "nota": 5,
+          "avaliacoes": 12
+        },
+        "ml": {
+          "url": "https://meli.la/1nDmFLB",
+          "preco": 117.2,
+          "verificado": "2026-12-24"
+        },
+        "shopee": {
+          "url": "https://s.shopee.com.br/7Ag9mtnfY2",
+          "preco": 97.9,
+          "verificado": "2026-12-24"
+        }
+      }
+    },
+    {
+      "nome": "Le Petit: o livro do bebê",
+      "img": "imagens/posts/presente-de-batizado/le-petit-livro-do-bebe.webp",
+      "alt": "Le Petit, o livro do bebê, com capa ilustrada",
+      "cheia": false,
+      "cor": "pessego",
+      "perfil": [
+        "Memórias",
+        "Pais"
+      ],
+      "pros": [
+        "Ilustrações lindas",
+        "Tem pop-up"
+      ],
+      "contras": [
+        "Pede tempo para preencher"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/8550702781?tag=oquedar09-20",
+          "preco": 104.09,
+          "verificado": "2026-12-10",
+          "nota": 4.9,
+          "avaliacoes": 977
+        }
+      }
+    },
+    {
+      "nome": "Boneca de Nossa Senhora Aparecida Zip",
+      "img": "imagens/posts/presente-de-batizado/zip-boneca-nossa-senhora-aparecida.webp",
+      "alt": "Boneca de pano Zip de Nossa Senhora Aparecida com terço",
+      "cheia": false,
+      "cor": "lavanda",
+      "perfil": [
+        "Devoção",
+        "Brinquedo"
+      ],
+      "pros": [
+        "Macia",
+        "Apresenta a fé com carinho"
+      ],
+      "contras": [
+        "Mais indicada a famílias católicas"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0D6X98KXL?tag=oquedar09-20",
+          "preco": 109.99,
+          "verificado": "2026-12-10",
+          "nota": 4.8,
+          "avaliacoes": 9
+        },
+        "shopee": {
+          "url": "https://s.shopee.com.br/70MjaaoIt1",
+          "preco": 99.9,
+          "verificado": "2026-12-24"
+        }
+      }
+    },
+    {
+      "nome": "Colar de cruz com inicial",
+      "img": "imagens/posts/presente-de-batizado/colar-infantil-cruz-com-inicial.webp",
+      "alt": "Colar de cruz delicado com pingente de inicial",
+      "cheia": false,
+      "cor": "rosa",
+      "perfil": [
+        "Joia",
+        "Personalizado"
+      ],
+      "pros": [
+        "Leva a letra do nome",
+        "Discreto"
+      ],
+      "contras": [
+        "Só para criança maior, com adulto por perto"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B099DLL6R6?tag=oquedar09-20",
+          "preco": 116.66,
+          "verificado": "2026-12-10",
+          "nota": 4.9,
+          "avaliacoes": 31
+        }
+      }
+    },
+    {
+      "nome": "Manta com ovelhinha Buba",
+      "img": "imagens/posts/presente-de-batizado/buba-manta-com-naninha-ovelhinha-rosa.webp",
+      "alt": "Manta de bebê Buba rosa com naninha de ovelhinha",
+      "cheia": false,
+      "cor": "pessego",
+      "perfil": [
+        "Aconchego",
+        "Pronto para presente"
+      ],
+      "pros": [
+        "Duas peças em uma",
+        "Vem amarrada com laço"
+      ],
+      "contras": [
+        "A cor precisa combinar"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B07DHS5YXP?tag=oquedar09-20",
+          "preco": 66.4,
+          "verificado": "2026-12-10",
+          "nota": 4.9,
+          "avaliacoes": 412
+        },
+        "ml": {
+          "url": "https://meli.la/1d6jQha",
+          "preco": 75,
+          "verificado": "2026-12-24"
+        },
+        "shopee": {
+          "url": "https://s.shopee.com.br/70MjabVt96",
+          "preco": 65.9,
+          "verificado": "2026-12-24"
+        }
+      }
+    },
+    {
+      "nome": "Primeiro terço em caixa de madeira",
+      "img": "imagens/posts/presente-de-batizado/primeiro-terco-caixa-de-madeira.webp",
+      "alt": "Terço de contas claras em caixa redonda de madeira com cruz",
+      "cheia": false,
+      "cor": "lavanda",
+      "perfil": [
+        "Terço",
+        "Herança"
+      ],
+      "pros": [
+        "Caixa com cruz",
+        "Serve para menino ou menina"
+      ],
+      "contras": [
+        "Frase em inglês"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0F3HG4H7T?tag=oquedar09-20",
+          "preco": 117.86,
+          "verificado": "2026-12-10",
+          "nota": 4.5,
+          "avaliacoes": 139
+        }
+      }
+    },
+    {
+      "nome": "Sapatilha branca de batizado com laço",
+      "img": "imagens/posts/presente-de-batizado/sapatilha-batizado-bebe-laco-branca.webp",
+      "alt": "Sapatilha branca de bebê com laço para batizado",
+      "cheia": false,
+      "cor": "rosa",
+      "perfil": [
+        "Roupa",
+        "Para ela"
+      ],
+      "pros": [
+        "Solado macio",
+        "Vira lembrança"
+      ],
+      "contras": [
+        "Precisa saber o número"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0CYJFJYXP?tag=oquedar09-20",
+          "preco": 61.65,
+          "verificado": "2026-12-10",
+          "nota": 4.5,
+          "avaliacoes": 25
+        }
+      }
+    },
+    {
+      "nome": "Medalha de berço do Anjo da Guarda",
+      "img": "imagens/posts/presente-de-batizado/medalha-de-berco-anjo-da-guarda.webp",
+      "alt": "Medalha de berço branca com Anjo da Guarda e fita de cetim, presente de batizado delicado",
+      "cheia": false,
+      "cor": "pessego",
+      "perfil": [
+        "Proteção",
+        "Quarto"
+      ],
+      "pros": [
+        "Vem embalada para presente",
+        "Delicada"
+      ],
+      "contras": [
+        "Fica fora do alcance do bebê"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B074V6RG5G?tag=oquedar09-20",
+          "preco": 98.21,
+          "verificado": "2026-12-10",
+          "nota": 4.7,
+          "avaliacoes": 716
+        }
+      }
+    },
+    {
+      "nome": "Arca de Noé de brinquedo Maral",
+      "img": "imagens/posts/presente-de-batizado/maral-arca-de-noe-brinquedo.webp",
+      "alt": "Brinquedo Arca de Noé Maral com bonecos e animais",
+      "cheia": false,
+      "cor": "lavanda",
+      "perfil": [
+        "Brinquedo",
+        "História bíblica"
+      ],
+      "pros": [
+        "Ensina brincando",
+        "Muito colorida"
+      ],
+      "contras": [
+        "Peças para crianças maiores"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B098XRYG89?tag=oquedar09-20",
+          "preco": 107.46,
+          "verificado": "2026-12-10",
+          "nota": 4.8,
+          "avaliacoes": 129
+        },
+        "ml": {
+          "url": "https://meli.la/2ExTZDn",
+          "preco": 129.9,
+          "verificado": "2026-12-24"
+        },
+        "shopee": {
+          "url": "https://s.shopee.com.br/7Ag9muVFo9",
+          "preco": 92.5,
+          "verificado": "2026-12-24"
+        }
+      }
+    },
+    {
+      "nome": "Pulseira com inicial Tony & Sandy",
+      "img": "imagens/posts/presente-de-batizado/tony-sandy-pulseira-inicial-coracao.webp",
+      "alt": "Pulseira prateada Tony & Sandy com coração de inicial e chave",
+      "cheia": false,
+      "cor": "rosa",
+      "perfil": [
+        "Joia",
+        "Afilhada maior"
+      ],
+      "pros": [
+        "Letra à escolha",
+        "Pingentes delicados"
+      ],
+      "contras": [
+        "Tamanho grande para bebê"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B09SFNFZPL?tag=oquedar09-20",
+          "preco": 129.7,
+          "verificado": "2026-12-10",
+          "nota": 4.6,
+          "avaliacoes": 242
+        }
+      }
+    },
+    {
+      "nome": "Ursinho que reza rosa",
+      "img": "imagens/posts/presente-de-batizado/ursinho-que-reza-rosa.webp",
+      "alt": "Ursinho de pelúcia que reza com pijama rosa",
+      "cheia": false,
+      "cor": "pessego",
+      "perfil": [
+        "Pelúcia",
+        "Oração"
+      ],
+      "pros": [
+        "Fofo",
+        "Faz parte da hora de dormir"
+      ],
+      "contras": [
+        "Confira as pilhas"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0CWRZ194W?tag=oquedar09-20",
+          "preco": 107.63,
+          "verificado": "2026-12-10",
+          "nota": 4.7,
+          "avaliacoes": 116
+        },
+        "ml": {
+          "url": "https://meli.la/23EQipt",
+          "preco": 128,
+          "verificado": "2026-12-24"
+        },
+        "shopee": {
+          "url": "https://s.shopee.com.br/6fjtBzX9p4",
+          "preco": 119.9,
+          "verificado": "2026-12-24"
+        }
+      }
+    },
+    {
+      "nome": "Cruz de parede de batismo para menino",
+      "img": "imagens/posts/presente-de-batizado/cruz-de-parede-batismo-menino.webp",
+      "alt": "Cruz de parede prateada com menino rezando em caixa azul, presente de batizado para afilhado",
+      "cheia": false,
+      "cor": "lavanda",
+      "perfil": [
+        "Quarto",
+        "Lembrança"
+      ],
+      "pros": [
+        "Caixa com laço",
+        "Dura a vida toda"
+      ],
+      "contras": [
+        "Pode vir com texto em inglês"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B09BV5JKP8?tag=oquedar09-20",
+          "preco": 147.23,
+          "verificado": "2026-12-10",
+          "nota": 4.9,
+          "avaliacoes": 1183
+        }
+      }
+    },
+    {
+      "nome": "Caixa cápsula do tempo de madeira",
+      "img": "imagens/posts/presente-de-batizado/caixa-capsula-do-tempo-bebe-madeira.webp",
+      "alt": "Caixa de madeira cápsula do tempo gravada com beija-flor",
+      "cheia": false,
+      "cor": "rosa",
+      "perfil": [
+        "Memórias",
+        "18 anos"
+      ],
+      "pros": [
+        "Ideia emocionante",
+        "Madeira gravada"
+      ],
+      "contras": [
+        "Escrita em inglês"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0DMD4DGVN?tag=oquedar09-20",
+          "preco": 148.13,
+          "verificado": "2026-12-10",
+          "nota": 4.6,
+          "avaliacoes": 19
+        }
+      }
+    },
+    {
+      "nome": "Cofrinho de cerâmica Pearhead",
+      "img": "imagens/posts/presente-de-batizado/pearhead-cofrinho-porquinho-ceramica-rosa.webp",
+      "alt": "Cofrinho de porquinho Pearhead de cerâmica rosa",
+      "cheia": false,
+      "cor": "pessego",
+      "perfil": [
+        "Poupança",
+        "Decoração"
+      ],
+      "pros": [
+        "Bonito na estante",
+        "Abre sem quebrar"
+      ],
+      "contras": [
+        "É de cerâmica, pede cuidado"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B07HQVYRXY?tag=oquedar09-20",
+          "preco": 158.9,
+          "verificado": "2026-12-10",
+          "nota": 4.8,
+          "avaliacoes": 6900
+        }
+      }
+    },
+    {
+      "nome": "Porta-retrato de batismo com cruz",
+      "img": "imagens/posts/presente-de-batizado/porta-retrato-batismo-com-cruz.webp",
+      "alt": "Porta-retrato de batismo Roman claro com cruz brilhante",
+      "cheia": false,
+      "cor": "lavanda",
+      "perfil": [
+        "Foto",
+        "Estante"
+      ],
+      "pros": [
+        "Feito para a data",
+        "Cruz em destaque"
+      ],
+      "contras": [
+        "Palavra em inglês"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B07BHXHCP9?tag=oquedar09-20",
+          "preco": 167.15,
+          "verificado": "2026-12-10",
+          "nota": 4.8,
+          "avaliacoes": 89
+        }
+      }
+    },
+    {
+      "nome": "Macacão de batizado com gravata borboleta",
+      "img": "imagens/posts/presente-de-batizado/macacao-batizado-menino-gravata-borboleta.webp",
+      "alt": "Macacão branco de batizado para menino com colete e gravata borboleta",
+      "cheia": false,
+      "cor": "rosa",
+      "perfil": [
+        "Roupa",
+        "Para ele"
+      ],
+      "pros": [
+        "Peça única",
+        "Elegante"
+      ],
+      "contras": [
+        "Precisa acertar o tamanho"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0D77TXZHS?tag=oquedar09-20",
+          "preco": 205.05,
+          "verificado": "2026-12-10",
+          "nota": 4.8,
+          "avaliacoes": 9
+        }
+      }
+    },
+    {
+      "nome": "Quadro do Anjo da Guarda",
+      "img": "imagens/posts/presente-de-batizado/quadro-anjo-da-guarda-emoldurado.webp",
+      "alt": "Quadro emoldurado do Anjo da Guarda com duas crianças na ponte",
+      "cheia": false,
+      "cor": "pessego",
+      "perfil": [
+        "Decoração",
+        "Fé"
+      ],
+      "pros": [
+        "Já vem emoldurado",
+        "Imagem clássica"
+      ],
+      "contras": [
+        "Estilo antigo não agrada a todos"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0B1DFG7D3?tag=oquedar09-20",
+          "preco": 176.84,
+          "verificado": "2026-12-10",
+          "nota": 4.7,
+          "avaliacoes": 217
+        }
+      }
+    },
+    {
+      "nome": "Pulseira Rommanel com gota rosa",
+      "img": "imagens/posts/presente-de-batizado/rommanel-pulseira-gota-rosa.webp",
+      "alt": "Pulseira fina Rommanel dourada com pedra rosa em gota",
+      "cheia": false,
+      "cor": "lavanda",
+      "perfil": [
+        "Joia",
+        "Para guardar"
+      ],
+      "pros": [
+        "Banhada a ouro",
+        "Delicada"
+      ],
+      "contras": [
+        "Para quando a menina crescer"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0B1VZNTQ7?tag=oquedar09-20",
+          "preco": 227.05,
+          "verificado": "2026-12-10",
+          "nota": 4.8,
+          "avaliacoes": 27
+        },
+        "ml": {
+          "url": "https://meli.la/1ifWpjW",
+          "preco": 237.6,
+          "verificado": "2026-12-24"
+        },
+        "shopee": {
+          "url": "https://s.shopee.com.br/6q3JOIWWU7",
+          "preco": 243.9,
+          "verificado": "2026-12-24"
+        }
+      }
+    },
+    {
+      "nome": "Kit de batismo com vela, toalha e concha",
+      "img": "imagens/posts/presente-de-batizado/kit-vela-toalha-concha-batismo.webp",
+      "alt": "Kit de batismo com vela, toalha com cruz dourada e concha",
+      "cheia": false,
+      "cor": "rosa",
+      "perfil": [
+        "Cerimônia",
+        "Padrinhos"
+      ],
+      "pros": [
+        "Tudo para o rito",
+        "Vira recordação"
+      ],
+      "contras": [
+        "Confirme o que a igreja já fornece"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0HJYKCNWX?tag=oquedar09-20",
+          "preco": 201.13,
+          "verificado": "2026-12-10",
+          "nota": 4.4,
+          "avaliacoes": 15
+        }
+      }
+    },
+    {
+      "nome": "Kit de pegada do bebê com moldura",
+      "img": "imagens/posts/presente-de-batizado/kit-pegada-bebe-moldura-madeira.webp",
+      "alt": "Kit de pegada de mão e pé do bebê com molduras",
+      "cheia": false,
+      "cor": "pessego",
+      "perfil": [
+        "Memórias",
+        "Criativo"
+      ],
+      "pros": [
+        "Sem sujeira",
+        "Vira quadro"
+      ],
+      "contras": [
+        "O bebê precisa colaborar"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0F9FJCV7B?tag=oquedar09-20",
+          "preco": 269.2,
+          "verificado": "2026-12-10",
+          "nota": 4.9,
+          "avaliacoes": 58
+        }
+      }
+    },
+    {
+      "nome": "Vestido longo branco de batizado",
+      "img": "imagens/posts/presente-de-batizado/vestido-longo-branco-batizado.webp",
+      "alt": "Vestido longo branco de batizado para bebê com touca",
+      "cheia": false,
+      "cor": "lavanda",
+      "perfil": [
+        "Roupa",
+        "Tradição"
+      ],
+      "pros": [
+        "Lindo nas fotos",
+        "Vem com touca"
+      ],
+      "contras": [
+        "Precisa acertar o tamanho"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B08BFFYLH9?tag=oquedar09-20",
+          "preco": 264.86,
+          "verificado": "2026-12-10",
+          "nota": 5,
+          "avaliacoes": 15
+        }
+      }
+    },
+    {
+      "nome": "Caixa de música carrossel com luz",
+      "img": "imagens/posts/presente-de-batizado/caixa-de-musica-carrossel-rosa.webp",
+      "alt": "Caixa de música carrossel rosa com cavalinhos e luz",
+      "cheia": false,
+      "cor": "rosa",
+      "perfil": [
+        "Quarto",
+        "Encantamento"
+      ],
+      "pros": [
+        "Gira e acende",
+        "Muito bonita"
+      ],
+      "contras": [
+        "O mais caro da lista"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0D8B4FS9M?tag=oquedar09-20",
+          "preco": 314.84,
+          "verificado": "2026-12-10",
+          "nota": 4.7,
+          "avaliacoes": 130
+        }
+      }
+    }
+  ]
+}
