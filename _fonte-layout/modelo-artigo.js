@@ -381,13 +381,14 @@ ${rodape}
       { '@type': 'ListItem', position: 2, name: D.trilha[0], item: `${SITE}/category/${D.trilha[1].replace(/^categoria-|\.html$/g, '')}/` },
       { '@type': 'ListItem', position: 3, name: D.trilhaAtual, item: urlPost }] },
     // lista de presentes: cada item é um Product com a foto como ImageObject (legenda = alt) e a faixa de preço entre as lojas.
+    // Produto sem preço entra só como item da lista: Product sem offers é inválido no Search Console.
     // Sem aggregateRating: as notas vêm das lojas, não de usuários deste site (o Google não aceita nota de terceiros).
     { '@context': 'https://schema.org', '@type': 'ItemList', name: D.h1, numberOfItems: N, itemListElement: P.map((p, i) => {
       const O = ofertasDe(p), pr = O.pr.map(o => o.preco), desc = (pTxt(p.itens)[0] || '').slice(0, 300);
       const prod = { '@type': 'Product', name: nomes[i], url: `${urlPost}#p-${i + 1}`, ...(desc ? { description: desc } : {}),
         ...(p.img ? { image: { '@type': 'ImageObject', url: abs(p.img), contentUrl: abs(p.img), name: nomes[i], caption: p.alt } } : {}),
         ...(pr.length ? { offers: { '@type': 'AggregateOffer', priceCurrency: 'BRL', lowPrice: Math.min(...pr).toFixed(2), highPrice: Math.max(...pr).toFixed(2), offerCount: pr.length } } : {}) };
-      return { '@type': 'ListItem', position: i + 1, name: nomes[i], url: `${urlPost}#p-${i + 1}`, item: prod };
+      return { '@type': 'ListItem', position: i + 1, name: nomes[i], url: `${urlPost}#p-${i + 1}`, ...(pr.length ? { item: prod } : {}) };
     }) },
   ];
   // artigo: título, imagem, datas (publicação e última conferência de preços) e quem publica. Sem autor pessoa, a pedido da A.G.
