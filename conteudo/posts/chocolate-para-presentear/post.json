@@ -161,11 +161,6 @@
         "Apenas oito bombons"
       ],
       "lojas": {
-        "ml": {
-          "url": "https://meli.la/16LjdYs",
-          "preco": 108,
-          "verificado": "2026-11-22"
-        },
         "shopee": {
           "url": "https://s.shopee.com.br/3LSc8alFVF",
           "preco": 152.58,
@@ -197,11 +192,6 @@
           "preco": 89.19,
           "nota": 4.4,
           "avaliacoes": 12
-        },
-        "ml": {
-          "url": "https://meli.la/2VxWRjb",
-          "preco": 157.16,
-          "verificado": "2026-11-22"
         },
         "shopee": {
           "url": "https://s.shopee.com.br/3qOsjVjLUM",
@@ -259,11 +249,6 @@
           "preco": 101.74,
           "nota": 4,
           "avaliacoes": 1
-        },
-        "ml": {
-          "url": "https://meli.la/1YQD8uG",
-          "preco": 144.39,
-          "verificado": "2026-11-22"
         }
       }
     },
@@ -285,13 +270,6 @@
         "Apenas dez unidades"
       ],
       "lojas": {
-        "ml": {
-          "url": "https://meli.la/2f5D3Fj",
-          "preco": 147.24,
-          "verificado": "2026-11-22",
-          "nota": 4.9,
-          "avaliacoes": 51
-        },
         "shopee": {
           "url": "https://s.shopee.com.br/3g5SXCjypL",
           "preco": 158.4,
@@ -317,11 +295,6 @@
         "Preço alto pelo peso"
       ],
       "lojas": {
-        "ml": {
-          "url": "https://meli.la/2yUZfDA",
-          "preco": 159.9,
-          "verificado": "2026-11-22"
-        },
         "shopee": {
           "url": "https://s.shopee.com.br/4B1j87i4oS",
           "preco": 159.9,
@@ -405,11 +378,6 @@
           "preco": 141.55,
           "nota": 4.4,
           "avaliacoes": 236
-        },
-        "ml": {
-          "url": "https://meli.la/2o6tAxA",
-          "preco": 249.9,
-          "verificado": "2026-11-22"
         }
       }
     },
@@ -470,11 +438,6 @@
         "Preço alto pelo peso"
       ],
       "lojas": {
-        "ml": {
-          "url": "https://meli.la/1pmycbK",
-          "preco": 259.9,
-          "verificado": "2026-11-22"
-        },
         "shopee": {
           "url": "https://s.shopee.com.br/1qdoLrPp3q",
           "preco": 259.9,
@@ -539,11 +502,6 @@
           "nota": 4.8,
           "avaliacoes": 13
         },
-        "ml": {
-          "url": "https://meli.la/1MEqVcP",
-          "preco": 44.9,
-          "verificado": "2026-11-22"
-        },
         "shopee": {
           "url": "https://s.shopee.com.br/2BGekTOYNw",
           "preco": 42.9,
@@ -598,11 +556,6 @@
           "url": "https://www.amazon.com.br/dp/B0H3QT3SCD?tag=oquedar09-20",
           "verificado": "2026-11-22",
           "preco": 49.9
-        },
-        "ml": {
-          "url": "https://meli.la/2nHoPXw",
-          "preco": 78.9,
-          "verificado": "2026-11-22"
         },
         "shopee": {
           "url": "https://s.shopee.com.br/20xEYAPBiv",
@@ -884,11 +837,6 @@
           "preco": 149.9,
           "nota": 4.3,
           "avaliacoes": 337
-        },
-        "ml": {
-          "url": "https://meli.la/1HRnhsX",
-          "preco": 169.9,
-          "verificado": "2026-11-22"
         }
       }
     },

@@ -425,13 +425,6 @@
           "preco": 103.9,
           "verificado": "2026-11-21"
         },
-        "ml": {
-          "url": "https://meli.la/1QsKs5r",
-          "preco": 150.82,
-          "verificado": "2026-11-21",
-          "nota": 5,
-          "avaliacoes": 120
-        },
         "shopee": {
           "url": "https://s.shopee.com.br/qlFpiRZer",
           "preco": 99.99,
@@ -613,13 +606,6 @@
           "avaliacoes": 1,
           "preco": 144.5,
           "verificado": "2026-11-21"
-        },
-        "ml": {
-          "url": "https://meli.la/1KD2gUt",
-          "preco": 78.99,
-          "verificado": "2026-11-21",
-          "nota": 4.9,
-          "avaliacoes": 107
         }
       }
     }
