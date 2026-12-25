@@ -58,11 +58,11 @@ Essa edição de Natal traz 12 trufas de ganache de chocolate ao leite cobertas 
 
 É indicada para quem prefere chocolate ao leite e gosta de trufas com recheio cremoso. Por ser uma edição natalina, combina especialmente com lembranças de fim de ano, presentes para anfitriões e pequenas confraternizações.
 
-### 9. Lindt Dulces Deseos 143 g
+### 9. Caixa de corações Chocolataria Gramado
 
-A caixa contém 15 bombons finos sortidos, com combinações como Sueños, de chocolate amargo com recheio de creme de chocolate, e Dulzura, de chocolate ao leite com recheio de avelã. A seleção mistura sabores diferentes sem perder o perfil clássico dos bombons.
+Ela chega com laço de fita e corações embrulhados em vermelho, então nem precisa de papel de presente. É aquele mimo que cabe na bolsa e aparece na hora certa: no fim do jantar, em cima do travesseiro ou junto com um bilhete.
 
-É uma opção para quem gosta de chocolates recheados e prefere receber uma variedade em vez de uma única receita. Pode acompanhar um presente de aniversário ou ser uma lembrança de Natal para alguém que aprecia doces mais elaborados.
+Combina com quem está começando a namorar, com a amiga que merece um carinho ou com um presente maior que pedia um toque doce. Como a caixa é pequena, funciona melhor como lembrança do que como presente principal.
 
 ### 10. Nhá Benta Kopenhagen, caixa com 6
 
@@ -134,11 +134,11 @@ Esse tablete grande de chocolate ao leite tem textura macia e vem em uma embalag
 
 Com 300 g, pode ser compartilhado ou guardado para aproveitar aos poucos. É indicado para presentear alguém que já aprecia chocolates mais tradicionais, seja em um aniversário, no Natal ou como lembrança de agradecimento.
 
-### 21. Lindt Dubai Style 70% pistache e kadayif
+### 21. Tablete Kopenhagen 70% amargo
 
-Essa edição especial combina uma barra de chocolate com 70% de cacau e recheio de pasta de pistache com massa kadayif crocante. São 145 g de chocolate, em uma proposta que mistura o sabor mais intenso do cacau com um recheio de textura diferente.
+Sabe aquela pessoa que recusa chocolate porque acha doce demais? Este tablete da Kopenhagen é para ela. O amargo aparece de verdade, e a embalagem escura já deixa o presente com cara de coisa fina.
 
-É uma sugestão para quem gosta de chocolate amargo e tem curiosidade sobre a combinação de pistache com massa crocante. Pode ser um presente de aniversário ou amigo secreto para alguém que já experimentou várias barras tradicionais.
+Fica ótimo ao lado de um café especial ou de um vinho, para ser provado aos poucos depois do jantar. Se você não sabe se a pessoa gosta de chocolate amargo, prefira uma opção ao leite, porque o sabor é intenso.
 
 ### 22. Dengo drágeas de cupuaçu 150 g
 
@@ -196,11 +196,11 @@ O conjunto tem uma panela de fondue de aço inox com cabo de baquelite e inclui 
 
 Pode ser uma escolha para casais, pessoas que gostam de receber visitas ou famílias que costumam fazer programas à mesa. O chocolate, as frutas e os outros acompanhamentos são comprados à parte.
 
-### 30. Kit fondue para casal com petisqueira de madeira
+### 30. Kit fondue Wolff para duas pessoas
 
-Esse conjunto combina uma peça de fondue de cerâmica e aço inox com uma gamela petisqueira de madeira, pensada para servir frutas e acompanhamentos. A proposta é reunir os itens para montar uma experiência a dois em casa.
+Duas pessoas, dois garfinhos e uma panelinha vermelha no meio da mesa: o presente já vem com o programa da noite. É só derreter o chocolate, cortar morangos e deixar o celular longe.
 
-É uma ideia de presente para casais, especialmente para quem gosta de preparar sobremesas e aproveitar momentos tranquilos. Você pode complementar o conjunto com chocolate e frutas, deixando o presente mais completo e pronto para um encontro especial.
+É uma boa ideia para casais, inclusive para quem mora em apartamento pequeno e não quer um aparelho grande guardado no armário. Para o presente ficar completo, coloque uma barra de chocolate e um pacote de marshmallow junto.
 
 ### 31. Livro Enciclopédia do chocolate
 

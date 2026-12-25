@@ -313,27 +313,34 @@
       }
     },
     {
-      "nome": "Lindt Dulces Deseos 143 g",
-      "img": "imagens/posts/chocolate-para-presentear/lindt-dulces-deseos-bombons-finos.webp",
-      "alt": "Caixa com 15 bombons finos sortidos de chocolate amargo e ao leite.",
+      "nome": "Caixa de corações Chocolataria Gramado",
+      "img": "imagens/posts/chocolate-para-presentear/caixa-coracoes-chocolataria-gramado.webp",
+      "alt": "Caixa com corações de chocolate em papel vermelho e laço de fita, da Chocolataria Gramado.",
       "cheia": false,
       "cor": "pessego",
       "perfil": [
-        "Bombons",
-        "Sortidos"
+        "Romântico",
+        "Mimo"
       ],
       "pros": [
-        "15 bombons",
-        "Recheios variados"
+        "Já vem com laço",
+        "Preço de lembrança"
       ],
       "contras": [
-        "Pouca quantidade pelo preço"
+        "É pequena, acaba rápido"
       ],
       "lojas": {
-        "ml": {
-          "url": "https://meli.la/23riJRn",
-          "preco": 179.91,
-          "verificado": "2026-11-22"
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0GH4Y1745?tag=oquedar09-20",
+          "preco": 27.23,
+          "verificado": "2026-12-24",
+          "nota": 4.6,
+          "avaliacoes": 110
+        },
+        "shopee": {
+          "url": "https://s.shopee.com.br/9ARELcXfLE",
+          "preco": 34.6,
+          "verificado": "2026-12-24"
         }
       }
     },
@@ -669,27 +676,29 @@
       }
     },
     {
-      "nome": "Lindt Dubai Style 70% pistache e kadayif",
-      "img": "imagens/posts/chocolate-para-presentear/lindt-dubai-style-70-pistache-kadayif.webp",
-      "alt": "Barra de chocolate 70% cacau recheada com pistache e kadayif crocante.",
+      "nome": "Tablete Kopenhagen 70% amargo",
+      "img": "imagens/posts/chocolate-para-presentear/kopenhagen-tablete-70-amargo.webp",
+      "alt": "Tablete de chocolate Kopenhagen Dark 70% cacau em embalagem marrom.",
       "cheia": false,
       "cor": "pessego",
       "perfil": [
         "Amargo",
-        "Pistache"
+        "Cacau 70%"
       ],
       "pros": [
-        "Cacau 70%",
-        "Recheio crocante"
+        "Para quem prefere menos doce",
+        "Embalagem elegante"
       ],
       "contras": [
-        "Preço alto para uma barra"
+        "Sabor intenso não agrada a todos"
       ],
       "lojas": {
-        "ml": {
-          "url": "https://meli.la/1a72qHK",
-          "preco": 159.91,
-          "verificado": "2026-11-22"
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0GYYXW1XZ?tag=oquedar09-20",
+          "preco": 36.9,
+          "verificado": "2026-12-25",
+          "nota": 4.6,
+          "avaliacoes": 53
         }
       }
     },
@@ -920,9 +929,9 @@
       }
     },
     {
-      "nome": "Kit fondue para casal com petisqueira de madeira",
-      "img": "imagens/posts/chocolate-para-presentear/kit-fondue-casal-petisqueira-madeira.webp",
-      "alt": "Kit de fondue de cerâmica e aço inox com petisqueira de madeira.",
+      "nome": "Kit fondue Wolff para duas pessoas",
+      "img": "imagens/posts/chocolate-para-presentear/kit-fondue-wolff-duas-pessoas.webp",
+      "alt": "Aparelho de fondue de porcelana vermelha com dois garfinhos, da Wolff.",
       "cheia": false,
       "cor": "pessego",
       "perfil": [
@@ -930,17 +939,29 @@
         "Casal"
       ],
       "pros": [
-        "Petisqueira de madeira",
-        "Peça de cerâmica e inox"
+        "Já vira programa a dois",
+        "Não ocupa espaço"
       ],
       "contras": [
-        "Chocolate comprado à parte"
+        "Só serve porções pequenas"
       ],
       "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0BB83RVFH?tag=oquedar09-20",
+          "preco": 66.49,
+          "verificado": "2026-12-24",
+          "nota": 4.5,
+          "avaliacoes": 49
+        },
         "ml": {
-          "url": "https://meli.la/2DQX686",
-          "preco": 78.9,
-          "verificado": "2026-11-22"
+          "url": "https://meli.la/2Y4z3mi",
+          "preco": 58,
+          "verificado": "2026-12-24"
+        },
+        "shopee": {
+          "url": "https://s.shopee.com.br/5qAmEjnlkA",
+          "preco": 59,
+          "verificado": "2026-12-24"
         }
       }
     },
