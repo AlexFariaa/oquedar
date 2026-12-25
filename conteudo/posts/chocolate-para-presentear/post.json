@@ -161,6 +161,11 @@
         "Apenas oito bombons"
       ],
       "lojas": {
+        "ml": {
+          "url": "https://meli.la/1g8KPwU",
+          "preco": 139.42,
+          "verificado": "2026-12-25"
+        },
         "shopee": {
           "url": "https://s.shopee.com.br/3LSc8alFVF",
           "preco": 152.58,
@@ -270,6 +275,11 @@
         "Apenas dez unidades"
       ],
       "lojas": {
+        "ml": {
+          "url": "https://meli.la/1Ycbkg6",
+          "preco": 159.9,
+          "verificado": "2026-12-25"
+        },
         "shopee": {
           "url": "https://s.shopee.com.br/3g5SXCjypL",
           "preco": 158.4,
@@ -556,6 +566,11 @@
           "url": "https://www.amazon.com.br/dp/B0H3QT3SCD?tag=oquedar09-20",
           "verificado": "2026-11-22",
           "preco": 49.9
+        },
+        "ml": {
+          "url": "https://meli.la/26DY31N",
+          "preco": 39.9,
+          "verificado": "2026-12-25"
         },
         "shopee": {
           "url": "https://s.shopee.com.br/20xEYAPBiv",
