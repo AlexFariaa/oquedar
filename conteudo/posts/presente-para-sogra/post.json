@@ -61,6 +61,56 @@
       "Massagem com aquecimento para ela descansar de verdade."
     ]
   ],
+  "resposta": {
+    "texto": "Na dúvida, um bom presente para sogra é algo bonito que ela possa usar para si, sem depender de tamanho. Nossas três escolhas são a {27|pashmina Achillea}, se você quer um presente com presença, o {0|kit de sabonetes Giorno Bagno}, se a ideia é gastar pouco, e a {32|almofada massageadora}, para mimar de verdade.",
+    "orcamento": [
+      [
+        "Até R$ 50",
+        [
+          0,
+          3,
+          9
+        ]
+      ],
+      [
+        "De R$ 50 a R$ 100",
+        [
+          6,
+          2,
+          14
+        ]
+      ],
+      [
+        "De R$ 100 a R$ 200",
+        [
+          27,
+          25,
+          31
+        ]
+      ],
+      [
+        "Acima de R$ 200",
+        [
+          33,
+          32
+        ]
+      ]
+    ],
+    "situacoes": [
+      [
+        "Para a sogra que não gosta de nada",
+        "vá no que se usa ou se come e não ocupa espaço, como as {31|trufas sortidas Lindt} e o {0|kit de sabonetes}."
+      ],
+      [
+        "Para a sogra que já tem tudo",
+        "aposte no afeto: um {9|porta-retrato} já com a foto da família dentro."
+      ],
+      [
+        "Para impressionar no primeiro encontro",
+        "leve a {26|caixa de bombons Ferrero Rocher}, que agrada sem ser íntima demais."
+      ]
+    ]
+  },
   "posNemTodo": null,
   "marcas": [
     "o que mais conta é mostrar que você presta atenção",
@@ -1293,5 +1343,6 @@
         }
       }
     }
-  ]
+  ],
+  "atualizado": "2026-12-26"
 }

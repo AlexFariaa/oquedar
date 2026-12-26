@@ -158,6 +158,15 @@ body:not(.cab-oculto) .filtro{top:88px}
 .pausa .resto p+p{margin-top:var(--e3)}
 
 .texto-art h2{margin-bottom:var(--e5)}
+/* resposta rápida no topo */
+.resposta{margin-bottom:var(--e7)}
+.resposta h2{margin-bottom:var(--e3)}
+.resposta h3{font-size:var(--t-corpo);margin:var(--e5) 0 var(--e2)}
+.resposta ul{display:grid;gap:var(--e2)}
+.resposta p,.resposta li{line-height:1.6;max-width:46em}
+.resposta a{font-weight:var(--peso-forte);text-underline-offset:3px}
+.resposta li a{font-weight:var(--peso-normal)}
+.resposta .meta{margin-top:var(--e5)}
 .marcadores{display:flex;flex-wrap:wrap;gap:var(--e2);margin-top:var(--e4)}
 .marcadores li a{display:inline-flex;align-items:center;min-height:44px;padding:0 var(--e4);border-radius:var(--pilula);background:#fff;border:1px solid var(--fio);text-decoration:none;transition:border-color .2s var(--curva)}
 .marcadores li a:hover{border-color:var(--tinta)}

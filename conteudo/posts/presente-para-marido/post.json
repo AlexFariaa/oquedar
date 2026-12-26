@@ -64,6 +64,56 @@
       "Para montar a lembrança das corridas do Senna."
     ]
   ],
+  "resposta": {
+    "texto": "O melhor presente para marido é o que entra na rotina dele ou conversa com um gosto antigo. Se você quer decidir agora, vá de {19|carteira Tommy Hilfiger} para usar todo dia, {6|tábua de frios Lumai} para curtir a dois gastando menos, ou {21|LEGO da McLaren de Ayrton Senna} para surpreender.",
+    "orcamento": [
+      [
+        "Até R$ 100",
+        [
+          1,
+          0
+        ]
+      ],
+      [
+        "De R$ 100 a R$ 200",
+        [
+          6,
+          3,
+          10
+        ]
+      ],
+      [
+        "De R$ 200 a R$ 400",
+        [
+          15,
+          16,
+          21
+        ]
+      ],
+      [
+        "Acima de R$ 400",
+        [
+          29,
+          26,
+          31
+        ]
+      ]
+    ],
+    "situacoes": [
+      [
+        "Para o marido que não gosta de nada",
+        "troque algo que ele já usa por uma versão melhor, como o {1|pijama Lupo} ou o {7|kit de cuecas Calvin Klein}."
+      ],
+      [
+        "Para o marido que já tem tudo",
+        "fuja do básico com o {21|LEGO do Senna} ou o {18|kit de copos de uísque}."
+      ],
+      [
+        "Para curtir a dois",
+        "escolha a {6|tábua de frios} ou o {10|kit para vinho}."
+      ]
+    ]
+  },
   "posNemTodo": null,
   "marcas": [
     "o que costuma funcionar é um presente que encaixa na rotina dele",
@@ -1139,5 +1189,6 @@
         }
       }
     }
-  ]
+  ],
+  "atualizado": "2026-12-26"
 }

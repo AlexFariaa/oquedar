@@ -61,6 +61,49 @@
       "Um astronauta que projeta estrelas no teto."
     ]
   ],
+  "resposta": {
+    "texto": "Dá para acertar em um presente barato gastando menos de R$ 50. O {11|livro Hábitos Atômicos} serve para muita gente, a {0|luminária de mesa LED} é a opção mais em conta da lista e o {9|projetor astronauta} é o mais divertido de abrir.",
+    "orcamento": [
+      [
+        "Até R$ 30",
+        [
+          0,
+          1,
+          3
+        ]
+      ],
+      [
+        "De R$ 30 a R$ 50",
+        [
+          11,
+          15,
+          10
+        ]
+      ],
+      [
+        "De R$ 50 a R$ 100",
+        [
+          22,
+          27,
+          30
+        ]
+      ]
+    ],
+    "situacoes": [
+      [
+        "Para amigo secreto com quem você tem pouca intimidade",
+        "os {15|bombons Ferrero Collection} agradam sem precisar conhecer o gosto da pessoa."
+      ],
+      [
+        "Para quem não gosta de nada",
+        "prefira o que se usa todo dia, como o {30|copo térmico Stanley}."
+      ],
+      [
+        "Para adolescente",
+        "o {9|projetor astronauta} muda a cara do quarto."
+      ]
+    ]
+  },
   "posNemTodo": null,
   "marcas": [
     "Presente barato não é sinônimo de presente sem graça",
@@ -1118,5 +1161,6 @@
         }
       }
     }
-  ]
+  ],
+  "atualizado": "2026-12-26"
 }

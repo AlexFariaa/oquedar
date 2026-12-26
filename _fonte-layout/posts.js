@@ -57,6 +57,7 @@ for (const P0 of pub) {
     trilha: [CATNOME[P0.trilha] || P0.trilha, `categoria-${P0.trilha}.html`], trilhaAtual: P0.trilhaAtual, palavraChave: P0.palavraChave, secao: P0.cat,
     capa: P0.capa, fatos: P0.fatos, intro: post.intro, produtos,
     pouco: (P0.pouco || []).map(([i, selo, porque], j) => ({ i, selo, porque, cor: CORES[j] })),
+    resposta: P0.resposta || null,
     nemTodo, posNemTodo: P0.posNemTodo, comoEscolhemos, qualCombina, extras, faq, fechamento,
     marcas: P0.marcas || [], links: (P0.links || []).filter(([, href]) => { const alvo = todos.find(t => t.slug + '.html' === href); return !alvo || publicado(alvo); }), artigo: a0, outros: lista.filter(x => x !== a0),
   };

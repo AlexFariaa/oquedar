@@ -58,7 +58,7 @@ ${linka(blocosHtml(p.itens, '        '))}      </div>
   };
 
   // índice: só as seções que o post tem
-  const indice = [['intro', 'Introdução'], ['rapido', 'Se você tem pouco tempo'], ['selecao', 'Seleção O que dar de presente']];
+  const indice = [...(D.resposta ? [['resposta', 'Resposta rápida']] : []), ['intro', 'Introdução'], ['rapido', 'Se você tem pouco tempo'], ['selecao', 'Seleção O que dar de presente']];
   G.forEach((g, k) => indice.push(['grupo-' + (k + 1), g.curto || g.titulo.replace(/:.*$/, '')]));
   if (D.comoEscolhemos) indice.push(['escolhemos', 'Como escolhemos']);
   indice.push(['comp', 'Comparativo rápido']);
@@ -67,6 +67,32 @@ ${linka(blocosHtml(p.itens, '        '))}      </div>
   if (D.faq) indice.push(['faq', 'Perguntas frequentes']);
   if (D.fechamento) indice.push(['fecho', 'Fechamento']);
   const listaIndice = indice.map(([id, t]) => `<li><a href="#${id}">${t}</a></li>`).join('');
+
+  // resposta rápida no topo (post.json > resposta): texto com {i|nome}, faixas por orçamento e situações; o preço vem das ofertas
+  const respostaHtml = () => {
+    const R = D.resposta; if (!R) return '';
+    const elo = (i, t) => { if (!P[i]) throw new Error(D.slug + ': resposta aponta para o produto ' + i); return `<a href="#p-${i + 1}">${esc(t)}</a>`; };
+    const rico = t => esc(t).replace(/\{(\d+)\|([^}]+)\}/g, (_, i, n) => elo(+i, n));
+    const usados = new Set(), val = i => { usados.add(i); const m = ofertasDe(P[i]).melhor; return m && m.preco > 0 ? ' (' + reais(m.preco) + ')' : ''; };
+    const faixas = (R.orcamento || []).map(([r, l]) => `<li><b>${esc(r)}:</b> ${l.map(i => elo(i, nomes[i]) + val(i)).join(', ')}.</li>`).join('\n            ');
+    const datas = [...usados].map(i => (ofertasDe(P[i]).melhor || {}).verificado).filter(Boolean).sort();
+    const quando = datas.length ? (datas[0] === datas[datas.length - 1] ? 'em ' + dataBR(datas[0]) : 'entre ' + dataBR(datas[0]) + ' e ' + dataBR(datas[datas.length - 1])) : '';
+    return `<section class="texto-art bloco-cor c-pessego resposta" id="resposta" aria-labelledby="t-resposta">
+          <h2 class="sub" id="t-resposta">Resposta rápida</h2>
+          <p>${rico(R.texto)}</p>
+          <h3>Por quanto você quer gastar</h3>
+          <ul>
+            ${faixas}
+          </ul>
+          <h3>Por situação</h3>
+          <ul>
+            ${(R.situacoes || []).map(([r, t]) => `<li><b>${esc(r)}:</b> ${rico(t)}</li>`).join('\n            ')}
+          </ul>
+          ${quando ? `<p class="meta">Menor preço entre as lojas, conferido ${quando}. Pode mudar.</p>` : ''}
+        </section>
+
+        `;
+  };
 
   const temPreco = P.some(p => ofertasDe(p).pr.length), temNota = P.some(p => notaDe(p));
   const total = P.map((p, i) => {
@@ -171,7 +197,7 @@ ${D.fatos.map(f => `              <li><b>${f[0]}</b><span>${f[1]}</span></li>`).
       <div class="art-main">
         <details class="indice-movel"><summary>Neste artigo</summary><ol>${listaIndice}</ol></details>
 
-        <section id="intro" class="intro leitura" aria-label="Introdução">
+        ${respostaHtml()}<section id="intro" class="intro leitura" aria-label="Introdução">
           ${D.intro.map(x => linka(`<p>${esc(x)}</p>`)).join('\n          ')}
         </section>
 
