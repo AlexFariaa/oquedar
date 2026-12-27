@@ -19,16 +19,18 @@
   "cor": "pessego",
   "pre": "cli-",
   "capa": {
-    "src": "imagens/capa-melhor-climatizador.webp",
-    "alt": "Climatizadores de ar de vários tamanhos lado a lado para escolher o melhor climatizador",
+    "src": "imagens/capa-melhor-climatizador-para-sala.webp",
+    "alt": "Mulher sentada no sofá da sala com controle remoto na mão, ao lado da janela",
     "largura": 1400,
-    "altura": 933
+    "altura": 933,
+    "credito": "Magnific"
   },
   "cartao": {
-    "src": "imagens/capa-melhor-climatizador.webp",
-    "alt": "Climatizadores de ar de vários tamanhos lado a lado para escolher o melhor climatizador",
+    "src": "imagens/capa-melhor-climatizador-para-sala.webp",
+    "alt": "Mulher sentada no sofá da sala com controle remoto na mão, ao lado da janela",
     "largura": 1400,
-    "altura": 933
+    "altura": 933,
+    "credito": "Magnific"
   },
   "fatos": [
     [

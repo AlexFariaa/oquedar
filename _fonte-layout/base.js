@@ -333,7 +333,7 @@ const rodape = `
     </div>
     <p class="palavra" aria-hidden="true">O que <span>dar?</span></p>
     <div class="linha"><span>© ${new Date(process.env.OQD_AGORA || Date.now()).getFullYear()} O que dar?</span><span><a href="https://a2agency.com.br/">Criação de sites profissionais</a> por A2 Marketing</span></div>
-    <p class="creditos">Fotos: Magnific (benzoix, ArthurHidden, gpointstudio e equipe Magnific), Lummi (lébéa) e oquedar.com.</p>
+    <p class="creditos">Fotos: Magnific (benzoix, ArthurHidden, gpointstudio, lookstudio e equipe Magnific), Lummi (lébéa) e oquedar.com.</p>
   </div>
 </footer>
 <button class="assist-bt" type="button" id="assist-bt" aria-label="Dúvidas? Abrir ajuda" aria-controls="assist" aria-expanded="false"><span class="bola"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg></span><span class="txt-a">Dúvidas?</span></button>

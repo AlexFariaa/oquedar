@@ -19,16 +19,18 @@
   "cor": "lavanda",
   "pre": "cap-",
   "capa": {
-    "src": "imagens/capa-climatizador-ou-ar-condicionado-portatil.webp",
-    "alt": "Climatizador de ar de um lado e ar-condicionado portátil do outro para comparar qual vale mais a pena",
+    "src": "imagens/capa-climatizador-ou-ar-condicionado.webp",
+    "alt": "Mulher sorrindo no sofá de uma sala com ar-condicionado split na parede",
     "largura": 1400,
-    "altura": 933
+    "altura": 933,
+    "credito": "benzoix / Magnific"
   },
   "cartao": {
-    "src": "imagens/capa-climatizador-ou-ar-condicionado-portatil.webp",
-    "alt": "Climatizador de ar de um lado e ar-condicionado portátil do outro para comparar qual vale mais a pena",
+    "src": "imagens/capa-climatizador-ou-ar-condicionado.webp",
+    "alt": "Mulher sorrindo no sofá de uma sala com ar-condicionado split na parede",
     "largura": 1400,
-    "altura": 933
+    "altura": 933,
+    "credito": "benzoix / Magnific"
   },
   "fatos": [
     [

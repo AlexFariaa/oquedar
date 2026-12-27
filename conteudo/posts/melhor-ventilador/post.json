@@ -18,16 +18,18 @@
   "cor": "lavanda",
   "pre": "ven-",
   "capa": {
-    "src": "imagens/capa-melhor-ventilador.webp",
-    "alt": "Ventiladores de mesa, de coluna e de torre lado a lado para escolher o melhor ventilador",
+    "src": "imagens/capa-melhor-ventilador-para-casa.webp",
+    "alt": "Mulher sorrindo em casa na frente de um ventilador de coluna em dia de calor",
     "largura": 1400,
-    "altura": 933
+    "altura": 933,
+    "credito": "lookstudio / Magnific"
   },
   "cartao": {
-    "src": "imagens/capa-melhor-ventilador.webp",
-    "alt": "Ventiladores de mesa, de coluna e de torre lado a lado para escolher o melhor ventilador",
+    "src": "imagens/capa-melhor-ventilador-para-casa.webp",
+    "alt": "Mulher sorrindo em casa na frente de um ventilador de coluna em dia de calor",
     "largura": 1400,
-    "altura": 933
+    "altura": 933,
+    "credito": "lookstudio / Magnific"
   },
   "fatos": [
     [
