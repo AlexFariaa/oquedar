@@ -316,14 +316,10 @@ ${D.qualCombina ? `
   <section class="secao-art wrap" aria-labelledby="t-news-fim">
     <div class="news-fim entra">
       <div class="pilha" aria-hidden="true">${[0, 1, 2, 3, 4].filter(i => i < N).map(i => `<span class="c-${P[i].cor}">${imgProd(i)}</span>`).join('')}</div>
-      <span class="tag">Newsletter O que dar?</span>
+      <span class="tag">O que dar? no Pinterest</span>
       <p class="titulo" id="t-news-fim">Ideias de presentes sempre.</p>
-      <p class="abre">Inscreva-se na nossa Newsletter e receba as melhores dicas de presentes no seu email.</p>
-      <form action="#" onsubmit="return false" aria-label="Assinar a newsletter">
-        <label class="sr" for="email-fim">Seu e-mail</label>
-        <div class="campo"><input id="email-fim" type="email" placeholder="seu@email.com" autocomplete="email"><button class="btn btn-oferta" type="submit">Assinar</button></div>
-        <small>O envio ainda não está conectado.</small>
-      </form>
+      <p class="abre">Siga o O que dar? no Pinterest e salve as ideias nas suas pastas para quando a data chegar.</p>
+      <p><a class="btn btn-oferta" href="https://br.pinterest.com/oquedarpresentes/" target="_blank" rel="noopener">Seguir no Pinterest</a></p>
     </div>
   </section>
 

@@ -4,7 +4,7 @@ const fs = require('fs'), path = require('path');
 const { OUT } = require('./base.js');
 const POSTS = fs.readdirSync(path.join(__dirname, '..', 'conteudo', 'posts'));
 const PAGS = ['sobre-nos', 'contato', 'termos-de-uso', 'politica-privacidade', 'declaracao-de-afiliados'];
-const arquivos = fs.readdirSync(OUT).filter(f => /^(layout-alta-fidelidade|categoria-[a-z]+)\.html$/.test(f) || POSTS.includes(f.replace('.html', '')) || PAGS.includes(f.replace('.html', '')));
+const arquivos = fs.readdirSync(OUT).filter(f => /^(layout-alta-fidelidade|ultimos-posts|categoria-[a-z]+)\.html$/.test(f) || POSTS.includes(f.replace('.html', '')) || PAGS.includes(f.replace('.html', '')));
 for (const f of arquivos) {
   let h = fs.readFileSync(path.join(OUT, f), 'utf8'), antes = h;
   // dados estruturados (schema.org) precisam de endereços completos: ficam de fora da troca

@@ -89,14 +89,14 @@ ${corpo(quem.slice(1))}
       <a class="c-rosa" href="tel:+55${tel.replace(/\D/g, '')}"><span class="rotulo">Telefone</span><b>${esc(tel)}</b></a>
       <div class="c-pessego"><span class="rotulo">Localização</span><b>${esc(loc)}</b></div>
     </div>`;
-  fs.writeFileSync(path.join(OUT, 'contato.html'), pagina('contato.html', 'Contato', 'Fale com o O que dar?: e-mail, telefone e localização.', 'Contato', 'Entre em contato.', null, miolo));
+  fs.writeFileSync(path.join(OUT, 'contato.html'), pagina('contato.html', 'Contato', 'Fale com a equipe do O que dar?: e-mail, telefone e localização para dúvidas, sugestões e parcerias.', 'Contato', 'Entre em contato.', null, miolo));
 }
 
 // Termos, Política e Declaração: texto integral
 for (const [arq, rot, desc] of [
-  ['termos-de-uso', 'Termos de Uso', 'Termos de uso do O que dar?.'],
-  ['politica-privacidade', 'Política de Privacidade', 'Como o O que dar? trata os seus dados.'],
-  ['declaracao-de-afiliados', 'Declaração de Afiliados', 'Como funcionam os links de afiliados do O que dar?.'],
+  ['termos-de-uso', 'Termos de Uso', 'Leia os termos de uso do O que dar?: regras do site, conteúdo, links para lojas e responsabilidades.'],
+  ['politica-privacidade', 'Política de Privacidade', 'Entenda como o O que dar? trata os seus dados, o uso de cookies e os seus direitos ao navegar no site.'],
+  ['declaracao-de-afiliados', 'Declaração de Afiliados', 'Entenda como funcionam os links de afiliados do O que dar? e por que você não paga nada a mais por isso.'],
 ]) {
   const bl = blocos('pagina-' + arq + '.txt').filter(b => b.t !== 'IMG');
   const tit = bl[0] && /^H[12]$/.test(bl[0].t) ? bl.shift().x : rot;

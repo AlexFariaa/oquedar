@@ -15,7 +15,7 @@ const CATS = [
   ['Interesse', 'interesse', 'pessego', 'Presentes por interesse.', 'Ideias para quem tem um hobby, um esporte ou uma paixão. Escolha pelo que a pessoa gosta e a gente mostra o que combina.', 'imagens/categorias/interesse.jpg', 'Mãos servindo macarons rosa numa xícara com borda dourada'],
   ['Profissão', 'profissao', 'lavanda', 'Presentes por profissão.', 'Ideias para presentear colegas, chefes e quem ama o que faz.', 'imagens/categorias/profissao.jpg', 'Pessoa comemorando aniversário no escritório'],
   ['Ocasião', 'ocasiao', 'rosa', 'Presentes por ocasião.', 'Aniversário, Natal, Dia das Mães e outras datas. Escolha pela ocasião e encontre o presente certo.', 'imagens/categorias/ocasiao.jpg', 'Caixa de presente rosa com laço de fita branca'],
-  ['Preço', 'preco', 'pessego', 'Presentes por preço.', 'Ideias organizadas pelo quanto você quer gastar.', 'imagens/categorias/preco.jpg', 'Caixa de presente embrulhada com ramo de pinheiro e etiqueta'],
+  ['Preço', 'preco', 'pessego', 'Presentes por preço.', 'Ideias organizadas pelo quanto você quer gastar, do presente baratinho ao mais especial.', 'imagens/categorias/preco.jpg', 'Caixa de presente embrulhada com ramo de pinheiro e etiqueta'],
   ['Namoro', 'namoro', 'rosa', 'Presentes para namoro.', 'Ideias para cada fase do namoro, do primeiro mês às datas especiais.', 'imagens/aniversario.jpg', 'Casais comemorando um aniversário'],
 ];
 // assuntos de exemplo só na categoria Interesse (aprovado no layout)
@@ -105,4 +105,48 @@ ${rodape}
 </html>`;
   fs.writeFileSync(path.join(OUT, `categoria-${slug}.html`), pagina);
   console.log(`categoria-${slug}.html`, nA, 'artigos', nI, 'presentes');
+}
+
+// Últimos posts: todos os posts, do mais novo ao mais antigo, com as categorias no topo. Atualiza sozinha.
+{
+  const conta = slug => lista.filter(a => (a.categorias || []).includes(slug)).length;
+  const desc = 'Os posts mais novos do O que dar?, do mais recente ao mais antigo, e as categorias para achar o presente por pessoa, ocasião, interesse ou preço.';
+  const ld = { '@context': 'https://schema.org', '@type': 'CollectionPage', name: 'Últimos posts', url: 'https://oquedar.com/ultimos-posts/', inLanguage: 'pt-BR', mainEntity: { '@type': 'ItemList', itemListElement: lista.map((a, i) => ({ '@type': 'ListItem', position: i + 1, url: 'https://oquedar.com/' + a.slug + '/', name: a.t })) } };
+  const css = CSS_CAT + `
+.ult-abertura{padding-top:clamp(132px,15vw,176px);display:flex;flex-direction:column;gap:var(--e5)}
+.ult-abertura .gigante{font-size:clamp(3rem,7vw,7rem)}
+.ult-abertura .abre{max-width:34em}
+.sub-filtro a{flex:none;display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 var(--e4);border-radius:var(--pilula);border:1.5px solid var(--fio-forte);text-decoration:none}
+.sub-filtro a span{color:var(--apoio);font-size:var(--t-rotulo)}
+@media (hover:hover){.sub-filtro a:hover{background:var(--tinta);border-color:var(--tinta);color:var(--fundo)}.sub-filtro a:hover span{color:inherit}}
+.ult-cats{margin-top:var(--e6)}
+.ult-cats h2{font-size:var(--t-sub)}
+.ult-cats .sub-filtro{margin-top:var(--e3)}
+@media (max-width:900px){.ult-cats .sub-filtro{position:static;flex-wrap:wrap;overflow:visible;border-radius:var(--raio);padding:var(--e3)}}
+`;
+  const cartaoU = (a, i) => { const h = cartao(a, i === 0); return i > 2 ? h.replace('width="600"', 'loading="lazy" width="600"') : h; };
+  fs.writeFileSync(path.join(OUT, 'ultimos-posts.html'), head('Últimos posts com ideias de presente · O que dar?', desc, css).replace('</head>', () => `<script type="application/ld+json">${JSON.stringify(ld)}</script>\n</head>`) + `
+<body>
+${cab('ultimos')}
+<main id="conteudo">
+  <header class="wrap ult-abertura">
+    <nav class="trilha" aria-label="Você está em"><ol><li><a href="layout-alta-fidelidade.html">Início</a></li><li><span aria-current="page">Últimos posts</span></li></ol></nav>
+    <h1 class="gigante">Últimos posts.</h1>
+    <p class="abre">As ideias de presente mais novas primeiro. Se já sabe o que procura, escolha uma categoria.</p>
+  </header>
+  <section class="wrap ult-cats" aria-labelledby="t-ult-cats">
+    <h2 id="t-ult-cats">Categorias</h2>
+    <nav class="sub-filtro" aria-label="Categorias">${CATS.filter(x => conta(x[1])).map(x => `<a href="categoria-${x[1]}.html">${x[0]} <span>${conta(x[1])}</span></a>`).join('')}</nav>
+  </section>
+  <section class="wrap" aria-labelledby="t-ult">
+    <h2 class="sr" id="t-ult">Todos os posts, do mais novo ao mais antigo</h2>
+    <div class="cat-artigos">${lista.map(cartaoU).join('')}
+    </div>
+  </section>
+</main>
+${rodape}
+<script>${JS_BASE}</script>
+</body>
+</html>`);
+  console.log('ultimos-posts.html', lista.length, 'posts');
 }

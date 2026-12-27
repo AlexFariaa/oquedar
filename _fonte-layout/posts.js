@@ -15,7 +15,7 @@ const dataLonga = iso => new Date(iso + 'T12:00:00-03:00').toLocaleDateString('p
 const publicado = p => p.status === 'publicado' || (p.status === 'agendado' && new Date(p.publicar) <= AGORA);
 
 const todos = fs.readdirSync(CONT).filter(d => fs.existsSync(path.join(CONT, d, 'post.json'))).map(d => Object.assign(JSON.parse(fs.readFileSync(path.join(CONT, d, 'post.json'), 'utf8')), { dir: path.join(CONT, d) }));
-const pub = todos.filter(publicado).sort((a, b) => b.publicar.localeCompare(a.publicar));
+const pub = todos.filter(publicado).sort((a, b) => String(b.publicar || b.data).localeCompare(String(a.publicar || a.data)));
 const lista = pub.map((p, k) => ({ t: p.titulo, cat: p.cat, d: dataLonga(p.data), u: p.slug + '.html', cor: p.cor || CORES[k % 3], foto: p.cartao.src, alt: p.cartao.alt, id: 'art-' + p.slug, slug: p.slug, categorias: p.categorias }));
 const produtosPorPost = {}, textoPorPost = {};
 
@@ -49,7 +49,7 @@ for (const P0 of pub) {
     const nome = d.nome || tit.replace(/^\d+\. /, '');
     return { titulo: tit, nome, itens: s.itens, img: d.img || '', alt: d.alt || nome, cheia: !!d.cheia, cor: d.cor || CORES[i % 3], perfil: d.perfil || [], pros: d.pros || [], contras: d.contras || [], lojas: d.lojas || {} };
   });
-  produtosPorPost[slug] = produtos.map((p, i) => ({ nome: p.nome, img: p.img, alt: p.alt, cor: p.cor, cheia: p.cheia, lojas: p.lojas, url: `${slug}.html#p-${i + 1}`, id: (P0.pre || '') + 'p-' + (i + 1) }));
+  produtosPorPost[slug] = produtos.map((p, i) => ({ nome: p.nome, img: p.img, alt: p.alt, cor: p.cor, cheia: p.cheia, lojas: p.lojas, url: `${slug}.html#p-${i + 1}`, id: (P0.pre || '') + 'p-' + (i + 1), txt: ((p.itens.find(b => b.t === 'P') || {}).x || '') }));
   const D = {
     slug, arquivo: slug + '.html', pre: P0.pre || '',
     titleTag: P0.titleTagCompleto || (P0.titleTag || post.h1) + ' · O que dar?', grupos, desc: P0.desc || (post.intro[0] || post.h1).slice(0, 155),

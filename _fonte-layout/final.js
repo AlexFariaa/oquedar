@@ -28,6 +28,7 @@ const cats = fs.readdirSync(RAIZ).filter(f => /^categoria-[a-z]+\.html$/.test(f)
 // [arquivo gerado, endereço no site, data para o sitemap]
 const mapa = [['layout-alta-fidelidade.html', '/', HOJE]]
   .concat(posts.map(p => [p.slug + '.html', '/' + p.slug + '/', p.atualizado || p.data]))
+  .concat([['ultimos-posts.html', '/ultimos-posts/', HOJE]])
   .concat(cats.map(c => ['categoria-' + c + '.html', '/category/' + c + '/', HOJE]))
   .concat(PAGS.map(p => [p + '.html', '/' + p + '/', HOJE]))
   .concat([['buscar.html', '/buscar/', null], ['404.html', '/404.html', null]]);

@@ -257,7 +257,8 @@ section{position:relative}
 .liga svg{width:40px;height:24px}
 .transparencia{margin-top:var(--e7);display:flex;flex-wrap:wrap;gap:var(--e3) var(--e5);align-items:center;border-top:1px solid var(--fio);padding-top:var(--e5);color:var(--apoio)}
 
-/* newsletter */
+.ver-todos{display:flex;justify-content:center;margin:var(--e7) 0 0}
+/* convite do Pinterest (no lugar da newsletter, até ela ter envio) */
 .na{position:relative;overflow:hidden;border-radius:var(--raio);min-height:560px;display:flex;align-items:center;padding:clamp(24px,5vw,72px)}
 .na .fundo{position:absolute;inset:0;border-radius:0;background:var(--degrade);justify-content:flex-end;align-items:flex-end;padding:var(--e5)}
 .na .vidro{position:relative;width:min(560px,100%);display:flex;flex-direction:column;gap:var(--e5);background:rgba(255,255,255,.35);-webkit-backdrop-filter:blur(22px) saturate(1.2);backdrop-filter:blur(22px) saturate(1.2);border:1px solid rgba(255,255,255,.75);border-radius:var(--raio);padding:clamp(24px,4vw,48px)}
@@ -349,24 +350,32 @@ section{position:relative}
 
 const esc_ = (id, rotulo, ops) => `<span class="esc" id="${id}"><button type="button" aria-haspopup="listbox" aria-expanded="false" aria-label="${rotulo}: ${ops[0]}">${ops[0]}</button><ul role="listbox" aria-label="${rotulo}" hidden>${ops.map((o, k) => `<li role="option" aria-selected="${k === 0}">${o}</li>`).join('')}</ul><input type="hidden" name="${id}" value="${ops[0]}"></span>`;
 // dados reais: posts publicados e produtos do post de basquete (links e preços por loja)
-const { lista: artigosPub, produtosPorPost } = require('./posts.js');
-const { notaDe, comparador: compReal } = require('./ofertas.js');
-const PB = produtosPorPost['presentes-para-quem-gosta-de-basquete'] || [];
-const ACHADOS = [[0, 'Bola', 0, ['Para quem joga', 'Interesse']], [1, 'Caneca', 1, ['Fã da NBA', 'Interesse']], [4, 'Funko', 1, ['Colecionador', 'Interesse']]];
-const achadoSlide = ([i, palavra, par, tags], k) => `
+const { lista: artigosPub, produtosPorPost, pub: pubPosts } = require('./posts.js');
+const { notaDe, ofertasDe: ofertasReais, comparador: compReal } = require('./ofertas.js');
+// Achados da curadoria: um presente de cada um dos 3 posts mais novos (troca sozinho quando sai post).
+// Sai dos destaques do post ("pouco"); prefere foto recortada e preço em mais de uma loja.
+const palavraDe = nome => (nome.replace(/^(kit|conjunto|jogo|caixa|par|livro)\s+(de |com |d[ao] )?/i, '').match(/[A-Za-zÀ-ú]{3,}/) || ['Presente'])[0].replace(/^./, c => c.toUpperCase());
+const frases = t => { const f = t.replace(/\[([^\]]+)\]\([^)]*\)/g, '$1').replace(/\*\*/g, '').match(/[^.!?]+[.!?]+/g) || [t]; let s = f[0]; if (s.length < 90 && f[1]) s += f[1]; return s.trim(); };
+const ACHADOS = pubPosts.slice(0, 3).map((p, k) => {
+  const l = produtosPorPost[p.slug] || [], ids = (p.pouco || []).map(x => x[0]).filter(i => l[i]).concat(l.length ? [0] : []);
+  const pontos = i => (l[i].cheia ? 0 : 4) + ofertasReais(l[i]).pr.length;
+  const i = ids.slice().sort((a, b) => pontos(b) - pontos(a))[0];
+  return i === undefined ? null : { x: l[i], post: artigosPub[k], palavra: palavraDe(l[i].nome) };
+}).filter(Boolean);
+const achadoSlide = ({ x, post, palavra }, k) => `
       <div class="achado ach-slide${k === 0 ? ' ativo' : ''}" role="group" aria-roledescription="achado" aria-label="${k + 1} de ${ACHADOS.length}"${k ? ' inert' : ''}>
-        <div class="foto c-${P[i].cor}">
+        <div class="foto c-${x.cor}">
           <span class="ach-palavra" aria-hidden="true" style="--n:${palavra.length}">${palavra}</span>
-          <a class="ach-link" href="layout-artigo.html#p-${i + 1}" aria-label="Ver ${esc(nomes[i])} no artigo de basquete"></a>
-          ${(n => n ? `<span class="nota"><b>${n.nota.toFixed(1).replace('.', ',')} ★</b><span class="meta">na ${n.nome}</span></span>` : '')(notaDe(PB[i] || {}))}
-          <img class="img-prod recorte" src="imagens/produtos/recorte/p${i + 1}.webp" alt="${esc(PROD_ALT[i])}" width="600" height="600">
+          <a class="ach-link" href="${x.url}" aria-label="Ver ${esc(x.nome)} no post"></a>
+          ${(n => n ? `<span class="nota"><b>${n.nota.toFixed(1).replace('.', ',')} ★</b><span class="meta">na ${n.nome}</span></span>` : '')(notaDe(x))}
+          <img class="img-prod recorte" src="${x.img}" alt="${esc(x.alt)}" width="600" height="600"${k ? ' loading="lazy"' : ''}>
         </div>
         <div class="info">
-          <div class="tags">${tags.map(t => `<span class="tag">${t}</span>`).join('')}</div>
-          <h3 class="sub">${esc(nomes[i])}</h3>
-          <p>${produtosTxt[i].itens[par].x}</p>
-          <a class="link" href="layout-artigo.html#p-${i + 1}">Ver no artigo de basquete</a>
-          ${compReal(PB[i] || {}, nomes[i], { vidro: true })}
+          <div class="tags"><span class="tag">${post.cat}</span></div>
+          <h3 class="sub">${esc(x.nome)}</h3>
+          <p>${esc(frases(x.txt))}</p>
+          <a class="link" href="${post.u}">${esc(post.t)}</a>
+          ${compReal(x, x.nome, { vidro: true })}
         </div>
       </div>`;
 const SETA_E = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>', SETA_D = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>';
@@ -402,7 +411,7 @@ ${cab('')}
       <span class="tag selo-topo">Curadoria especializada de presentes</span>
       <div class="cena" aria-hidden="true">
         
-        <span class="vid v1"><i></i>para minha mãe</span><span class="vid v2"><i></i>fã de basquete</span><span class="vid v3"><i></i>até R$ 150</span><span class="vid v5"><i></i>Natal</span><span class="mom m1"><img src="imagens/abraco.jpg" alt="Duas amigas se abraçando numa comemoração com presentes" width="480" height="600" decoding="async"></span><span class="mom m2"><img src="imagens/aniversario.jpg" alt="Casais comemorando um aniversário com presentes" width="480" height="600" decoding="async"></span><span class="mom m3"><img src="imagens/presentinho.jpg" alt="Mulher sorrindo com um pequeno presente nas mãos" width="480" height="600" decoding="async"></span><span class="mom m4"><img src="imagens/luzes.jpg" alt="Mulher abrindo um presente entre luzinhas" width="480" height="600" decoding="async"></span>
+        <span class="vid v1"><i></i>para minha mãe</span><span class="vid v2"><i></i>quem ama ler</span><span class="vid v3"><i></i>até R$ 150</span><span class="vid v5"><i></i>aniversário</span><span class="mom m1"><img src="imagens/abraco.jpg" alt="Duas amigas se abraçando numa comemoração com presentes" width="480" height="600" decoding="async"></span><span class="mom m2"><img src="imagens/aniversario.jpg" alt="Casais comemorando um aniversário com presentes" width="480" height="600" decoding="async"></span><span class="mom m3"><img src="imagens/presentinho.jpg" alt="Mulher sorrindo com um pequeno presente nas mãos" width="480" height="600" decoding="async"></span><span class="mom m4"><img src="imagens/luzes.jpg" alt="Mulher abrindo um presente entre luzinhas" width="480" height="600" decoding="async"></span>
       </div>
       <h1 class="gigante" id="t-abertura">Ideias de presente para <span class="marca-h">todas as pessoas</span> e ocasiões.</h1>
       <p class="abre">Encontrar a ideia de presente perfeita nem sempre é simples. Nossa equipe pesquisa, seleciona e organiza sugestões cuidadosamente escolhidas para ajudar você a encontrar opções criativas, úteis e memoráveis para cada pessoa e momento especial.</p>
@@ -449,12 +458,12 @@ ${cab('')}
       <div class="cabeca">
         <span class="rotulo">Escolha da curadoria</span>
         <h2 class="titulo" id="t-achado">Um achado. Três lojas.</h2>
-        <p class="abre">Comparamos o mesmo presente na Amazon, no Mercado Livre e na Shopee e marcamos onde está mais barato.</p>
+        <p class="abre">Presentes dos posts mais novos, com o preço na Amazon, no Mercado Livre e na Shopee lado a lado.</p>
       </div>
       <div class="ach-vitrine entra" aria-roledescription="carrossel" aria-label="Achados da curadoria">${ACHADOS.map(achadoSlide).join('')}
         <div class="ach-ctrl">
           <button type="button" class="ach-ant" aria-label="Achado anterior">${SETA_E}</button>
-          <span class="ach-pontos">${ACHADOS.map((a, k) => `<button type="button" aria-label="Ver achado ${k + 1}: ${a[1]}"${k === 0 ? ' aria-current="true"' : ''}></button>`).join('')}</span>
+          <span class="ach-pontos">${ACHADOS.map((a, k) => `<button type="button" aria-label="Ver achado ${k + 1}: ${esc(a.x.nome)}"${k === 0 ? ' aria-current="true"' : ''}></button>`).join('')}</span>
           <button type="button" class="ach-prox" aria-label="Próximo achado">${SETA_D}</button>
         </div>
       </div>
@@ -465,13 +474,13 @@ ${cab('')}
     <div class="faixa">
       <div class="wrap faixa-grade">
         <div class="txt entra">
-          <span class="rotulo" style="color:var(--tinta)">Ocasião do momento</span>
-          <h2 class="gigante" id="t-ocasiao">O Natal está chegando.</h2>
-          <p class="abre">Ideias para presentear a família, os amigos e quem mais estiver na sua lista.</p>
-          <a class="btn btn-sec" href="https://oquedar.com/category/ocasiao/">Ver ideias por ocasião</a>
+          <span class="rotulo" style="color:var(--tinta)">Post mais novo · ${artigosPub[0].d}</span>
+          <h2 class="gigante" id="t-ocasiao">Acabou de sair.</h2>
+          <p class="sub" style="max-width:24ch">${esc(artigosPub[0].t)}</p>
+          <a class="btn btn-sec" href="${artigosPub[0].u}">Ver as ideias</a>
         </div>
       </div>
-      <figure class="meia-lua"><img src="imagens/natal.jpg" alt="Presentes de Natal embrulhados em papel kraft com bolinhas, barbante e ramos de pinheiro" loading="lazy"></figure>
+      <figure class="meia-lua"><img src="${artigosPub[0].foto}" alt="${esc(artigosPub[0].alt || '')}" loading="lazy"></figure>
     </div>
   </section>
 
@@ -481,8 +490,9 @@ ${cab('')}
         <h2 class="titulo" id="t-ideias">Sem ideia de <span class="marca-txt">presente?</span><span class="cursor-tag" aria-hidden="true"><i></i><b>A.G.</b></span></h2>
         <p class="abre">Ideias de presentes selecionadas para cada pessoa e ocasião.</p>
       </div>
-      <div class="mosaico">${artigosPub.slice(0, 5).map(cartao).join('')}
+      <div class="mosaico">${artigosPub.slice(1, 6).map(cartao).join('')}
       </div>
+      <p class="ver-todos"><a class="btn btn-oferta" href="ultimos-posts.html">Ver todos os últimos posts</a></p>
     </div>
   </section>
 
@@ -528,12 +538,8 @@ ${cab('')}
         <figure class="reserva fundo"><img src="imagens/newsletter.jpg" alt="Mulher de óculos escuros sorrindo ao abrir uma caixa de presente em forma de coração" loading="lazy" width="2400" height="961"></figure>
         <div class="vidro">
           <h2 class="titulo" id="t-news">Ideias de presentes sempre.</h2>
-          <p class="abre">Inscreva-se na nossa Newsletter e receba as melhores dicas de presentes no seu email.</p>
-        <form action="#" onsubmit="return false" aria-label="Assinar a newsletter">
-          <label class="rotulo" for="email" style="color:var(--tinta)">Seu e-mail</label>
-          <div class="campo"><input id="email" type="email" name="email" placeholder="seu@email.com" autocomplete="email" required><button class="btn btn-oferta" type="submit">Assinar</button></div>
-          <small>O envio ainda não está conectado.</small>
-        </form>
+          <p class="abre">Siga o O que dar? no Pinterest e salve as ideias nas suas pastas para quando a data chegar.</p>
+          <p><a class="btn btn-oferta" href="https://br.pinterest.com/oquedarpresentes/" target="_blank" rel="noopener">Seguir no Pinterest</a></p>
         </div>
       </div>
     </div>

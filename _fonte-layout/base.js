@@ -282,7 +282,7 @@ const cab = (atual) => `
       <a class="marca" href="layout-alta-fidelidade.html"><img src="${LOGO}" alt="O que dar? Página inicial" width="500" height="500"></a>
       <nav class="menu" id="menu" aria-label="Principal">
         <a href="layout-alta-fidelidade.html#categorias"${atual === 'cat' ? ' aria-current="page"' : ''}>Categorias</a>
-        <a href="layout-alta-fidelidade.html#ideias"${atual === 'ideias' ? ' aria-current="page"' : ''}>Ideias</a>
+        <a href="ultimos-posts.html"${atual === 'ultimos' ? ' aria-current="page"' : ''}>Últimos posts</a>
         <a href="https://oquedar.com/sobre-nos/">Sobre</a>
       </nav>
       <div class="acoes">
@@ -322,7 +322,7 @@ const rodape = `
         <li><a href="https://oquedar.com/category/genero/">Gênero</a></li><li><a href="https://oquedar.com/category/idade/">Idade</a></li><li><a href="https://oquedar.com/category/preco/">Preço</a></li><li><a href="https://oquedar.com/category/interesse/">Interesse</a></li><li><a href="https://oquedar.com/category/ocasiao/">Ocasião</a></li><li><a href="https://oquedar.com/category/relacionamento/">Relacionamento</a></li><li><a href="https://oquedar.com/category/profissao/">Profissão</a></li>
       </ul></div>
       <div><p class="rod-tit">Informações gerais</p><ul>
-        <li><a href="https://oquedar.com/politica-privacidade/">Política de Privacidade</a></li><li><a href="https://oquedar.com/termos-de-uso/">Termos de Uso</a></li><li><a href="https://oquedar.com/declaracao-de-afiliados/">Declaração de Afiliados</a></li><li><a href="https://oquedar.com/sobre-nos/">Sobre nós</a></li>
+        <li><a href="https://oquedar.com/politica-privacidade/">Política de Privacidade</a></li><li><a href="https://oquedar.com/termos-de-uso/">Termos de Uso</a></li><li><a href="https://oquedar.com/declaracao-de-afiliados/">Declaração de Afiliados</a></li><li><a href="https://oquedar.com/sobre-nos/">Sobre nós</a></li><li><a href="ultimos-posts.html">Últimos posts</a></li>
       </ul></div>
       <div><p class="rod-tit">Contato</p><ul>
         <li><a href="mailto:contato@oquedar.com.br">contato@oquedar.com.br</a></li><li><a href="https://oquedar.com/contato/">Página de contato</a></li>
@@ -332,7 +332,7 @@ const rodape = `
       </div>
     </div>
     <p class="palavra" aria-hidden="true">O que <span>dar?</span></p>
-    <div class="linha"><span>© 2026 O que dar?</span><span><a href="https://a2agency.com.br/">Criação de sites profissionais</a> por A2 Marketing</span></div>
+    <div class="linha"><span>© ${new Date(process.env.OQD_AGORA || Date.now()).getFullYear()} O que dar?</span><span><a href="https://a2agency.com.br/">Criação de sites profissionais</a> por A2 Marketing</span></div>
     <p class="creditos">Fotos: Magnific (benzoix, ArthurHidden, gpointstudio e equipe Magnific), Lummi (lébéa) e oquedar.com.</p>
   </div>
 </footer>
@@ -349,8 +349,8 @@ const rodape = `
       <button type="button">Me ajuda a escolher</button>
     </div>
   </div>
-  <form id="assist-f"><input type="text" aria-label="Escreva sua dúvida" placeholder="Escreva sua dúvida"><button class="btn btn-oferta btn-peq" type="submit">Enviar</button></form>
-  <p class="nota-assist">Protótipo: respostas prontas. A conversa com IA entra na integração.</p>
+  <form id="assist-f" role="search" action="buscar.html" method="get"><input type="search" name="q" required aria-label="Buscar um presente" placeholder="Ex.: presente para mãe"><button class="btn btn-oferta btn-peq" type="submit">Buscar</button></form>
+  <p class="nota-assist">Escreva para quem é ou do que a pessoa gosta e veja as ideias.</p>
 </aside>`;
 
 const JS_BASE = `
@@ -401,14 +401,13 @@ document.documentElement.classList.add('js');
 (function(){
   /* assistente: respostas prontas e lembrete de salvar */
   var bt=document.getElementById('assist-bt'),box=document.getElementById('assist'),x=document.getElementById('assist-x'),msgs=document.getElementById('msgs'),bal=document.getElementById('balao');
-  var R={'Como salvo um presente?':'Toque no coração ao lado de qualquer presente ou artigo. Ele vai para Favoritos, no topo da página, e fica guardado para quando chegar a data.','Como funciona a comparação?':'Mostramos o preço do mesmo presente na Amazon, no Mercado Livre e na Shopee e marcamos a melhor oferta. A compra é feita direto na loja.','O OQD vende os produtos?':'Não. O OQD indica e compara. Quando você compra por um link nosso, a loja pode nos pagar uma comissão, sem custo a mais para você.','Me ajuda a escolher':'Claro! Me diga para quem é e do que a pessoa gosta. Enquanto isso, a busca "O que dar de presente?" na página inicial já monta a pergunta para você.'};
+  var R={'Como salvo um presente?':'Toque no coração ao lado de qualquer presente ou artigo. Ele vai para Favoritos, no topo da página, e fica guardado para quando chegar a data.','Como funciona a comparação?':'Mostramos o preço do mesmo presente na Amazon, no Mercado Livre e na Shopee e marcamos a melhor oferta. A compra é feita direto na loja.','O OQD vende os produtos?':'Não. O OQD indica e compara. Quando você compra por um link nosso, a loja pode nos pagar uma comissão, sem custo a mais para você.','Me ajuda a escolher':'Claro! Escreva aqui embaixo para quem é ou do que a pessoa gosta, como "mãe" ou "café", e eu abro as ideias que combinam.'};
   function diz(t,quem){var p=document.createElement('p');p.className='msg '+quem;p.textContent=t;msgs.insertBefore(p,document.getElementById('chips'));msgs.scrollTop=msgs.scrollHeight;}
   function abre(){box.hidden=false;bal.hidden=true;bt.setAttribute('aria-expanded','true');x.focus();}
   function fecha(){box.hidden=true;bt.setAttribute('aria-expanded','false');bt.focus();}
   bt.addEventListener('click',function(){box.hidden?abre():fecha();});x.addEventListener('click',fecha);
   addEventListener('keydown',function(e){if(e.key==='Escape'&&!box.hidden)fecha();});
   document.getElementById('chips').addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;diz(b.textContent,'eu');setTimeout(function(){diz(R[b.textContent],'bot');},350);});
-  document.getElementById('assist-f').addEventListener('submit',function(e){e.preventDefault();var i=this.querySelector('input');if(!i.value.trim())return;diz(i.value,'eu');i.value='';setTimeout(function(){diz('Ainda sou um protótipo e respondo só as perguntas prontas acima. Na versão final, respondo o que você escrever.','bot');},350);});
   document.getElementById('balao-x').addEventListener('click',function(){bal.hidden=true;});
   var visto=false;try{visto=sessionStorage.getItem('oqd-lembrete')==='1';}catch(e){}
   var alvo=document.querySelector('[data-lembrete]');
