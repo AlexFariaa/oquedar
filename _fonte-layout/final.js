@@ -13,7 +13,10 @@ const CONT = path.join(RAIZ, 'conteudo', 'posts');
 // Microsoft Clarity (mapas de calor e gravações). Cole aqui o ID do projeto; vazio = desligado. Só carrega em oquedar.com.
 const CLARITY_ID = 'zxsx43pmfp';
 if (CLARITY_ID && !/^[a-z0-9]+$/i.test(CLARITY_ID)) throw new Error('CLARITY_ID inválido');
-const CLARITY = CLARITY_ID ? `<script>if(location.hostname==='oquedar.com')(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window,document,"clarity","script","${CLARITY_ID}");</script>\n` : '';
+// Etiqueta "quem" no Clarity, para separar as nossas visitas das pessoas de verdade:
+// claude = navegador do Claude ou robô de teste; equipe = aparelho marcado com oquedar.com/?equipe=1 (?equipe=0 desmarca).
+const QUEM = `if(window.clarity)(function(){var q='visitante',u=new URL(location.href),e=u.searchParams.get('equipe');try{if(e==='1')localStorage.setItem('oqd-equipe','1');if(e==='0')localStorage.removeItem('oqd-equipe');if(localStorage.getItem('oqd-equipe'))q='equipe'}catch(x){}if(e!==null){u.searchParams.delete('equipe');history.replaceState(null,'',u)}if(navigator.webdriver||/Claude\\//.test(navigator.userAgent))q='claude';clarity('set','quem',q)})();`;
+const CLARITY = CLARITY_ID ? `<script>if(location.hostname==='oquedar.com')(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window,document,"clarity","script","${CLARITY_ID}");${QUEM}</script>\n` : '';
 
 // Verificação do site no Pinterest (só na página inicial)
 const PINTEREST = '<meta name="p:domain_verify" content="31a3b72b648b6dafff65fad29659ea3a">\n';
