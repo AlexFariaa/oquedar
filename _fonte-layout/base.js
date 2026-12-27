@@ -325,7 +325,7 @@ const rodape = `
         <li><a href="https://oquedar.com/politica-privacidade/">Política de Privacidade</a></li><li><a href="https://oquedar.com/termos-de-uso/">Termos de Uso</a></li><li><a href="https://oquedar.com/declaracao-de-afiliados/">Declaração de Afiliados</a></li><li><a href="https://oquedar.com/sobre-nos/">Sobre nós</a></li><li><a href="ultimos-posts.html">Últimos posts</a></li>
       </ul></div>
       <div><p class="rod-tit">Contato</p><ul>
-        <li><a href="mailto:contato@oquedar.com.br">contato@oquedar.com.br</a></li><li><a href="https://oquedar.com/contato/">Página de contato</a></li>
+        <li><a href="https://oquedar.com/contato/">Página de contato</a></li>
       </ul></div>
       <div class="divulga"><p class="rod-tit">Divulgação de produtos</p>
         <p>Somos um site associado da Amazon e, portanto, recebemos comissões por compras qualificadas. Como se trata de um acordo de intermediação entre nosso site e a Amazon, os valores elegíveis de comissionamento não são repassados para os usuários. Para mais informações, leia nossa <a class="link" href="https://oquedar.com/declaracao-de-afiliados/">Política de Afiliados</a>.</p>

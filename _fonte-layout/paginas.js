@@ -14,7 +14,7 @@ const CSS_PAG = CSS_ART + `
 .pag-corpo .leitura li{margin-bottom:var(--e2)}
 .pag-abertura .abre{max-width:40ch;margin-top:var(--e5)}
 .pag-abertura h1{max-width:16ch}
-.cartoes-ct{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--e5);margin:0 0 var(--e8);max-width:1040px}
+.cartoes-ct{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:var(--e5);margin:0 0 var(--e8);max-width:1040px}
 .cartoes-ct a,.cartoes-ct div{display:flex;flex-direction:column;gap:var(--e2);padding:var(--e6);border-radius:var(--raio);text-decoration:none;min-height:180px;justify-content:flex-end}
 .cartoes-ct b{font-size:var(--t-abertura);letter-spacing:-.02em;line-height:1.15;overflow-wrap:anywhere}
 .autora-pag{display:grid;grid-template-columns:200px 1fr;gap:var(--e6);align-items:center;margin:var(--e7) 0;padding:var(--e6);border-radius:var(--raio)}
@@ -85,11 +85,10 @@ ${corpo(quem.slice(1))}
   const val = r => ((bl.find(b => r.test(b.x)) || {}).x || '').replace(/^[^:]+:\s*/, '');
   const tel = val(/^Telefone/), mail = val(/^E-mail/), loc = val(/^Localiza/).replace(/ [–—] /g, ', ');
   const miolo = `    <div class="cartoes-ct">
-      <a class="c-lavanda" href="mailto:${mail}"><span class="rotulo">E-mail</span><b>${esc(mail)}</b></a>
-      <a class="c-rosa" href="tel:+55${tel.replace(/\D/g, '')}"><span class="rotulo">Telefone</span><b>${esc(tel)}</b></a>
+${mail ? `      <a class="c-lavanda" href="mailto:${mail}"><span class="rotulo">E-mail</span><b>${esc(mail)}</b></a>\n` : ''}      <a class="c-rosa" href="tel:+55${tel.replace(/\D/g, '')}"><span class="rotulo">Telefone</span><b>${esc(tel)}</b></a>
       <div class="c-pessego"><span class="rotulo">Localização</span><b>${esc(loc)}</b></div>
     </div>`;
-  fs.writeFileSync(path.join(OUT, 'contato.html'), pagina('contato.html', 'Contato', 'Fale com a equipe do O que dar?: e-mail, telefone e localização para dúvidas, sugestões e parcerias.', 'Contato', 'Entre em contato.', null, miolo));
+  fs.writeFileSync(path.join(OUT, 'contato.html'), pagina('contato.html', 'Contato', `Fale com a equipe do O que dar?: ${mail ? 'e-mail, ' : ''}telefone e localização para dúvidas, sugestões e parcerias.`, 'Contato', 'Entre em contato.', null, miolo));
 }
 
 // Termos, Política e Declaração: texto integral
