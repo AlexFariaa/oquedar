@@ -1,0 +1,397 @@
+{
+  "slug": "melhor-ventilador",
+  "status": "agendado",
+  "data": "2026-12-27",
+  "publicar": "2026-12-27T15:20:00-03:00",
+  "tipo": "guia",
+  "itens": "ventiladores",
+  "titulo": "Melhor ventilador: 9 modelos, do silencioso ao potente",
+  "titleTagCompleto": "Melhor ventilador: 9 modelos, do silencioso ao potente",
+  "desc": "Qual o melhor ventilador para dormir ou para a sala? Compare 9 modelos de mesa, coluna e torre, com prós, contras, preços e gasto de energia.",
+  "palavraChave": "melhor ventilador",
+  "categorias": [
+    "interesse"
+  ],
+  "cat": "Interesse",
+  "trilha": "interesse",
+  "trilhaAtual": "Casa e decoração",
+  "cor": "lavanda",
+  "pre": "ven-",
+  "capa": {
+    "src": "imagens/capa-melhor-ventilador.webp",
+    "alt": "Ventiladores de mesa, de coluna e de torre lado a lado para escolher o melhor ventilador",
+    "largura": 1400,
+    "altura": 933
+  },
+  "cartao": {
+    "src": "imagens/capa-melhor-ventilador.webp",
+    "alt": "Ventiladores de mesa, de coluna e de torre lado a lado para escolher o melhor ventilador",
+    "largura": 1400,
+    "altura": 933
+  },
+  "fatos": [
+    [
+      "9 ventiladores",
+      "de mesa, de coluna e de torre"
+    ],
+    [
+      "Prós e contras",
+      "com base em quem comprou"
+    ],
+    [
+      "Conta de luz",
+      "quanto gasta ligado a noite toda"
+    ]
+  ],
+  "pouco": [
+    [
+      0,
+      "Melhor no geral",
+      "O mais elogiado por unir vento forte e pouco barulho."
+    ],
+    [
+      1,
+      "Melhor custo",
+      "Pequeno, leve e com mais de 22 mil avaliações."
+    ],
+    [
+      6,
+      "Mais prático",
+      "Tem controle remoto e timer para desligar sozinho."
+    ]
+  ],
+  "posNemTodo": null,
+  "marcas": [],
+  "links": [
+    [
+      "presente para casa",
+      "presente-para-casa.html"
+    ],
+    [
+      "presente para maternidade",
+      "presente-para-maternidade.html"
+    ],
+    [
+      "melhor climatizador",
+      "melhor-climatizador.html"
+    ]
+  ],
+  "resposta": {
+    "texto": "O melhor ventilador para a maioria das casas é o {0|Arno X-treme 7}, que une vento forte e pouco barulho. Para gastar pouco, escolha o {1|Mondial Super Power de 30 cm}. Para dormir e desligar sozinho, vá no {6|Mallory Air Timer}, com controle e timer.",
+    "orcamento": [
+      [
+        "Até R$ 150",
+        [
+          1,
+          2,
+          4
+        ]
+      ],
+      [
+        "De R$ 150 a R$ 250",
+        [
+          3,
+          5,
+          7,
+          6
+        ]
+      ],
+      [
+        "Acima de R$ 250",
+        [
+          0,
+          8
+        ]
+      ]
+    ],
+    "situacoes": [
+      [
+        "Sono leve",
+        "{0|Arno X-treme 7} ou {8|Mondial Air Tower}, sempre na velocidade baixa."
+      ],
+      [
+        "Muito calor na sala",
+        "{3|WAP Flow Turbo}, o mais forte da lista, mas com mais barulho."
+      ]
+    ]
+  },
+  "produtos": [
+    {
+      "nome": "Arno X-treme 7 de 40 cm",
+      "img": "imagens/posts/melhor-ventilador/arno-x-treme-7-ventilador-mesa.webp",
+      "alt": "Ventilador de mesa Arno X-treme 7 de 40 cm com sete pás, cinza-escuro e cobre",
+      "cheia": false,
+      "cor": "pessego",
+      "perfil": [
+        "Mesa",
+        "Para dormir"
+      ],
+      "pros": [
+        "Vento forte com pouco barulho",
+        "Sete pás"
+      ],
+      "contras": [
+        "Maior do que os compactos",
+        "Confira a voltagem antes de comprar"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0F8Y8N2ST?tag=oquedar09-20",
+          "preco": 269.85,
+          "verificado": "2026-12-27",
+          "nota": 4.7,
+          "avaliacoes": 1464
+        },
+        "ml": {
+          "url": "https://meli.la/1yTBm1V",
+          "preco": 299.77,
+          "verificado": "2026-12-27"
+        }
+      }
+    },
+    {
+      "nome": "Mondial Super Power de 30 cm",
+      "img": "imagens/posts/melhor-ventilador/mondial-super-power-30-cm.webp",
+      "alt": "Ventilador de mesa pequeno Mondial Super Power de 30 cm preto e prata",
+      "cheia": false,
+      "cor": "lavanda",
+      "perfil": [
+        "Mesa",
+        "Mais barato"
+      ],
+      "pros": [
+        "Leve e fácil de levar",
+        "Discreto para dormir"
+      ],
+      "contras": [
+        "Base leve pode andar no máximo"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B09B16LRD1?tag=oquedar09-20",
+          "preco": 99.9,
+          "verificado": "2026-12-27",
+          "nota": 4.7,
+          "avaliacoes": 22065
+        },
+        "ml": {
+          "url": "https://meli.la/2aqZQku",
+          "preco": 139.9,
+          "verificado": "2026-12-27"
+        }
+      }
+    },
+    {
+      "nome": "Mondial Super Power de 40 cm",
+      "img": "imagens/posts/melhor-ventilador/mondial-super-power-40-cm.webp",
+      "alt": "Ventilador de mesa Mondial Super Power de 40 cm preto com seis pás",
+      "cheia": false,
+      "cor": "rosa",
+      "perfil": [
+        "Mesa",
+        "Custo-benefício"
+      ],
+      "pros": [
+        "Primeira velocidade já é forte",
+        "Bom preço para o tamanho"
+      ],
+      "contras": [
+        "Opiniões divididas sobre o barulho"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B09B15RDJ6?tag=oquedar09-20",
+          "preco": 116.76,
+          "verificado": "2026-12-27",
+          "nota": 4.6,
+          "avaliacoes": 20823
+        }
+      }
+    },
+    {
+      "nome": "WAP Flow Turbo de 50 cm",
+      "img": "imagens/posts/melhor-ventilador/wap-flow-turbo-50-cm.webp",
+      "alt": "Ventilador WAP Flow Turbo de 50 cm com oito pás para mesa ou parede",
+      "cheia": false,
+      "cor": "pessego",
+      "perfil": [
+        "Mesa ou parede",
+        "Mais forte"
+      ],
+      "pros": [
+        "Vento muito forte",
+        "Pode ir na parede"
+      ],
+      "contras": [
+        "Não é silencioso, dizem compradores",
+        "Base de plástico simples"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0BT4Z9LZB?tag=oquedar09-20",
+          "preco": 189,
+          "verificado": "2026-12-27",
+          "nota": 4.5,
+          "avaliacoes": 10890
+        },
+        "ml": {
+          "url": "https://meli.la/2v4fMHt",
+          "preco": 231.03,
+          "verificado": "2026-12-27"
+        }
+      }
+    },
+    {
+      "nome": "Mallory Turbo Compact de 30 cm",
+      "img": "imagens/posts/melhor-ventilador/mallory-turbo-compact-30-cm.webp",
+      "alt": "Ventilador de mesa compacto Mallory Turbo Compact de 30 cm preto",
+      "cheia": false,
+      "cor": "lavanda",
+      "perfil": [
+        "Mesa",
+        "Quarto pequeno"
+      ],
+      "pros": [
+        "Silencioso e compacto",
+        "Bonito no rack"
+      ],
+      "contras": [
+        "Grade traseira difícil de encaixar"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0C7YJXYT5?tag=oquedar09-20",
+          "preco": 114.89,
+          "verificado": "2026-12-27",
+          "nota": 4.6,
+          "avaliacoes": 1359
+        }
+      }
+    },
+    {
+      "nome": "Mallory Éolo de 40 cm",
+      "img": "imagens/posts/melhor-ventilador/mallory-eolo-ventilador-coluna.webp",
+      "alt": "Ventilador de coluna Mallory Éolo de 40 cm preto e grafite",
+      "cheia": false,
+      "cor": "rosa",
+      "perfil": [
+        "Coluna",
+        "Sala"
+      ],
+      "pros": [
+        "Coluna firme",
+        "Espalha bem o vento"
+      ],
+      "contras": [
+        "Grade junta pó",
+        "Confira a voltagem antes de comprar"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0BTQLQ39G?tag=oquedar09-20",
+          "preco": 186.9,
+          "verificado": "2026-12-27",
+          "nota": 4.6,
+          "avaliacoes": 3014
+        }
+      }
+    },
+    {
+      "nome": "Mallory Air Timer TS+ com controle remoto",
+      "img": "imagens/posts/melhor-ventilador/mallory-air-timer-coluna-controle.webp",
+      "alt": "Ventilador de coluna Mallory Air Timer TS+ de 40 cm com controle remoto",
+      "cheia": false,
+      "cor": "pessego",
+      "perfil": [
+        "Coluna",
+        "Controle e timer"
+      ],
+      "pros": [
+        "Desliga sozinho",
+        "Controle remoto"
+      ],
+      "contras": [
+        "Nem todos acham silencioso"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B07BSYWZ6K?tag=oquedar09-20",
+          "preco": 249.55,
+          "verificado": "2026-12-27",
+          "nota": 4.5,
+          "avaliacoes": 14303
+        },
+        "ml": {
+          "url": "https://meli.la/1ft1VLb",
+          "preco": 329.9,
+          "verificado": "2026-12-27"
+        }
+      }
+    },
+    {
+      "nome": "Britânia BVC41A de 40 cm",
+      "img": "imagens/posts/melhor-ventilador/britania-ventilador-coluna-bvc41a.webp",
+      "alt": "Ventilador de coluna Britânia BVC41A de 40 cm preto com base redonda",
+      "cheia": false,
+      "cor": "lavanda",
+      "perfil": [
+        "Coluna",
+        "Vento forte"
+      ],
+      "pros": [
+        "Potente desde a primeira velocidade",
+        "Fácil de montar"
+      ],
+      "contras": [
+        "Base larga ocupa chão",
+        "Confira a voltagem antes de comprar"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0GKQNM1H4?tag=oquedar09-20",
+          "preco": 179.9,
+          "verificado": "2026-12-27",
+          "nota": 4.6,
+          "avaliacoes": 500
+        },
+        "ml": {
+          "url": "https://meli.la/2TMe6SB",
+          "preco": 246.05,
+          "verificado": "2026-12-27"
+        }
+      }
+    },
+    {
+      "nome": "Mondial Air Tower com controle remoto",
+      "img": "imagens/posts/melhor-ventilador/mondial-air-tower-ventilador-torre.webp",
+      "alt": "Ventilador de torre Mondial Air Tower preto com controle remoto",
+      "cheia": false,
+      "cor": "rosa",
+      "perfil": [
+        "Torre",
+        "Para dormir"
+      ],
+      "pros": [
+        "Silencioso",
+        "Modo noturno e timer"
+      ],
+      "contras": [
+        "Pode cair com um esbarrão"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0FPZ1NGVR?tag=oquedar09-20",
+          "preco": 343.56,
+          "verificado": "2026-12-27",
+          "nota": 4.5,
+          "avaliacoes": 99
+        },
+        "ml": {
+          "url": "https://meli.la/2WVNDeL",
+          "preco": 399,
+          "verificado": "2026-12-27"
+        }
+      }
+    }
+  ]
+}

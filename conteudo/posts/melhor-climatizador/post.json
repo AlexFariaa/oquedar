@@ -1,0 +1,348 @@
+{
+  "slug": "melhor-climatizador",
+  "status": "agendado",
+  "data": "2026-12-27",
+  "publicar": "2026-12-27T15:20:00-03:00",
+  "tipo": "guia",
+  "itens": "climatizadores",
+  "antes": 1,
+  "titulo": "Melhor climatizador de ar: 8 modelos e se vale a pena",
+  "titleTagCompleto": "Melhor climatizador de ar: 8 modelos e se vale a pena",
+  "desc": "Qual o melhor climatizador de ar? Compare 8 modelos para quarto e sala, veja se vale a pena, se gela mesmo e o que os compradores reclamam.",
+  "palavraChave": "melhor climatizador",
+  "categorias": [
+    "interesse"
+  ],
+  "cat": "Interesse",
+  "trilha": "interesse",
+  "trilhaAtual": "Casa e decoração",
+  "cor": "pessego",
+  "pre": "cli-",
+  "capa": {
+    "src": "imagens/capa-melhor-climatizador.webp",
+    "alt": "Climatizadores de ar de vários tamanhos lado a lado para escolher o melhor climatizador",
+    "largura": 1400,
+    "altura": 933
+  },
+  "cartao": {
+    "src": "imagens/capa-melhor-climatizador.webp",
+    "alt": "Climatizadores de ar de vários tamanhos lado a lado para escolher o melhor climatizador",
+    "largura": 1400,
+    "altura": 933
+  },
+  "fatos": [
+    [
+      "8 climatizadores",
+      "para quarto, sala e comércio"
+    ],
+    [
+      "Prós e contras",
+      "com base em quem comprou"
+    ],
+    [
+      "Vale a pena?",
+      "quando refresca e quando não"
+    ]
+  ],
+  "pouco": [
+    [
+      0,
+      "Melhor no geral",
+      "Estreito, silencioso e com controle remoto."
+    ],
+    [
+      4,
+      "Melhor custo",
+      "O mais barato da lista, com reservatório de 7,5 litros."
+    ],
+    [
+      7,
+      "Para sala grande",
+      "Reservatório de 35 litros e vento forte."
+    ]
+  ],
+  "posNemTodo": null,
+  "marcas": [],
+  "links": [
+    [
+      "presente para casa nova",
+      "presente-para-casa.html"
+    ],
+    [
+      "melhor ventilador",
+      "melhor-ventilador.html"
+    ]
+  ],
+  "resposta": {
+    "texto": "O melhor climatizador para quarto é o {0|Midea Digital}, silencioso e estreito. Para gastar menos, veja o {4|EOS de 7,5 litros}. Para sala, o {6|Ventisol de 16 litros} tem mais vento, mas faz barulho. Climatizador vale a pena em lugar de ar seco e com janela aberta: ele refresca, mas não gela como ar-condicionado.",
+    "orcamento": [
+      [
+        "Até R$ 350",
+        [
+          4,
+          2
+        ]
+      ],
+      [
+        "De R$ 350 a R$ 550",
+        [
+          6,
+          5,
+          0,
+          1
+        ]
+      ],
+      [
+        "Acima de R$ 550",
+        [
+          3,
+          7
+        ]
+      ]
+    ],
+    "situacoes": [
+      [
+        "Cidade úmida ou de praia",
+        "prefira um bom ventilador, porque o climatizador rende pouco."
+      ],
+      [
+        "Quarto pequeno",
+        "{1|WAP Air Fresh}, fino como uma torre."
+      ]
+    ]
+  },
+  "produtos": [
+    {
+      "nome": "Midea Digital com controle remoto",
+      "img": "imagens/posts/melhor-climatizador/midea-climatizador-digital.webp",
+      "alt": "Climatizador de ar Midea Digital branco em formato estreito",
+      "cheia": false,
+      "cor": "pessego",
+      "perfil": [
+        "Para dormir",
+        "Controle remoto"
+      ],
+      "pros": [
+        "Silencioso com vento forte",
+        "Ocupa pouco espaço"
+      ],
+      "contras": [
+        "Não baixa a temperatura do quarto",
+        "Confira a voltagem antes de comprar"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0CCX6SBNC?tag=oquedar09-20",
+          "preco": 499,
+          "verificado": "2026-12-27",
+          "nota": 4.7,
+          "avaliacoes": 1704
+        }
+      }
+    },
+    {
+      "nome": "WAP Air Fresh de torre",
+      "img": "imagens/posts/melhor-climatizador/wap-air-fresh-climatizador-torre.webp",
+      "alt": "Climatizador de torre WAP Air Fresh cinza com reservatório para essência",
+      "cheia": false,
+      "cor": "lavanda",
+      "perfil": [
+        "Torre",
+        "Quarto pequeno"
+      ],
+      "pros": [
+        "Fino e silencioso",
+        "Perfuma o ambiente"
+      ],
+      "contras": [
+        "Dá para ouvir a água correndo",
+        "Confira a voltagem antes de comprar"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0DCK64CRH?tag=oquedar09-20",
+          "preco": 549,
+          "verificado": "2026-12-27",
+          "nota": 4.5,
+          "avaliacoes": 2162
+        },
+        "ml": {
+          "url": "https://meli.la/1XYL8tP",
+          "preco": 589,
+          "verificado": "2026-12-27"
+        }
+      }
+    },
+    {
+      "nome": "Mondial Flash Air",
+      "img": "imagens/posts/melhor-climatizador/mondial-flash-air-climatizador.webp",
+      "alt": "Climatizador portátil Mondial Flash Air branco e preto com rodinhas",
+      "cheia": false,
+      "cor": "rosa",
+      "perfil": [
+        "Compacto",
+        "Controle remoto"
+      ],
+      "pros": [
+        "Leve e com timer",
+        "Preço mais acessível"
+      ],
+      "contras": [
+        "Vento mais fraco que o de um ventilador"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B07XQR2WNZ?tag=oquedar09-20",
+          "preco": 318.35,
+          "verificado": "2026-12-27",
+          "nota": 4.2,
+          "avaliacoes": 2565
+        }
+      }
+    },
+    {
+      "nome": "Midea AKAF1",
+      "img": "imagens/posts/melhor-climatizador/midea-akaf1-climatizador.webp",
+      "alt": "Climatizador de ar Midea AKAF1 branco de 4,5 litros com controle remoto",
+      "cheia": false,
+      "cor": "pessego",
+      "perfil": [
+        "Quarto",
+        "Bem avaliado"
+      ],
+      "pros": [
+        "Bom acabamento",
+        "Milhares de avaliações"
+      ],
+      "contras": [
+        "Entrega costuma demorar mais"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B08377D9YS?tag=oquedar09-20",
+          "preco": 609,
+          "verificado": "2026-12-27",
+          "nota": 4.6,
+          "avaliacoes": 8552
+        }
+      }
+    },
+    {
+      "nome": "EOS de 7,5 litros",
+      "img": "imagens/posts/melhor-climatizador/eos-climatizador-7-5-litros.webp",
+      "alt": "Climatizador de ar EOS de 7,5 litros branco com controle remoto e rodinhas",
+      "cheia": false,
+      "cor": "lavanda",
+      "perfil": [
+        "Mais barato",
+        "Controle remoto"
+      ],
+      "pros": [
+        "Reservatório maior que o dos compactos",
+        "Acompanha duas caixas de gelo"
+      ],
+      "contras": [
+        "Reservatório não sai para lavar",
+        "Frete à parte"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0G49R9VHZ?tag=oquedar09-20",
+          "preco": 274.65,
+          "verificado": "2026-12-27",
+          "nota": 4.4,
+          "avaliacoes": 65
+        }
+      }
+    },
+    {
+      "nome": "WAP Control Digital",
+      "img": "imagens/posts/melhor-climatizador/wap-control-digital-climatizador.webp",
+      "alt": "Climatizador de ar WAP Control Digital branco com painel digital",
+      "cheia": false,
+      "cor": "rosa",
+      "perfil": [
+        "Painel por toque",
+        "Timer longo"
+      ],
+      "pros": [
+        "Ventila bem em ambiente pequeno",
+        "Reservatório grande"
+      ],
+      "contras": [
+        "Barulho nas velocidades altas",
+        "Há relato de defeito com um ano"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0DQ2D4DZG?tag=oquedar09-20",
+          "preco": 451.53,
+          "verificado": "2026-12-27",
+          "nota": 4.3,
+          "avaliacoes": 1037
+        }
+      }
+    },
+    {
+      "nome": "Ventisol de 16 litros",
+      "img": "imagens/posts/melhor-climatizador/ventisol-climatizador-16-litros.webp",
+      "alt": "Climatizador de ar Ventisol CLIN16 de 16 litros com grade frontal e rodinhas",
+      "cheia": false,
+      "cor": "pessego",
+      "perfil": [
+        "Sala",
+        "Custo-benefício"
+      ],
+      "pros": [
+        "Vento forte pelo preço",
+        "Compartimento para gelo"
+      ],
+      "contras": [
+        "Barulhento para dormir",
+        "Precisa de limpeza frequente"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0CCBVWFTC?tag=oquedar09-20",
+          "preco": 417.92,
+          "verificado": "2026-12-27",
+          "nota": 4.4,
+          "avaliacoes": 1623
+        },
+        "ml": {
+          "url": "https://meli.la/31VqVs4",
+          "preco": 691.99,
+          "verificado": "2026-12-27"
+        }
+      }
+    },
+    {
+      "nome": "Ventisol de 35 litros",
+      "img": "imagens/posts/melhor-climatizador/ventisol-climatizador-35-litros.webp",
+      "alt": "Climatizador de ar grande Ventisol CLIN35 PRO de 35 litros branco e cinza",
+      "cheia": false,
+      "cor": "lavanda",
+      "perfil": [
+        "Sala grande",
+        "Comércio"
+      ],
+      "pros": [
+        "Enche menos vezes",
+        "Refresca mais que ventilador"
+      ],
+      "contras": [
+        "Barulho alto",
+        "Frete à parte"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0B7XXC643?tag=oquedar09-20",
+          "preco": 658.8,
+          "verificado": "2026-12-27",
+          "nota": 4.2,
+          "avaliacoes": 445
+        }
+      }
+    }
+  ]
+}

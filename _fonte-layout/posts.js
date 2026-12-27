@@ -39,7 +39,7 @@ for (const P0 of pub) {
     }
   }
   if (numeradas.length !== P0.produtos.length) console.warn(`ATENÇÃO ${slug}: ${numeradas.length} presentes no texto e ${P0.produtos.length} em post.json`);
-  const comoEscolhemos = achaSec(/^Como (escolhemos|selecionamos)/i), nemTodo = achaSec(/^Nem Todo/i), qualCombina = achaSec(/^Qual Presente Combina/i), faq = achaSec(/^Perguntas Frequentes/i);
+  const comoEscolhemos = achaSec(/^Como (escolhemos|selecionamos)/i), nemTodo = achaSec(/^Nem Todo/i), qualCombina = achaSec(P0.tipo === 'guia' ? /^Qual .+ combina com/i : /^Qual Presente Combina/i), faq = achaSec(/^Perguntas Frequentes/i);
   const usadas = new Set([comoEscolhemos, nemTodo, qualCombina, faq, ...numeradas, ...secGrupo]);
   const sobra = post.secoes.filter(s => !usadas.has(s) && !/^(Neste artigo|Sugestões de Presentes)/i.test(s.titulo));
   const fechamento = sobra.length ? sobra[sobra.length - 1] : null, extras = sobra.slice(0, -1);
@@ -51,7 +51,8 @@ for (const P0 of pub) {
   });
   produtosPorPost[slug] = produtos.map((p, i) => ({ nome: p.nome, img: p.img, alt: p.alt, cor: p.cor, cheia: p.cheia, lojas: p.lojas, url: `${slug}.html#p-${i + 1}`, id: (P0.pre || '') + 'p-' + (i + 1), txt: ((p.itens.find(b => b.t === 'P') || {}).x || '') }));
   const D = {
-    slug, arquivo: slug + '.html', pre: P0.pre || '',
+    slug, arquivo: slug + '.html', pre: P0.pre || '', tipo: P0.tipo || '', itens: P0.itens || '', antes: P0.antes || 0, // antes: quantas seções extras vêm antes da lista de produtos
+   
     titleTag: P0.titleTagCompleto || (P0.titleTag || post.h1) + ' · O que dar?', grupos, desc: P0.desc || (post.intro[0] || post.h1).slice(0, 155),
     h1: post.h1, dataTxt: dataLonga(P0.data), dataIso: P0.publicar || P0.data || '', leitura: Math.max(3, Math.round(post.palavras / 200)),
     trilha: [CATNOME[P0.trilha] || P0.trilha, `categoria-${P0.trilha}.html`], trilhaAtual: P0.trilhaAtual, palavraChave: P0.palavraChave, secao: P0.cat,

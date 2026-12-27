@@ -23,6 +23,8 @@ function blocosHtml(itens, ind = '            ') {
 
 function montaArtigo(D) {
   const P = D.produtos, N = P.length, nomes = P.map(p => p.nome);
+  // post.json tipo "guia" (ventilador, climatizador): os textos fixos falam em modelos, não em presentes
+  const guia = D.tipo === 'guia', itensNome = guia ? D.itens || 'modelos' : 'presentes';
   // links internos (post.json "links"): a primeira ocorrência do texto em cada bloco vira link
   const linka = h => (D.links || []).reduce((s, [txt, href]) => s.replace(esc(txt), `<a class="link" href="${href}">${esc(txt)}</a>`), h);
   const G = D.grupos || [], hProd = G.length ? 'h3' : 'h2'; // com grupos, cada presente é H3 dentro do H2 do grupo
@@ -36,7 +38,7 @@ function montaArtigo(D) {
   const cardProduto = (p, i) => {
     const n = i + 1, nota = notaDe(p);
     return `
-    <article class="produto" id="p-${n}" data-faixa="${faixaDe(p)}"${n === 3 ? ' data-lembrete="Gostou de algum presente? Toque no coração para salvar e ver depois, quando chegar a data."' : ''}>
+    <article class="produto" id="p-${n}" data-faixa="${faixaDe(p)}"${n === 3 ? ` data-lembrete="${guia ? 'Gostou de algum modelo? Toque no coração para salvar e comparar depois.' : 'Gostou de algum presente? Toque no coração para salvar e ver depois, quando chegar a data.'}"` : ''}>
       <div class="prod-topo">
         <div class="prod-foto c-${p.cor}">${imgFav(i)}${favPresente(i, false)}</div>
         <div class="prod-info">
@@ -58,12 +60,12 @@ ${linka(blocosHtml(p.itens, '        '))}      </div>
   };
 
   // índice: só as seções que o post tem
-  const indice = [...(D.resposta ? [['resposta', 'Resposta rápida']] : []), ['intro', 'Introdução'], ['rapido', 'Se você tem pouco tempo'], ['selecao', 'Seleção O que dar de presente']];
+  const indice = [...(D.resposta ? [['resposta', 'Resposta rápida']] : []), ['intro', 'Introdução'], ['rapido', 'Se você tem pouco tempo'], ...(D.extras || []).slice(0, D.antes).map((x, k) => ['extra-' + k, x.titulo]), ['selecao', guia ? 'Os ' + N + ' ' + itensNome : 'Seleção O que dar de presente']];
   G.forEach((g, k) => indice.push(['grupo-' + (k + 1), g.curto || g.titulo.replace(/:.*$/, '')]));
   if (D.comoEscolhemos) indice.push(['escolhemos', 'Como escolhemos']);
   indice.push(['comp', 'Comparativo rápido']);
-  if (D.qualCombina) indice.push(['qual', 'Qual presente combina']);
-  (D.extras || []).forEach((x, k) => indice.push(['extra-' + k, x.curto || x.titulo]));
+  if (D.qualCombina) indice.push(['qual', guia ? 'Qual combina com você' : 'Qual presente combina']);
+  (D.extras || []).forEach((x, k) => { if (k >= D.antes) indice.push(['extra-' + k, x.curto || x.titulo]); });
   if (D.faq) indice.push(['faq', 'Perguntas frequentes']);
   if (D.fechamento) indice.push(['fecho', 'Fechamento']);
   const listaIndice = indice.map(([id, t]) => `<li><a href="#${id}">${t}</a></li>`).join('');
@@ -132,7 +134,7 @@ ${blocosHtml(G[g].itens, '        ')}      </div>
       return k;
     };
     const fecha = () => {
-      if (lista.length) { h += `<nav class="faixa-prod faixa-qual" aria-label="Presentes deste perfil">${SETAS}<ol>${lista.join('')}</ol></nav>\n`; lista = []; }
+      if (lista.length) { h += `<nav class="faixa-prod faixa-qual" aria-label="${guia ? 'Modelos' : 'Presentes'} deste perfil">${SETAS}<ol>${lista.join('')}</ol></nav>\n`; lista = []; }
       if (soltos.length) { h += `<ul class="marcadores">${soltos.map(x => `<li>${esc(x)}</li>`).join('')}</ul>\n`; soltos = []; }
     };
     for (const b of D.qualCombina.itens) {
@@ -218,12 +220,12 @@ ${D.fatos.map(f => `              <li><b>${f[0]}</b><span>${f[1]}</span></li>`).
           </div>
         </section>
 
-        <section class="secao-art" id="selecao" aria-labelledby="t-selecao">
+${(D.extras || []).slice(0, D.antes).map((x, k) => textoSec('extra-' + k, x)).join('')}        <section class="secao-art" id="selecao" aria-labelledby="t-selecao">
           <div class="cabeca-art">
-            <h2 class="titulo" id="t-selecao">Seleção O que dar de presente</h2>
-            <p class="abre">${N} presentes, cada um com prós e contras e onde comprar. Toque no coração para guardar os que você gostou.</p>
+            <h2 class="titulo" id="t-selecao">${guia ? 'Os ' + N + ' ' + itensNome + ' comparados' : 'Seleção O que dar de presente'}</h2>
+            <p class="abre">${N} ${itensNome}, cada um com prós e contras e onde comprar. Toque no coração para guardar os que você gostou.</p>
           </div>
-          <nav class="faixa-prod" aria-label="Os ${N} presentes desta lista">${SETAS}<ol>${P.map((p, i) => fpItem(i)).join('')}</ol></nav>
+          <nav class="faixa-prod" aria-label="Os ${N} ${itensNome} desta lista">${SETAS}<ol>${P.map((p, i) => fpItem(i)).join('')}</ol></nav>
           ${temPreco ? `<div class="filtro" role="group" aria-label="Filtrar por faixa de preço">
             <span class="rotulo">Preço</span>
             <button type="button" data-f="todos" aria-pressed="true">Todos</button>
@@ -231,7 +233,7 @@ ${D.fatos.map(f => `              <li><b>${f[0]}</b><span>${f[1]}</span></li>`).
             <button type="button" data-f="100a300" aria-pressed="false">R$ 100 a 300</button>
             <button type="button" data-f="acima300" aria-pressed="false">Acima de R$ 300</button>
           </div>
-          <p class="contagem" id="contagem" aria-live="polite">Mostrando ${N} de ${N} presentes</p>` : ''}
+          <p class="contagem" id="contagem" aria-live="polite">Mostrando ${N} de ${N} ${itensNome}</p>` : ''}
           <div id="produtos">${total.slice(0, posPausa).join('')}
 ${pausa}${total.slice(posPausa).join('')}
           </div>
@@ -240,12 +242,12 @@ ${textoSec('escolhemos', D.comoEscolhemos)}
         <section class="secao-art" id="comp" aria-labelledby="t-comp">
           <div class="cabeca-art">
             <h2 class="titulo" id="t-comp">Comparativo rápido.</h2>
-            <p class="abre">Os ${N} presentes lado a lado${temPreco ? ', com o menor preço encontrado' : ''}.</p>
+            <p class="abre">Os ${N} ${itensNome} lado a lado${temPreco ? ', com o menor preço encontrado' : ''}.</p>
           </div>
           <div class="tabela-caixa">
             <table>
-              <caption class="sr">Os presentes desta lista e onde comprar</caption>
-              <thead><tr><th scope="col">Presente</th>${temNota ? '<th scope="col">Nota</th>' : ''}${temPreco ? '<th scope="col">A partir de</th>' : ''}<th scope="col"><span class="sr">Ação</span></th></tr></thead>
+              <caption class="sr">Os ${itensNome} desta lista e onde comprar</caption>
+              <thead><tr><th scope="col">${guia ? 'Modelo' : 'Presente'}</th>${temNota ? '<th scope="col">Nota</th>' : ''}${temPreco ? '<th scope="col">A partir de</th>' : ''}<th scope="col"><span class="sr">Ação</span></th></tr></thead>
               <tbody>${P.map((p, i) => { const O = ofertasDe(p), mo = O.melhor, nt = notaDe(p); return `
                 <tr><th scope="row"><span class="cel-prod"><span class="num-c">${String(i + 1).padStart(2, '0')}</span><span class="mini-prod c-${p.cor}">${imgProd(i)}</span><a class="nome" href="#p-${i + 1}">${esc(nomes[i])}</a></span></th>${temNota ? `<td class="n nota-c">${nt ? nt.nota.toFixed(1).replace('.', ',') + ' ★' : ''}</td>` : ''}${temPreco ? `<td class="n preco-c">${mo && mo.preco > 0 ? reais(mo.preco) : ''}</td>` : ''}<td>${mo ? linkLoja(mo, nomes[i], 'btn btn-sec btn-peq', mo.preco > 0 ? 'Ver oferta' : 'Ver na ' + mo.nome) : ''}</td></tr>`; }).join('')}
               </tbody>
@@ -259,7 +261,7 @@ ${D.qualCombina ? `
             ${qualHtml}
           </div>
         </section>
-` : ''}${(D.extras || []).map((x, k) => textoSec('extra-' + k, x)).join('')}${D.faq ? `
+` : ''}${(D.extras || []).map((x, k) => k < D.antes ? '' : textoSec('extra-' + k, x)).join('')}${D.faq ? `
         <section class="secao-art texto-art bloco-escuro" id="faq" aria-labelledby="t-faq">
           <h2 class="sub" id="t-faq">${esc(D.faq.titulo)}</h2>
           <div class="faq">${faqPares.map(q => `
@@ -340,7 +342,7 @@ ${D.qualCombina ? `
 </main>
 <nav class="barra-mob" aria-label="Atalhos do artigo">
   <button type="button" data-folha="indice"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h10"/></svg>Índice</button>
-  <button type="button" data-folha="presentes">${N} presentes</button>
+  <button type="button" data-folha="presentes">${N} ${guia ? 'modelos' : 'presentes'}</button>
   <button type="button" data-abre-fav>${CORACAO}Favoritos <span data-fav-n="presentes">0</span></button>
 </nav>
 <div class="folha" id="folha" role="dialog" aria-labelledby="folha-t" hidden>
@@ -353,11 +355,11 @@ ${D.qualCombina ? `
   <span class="ico" aria-hidden="true">${CORACAO}</span>
   <div>
     <p class="sub" id="t-popup">Guarde para ver depois.</p>
-    <p>Salve este artigo e os presentes que você gostou. Quando chegar a data, está tudo em Favoritos.</p>
+    <p>${guia ? 'Salve este artigo e os modelos que você gostou. Fica tudo em Favoritos para comparar depois.' : 'Salve este artigo e os presentes que você gostou. Quando chegar a data, está tudo em Favoritos.'}</p>
   </div>
   <div class="acoes-pop">
     <button class="btn btn-escuro" type="button" id="popup-salvar" data-fav-tipo="artigos" data-fav-id="${a0.id}" data-fav-nome="${esc(a0.t)}" data-fav-url="${D.arquivo}" data-fav-cor="${a0.cor}" aria-pressed="false">${CORACAO}<span>Salvar artigo</span></button>
-    <a class="btn btn-sec" href="#selecao" id="popup-presentes">Escolher presentes</a>
+    <a class="btn btn-sec" href="#selecao" id="popup-presentes">${guia ? 'Ver os modelos' : 'Escolher presentes'}</a>
     <button class="btn btn-sec" type="button" id="popup-nao" style="border-color:transparent">Agora não</button>
   </div>
   <p class="ok" id="popup-ok" hidden>Salvo! Está em Favoritos, no topo da página.</p>
@@ -369,7 +371,7 @@ ${rodape}
   function prog(){var r=art.getBoundingClientRect();var t=Math.min(1,Math.max(0,-r.top/(r.height-innerHeight)));bar.style.transform='scaleX('+t+')';var pf=document.getElementById('prog-fita');if(pf)pf.style.strokeDashoffset=1-t;document.body.classList.toggle('cab-oculto',cab.classList.contains('some'));}
   addEventListener('scroll',prog,{passive:true});prog();
   var bts=document.querySelectorAll('.filtro button'),prods=document.querySelectorAll('.produto'),cont=document.getElementById('contagem'),pausa=document.querySelector('.pausa');
-  bts.forEach(function(b){b.addEventListener('click',function(){var f=b.dataset.f,n=0;bts.forEach(function(x){x.setAttribute('aria-pressed',x===b);});prods.forEach(function(p){var ok=f==='todos'||p.dataset.faixa===f;p.hidden=!ok;if(ok)n++;});if(pausa)pausa.hidden=f!=='todos';cont.textContent='Mostrando '+n+' de ${N} presentes';});});
+  bts.forEach(function(b){b.addEventListener('click',function(){var f=b.dataset.f,n=0;bts.forEach(function(x){x.setAttribute('aria-pressed',x===b);});prods.forEach(function(p){var ok=f==='todos'||p.dataset.faixa===f;p.hidden=!ok;if(ok)n++;});if(pausa)pausa.hidden=f!=='todos';cont.textContent='Mostrando '+n+' de ${N} ${itensNome}';});});
   var links=document.querySelectorAll('#indice a'),mapa={};links.forEach(function(a){mapa[a.getAttribute('href').slice(1)]=a;});
   if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){links.forEach(function(x){x.classList.remove('atual');});var a=mapa[e.target.id];if(a)a.classList.add('atual');}});},{rootMargin:'-30% 0px -60% 0px'});Object.keys(mapa).forEach(function(id){var s=document.getElementById(id);if(s)io.observe(s);});}
   var pop=document.getElementById('popup'),mostrou=false;try{mostrou=sessionStorage.getItem('oqd-popup')==='1';}catch(e){}
