@@ -6,13 +6,27 @@ const { ofertasDe, notaDe, notaTxt, linkLoja, faixaDe, comparador, dataBR, reais
 const CSS_ART = require('./css-artigo.js');
 
 const SETAS = '<div class="fp-setas"><button type="button" class="fp-ant" aria-label="Ver anteriores" disabled><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></button><button type="button" class="fp-prox" aria-label="Ver próximos"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></div>';
+// tabela dentro do texto (linhas "| a | b |" no artigo.md)
+const CSS_TAB = `
+.leitura .tab-comp{margin:var(--e5) 0;border-radius:var(--raio);background:#fff;border:1px solid var(--fio);overflow:hidden}
+.leitura .tab-comp table{min-width:0;table-layout:fixed}
+.leitura .tab-comp thead{display:table-header-group}
+.leitura .tab-comp tbody{display:table-row-group}
+.leitura .tab-comp tr,.leitura .tab-comp tbody tr{display:table-row;background:none}
+.leitura .tab-comp th,.leitura .tab-comp td{display:table-cell;padding:var(--e3) var(--e4);border:0;border-top:1px solid var(--fio);line-height:1.4;overflow-wrap:break-word}
+.leitura .tab-comp thead th{border-top:0;text-transform:none;letter-spacing:0;color:inherit}
+.leitura .tab-comp tbody th{font-weight:var(--peso-forte)}
+@media (max-width:600px){.leitura .tab-comp th,.leitura .tab-comp td{padding:var(--e3) var(--e2);font-size:15px}}
+`;
 const norm = s => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
 const pTxt = itens => (itens || []).filter(b => b.t === 'P').map(b => b.x);
 // trechos de texto corrido: parágrafos, subtítulos e listas
 function blocosHtml(itens, ind = '            ') {
-  let h = '', lista = [];
-  const fecha = () => { if (lista.length) { h += `${ind}<ul class="marcadores">${lista.map(x => `<li>${esc(x)}</li>`).join('')}</ul>\n`; lista = []; } };
+  let h = '', lista = [], tab = [];
+  const cel = x => x.replace(/^\||\|$/g, '').split('|').map(c => esc(c.trim()));
+  const fecha = () => { if (tab.length) { const [cab, ...ls] = tab.map(cel); h += `${ind}<div class="tab-comp"><table><thead><tr>${cab.map(c => `<th scope="col">${c}</th>`).join('')}</tr></thead><tbody>${ls.map(l => `<tr><th scope="row">${l[0]}</th>${l.slice(1).map(c => `<td>${c}</td>`).join('')}</tr>`).join('')}</tbody></table></div>\n`; tab = []; } if (lista.length) { h += `${ind}<ul class="marcadores">${lista.map(x => `<li>${esc(x)}</li>`).join('')}</ul>\n`; lista = []; } };
   for (const b of itens || []) {
+    if (b.t === 'TAB') { tab.push(b.x); continue; }
     if (b.t === 'LI') { lista.push(b.x); continue; }
     fecha();
     if (b.t === 'H3') h += `${ind}<h3 class="sub">${esc(b.x)}</h3>\n`;
@@ -163,7 +177,7 @@ ${linka(blocosHtml(sec.itens))}          </div>
   const a0 = D.artigo;
   const outros = D.outros;
 
-  let html = head(D.titleTag, D.desc, CSS_ART) + `
+  let html = head(D.titleTag, D.desc, CSS_ART + (/class="tab-comp"/.test((D.extras || []).map(x => blocosHtml(x.itens)).join('')) ? CSS_TAB : '')) + `
 <body>
 <script>(function(){var m=new URLSearchParams(location.search).get('modelo');(m?m.split(','):['barra','lista']).forEach(function(x){document.documentElement.classList.add('m-'+x);});if(window.self!==window.top)document.documentElement.classList.add('em-moldura');})();</script>
 <div class="progresso" id="progresso" aria-hidden="true"></div>
@@ -451,6 +465,7 @@ function mdParaLinhas(md) {
     let m;
     if ((m = l.match(/^(#{1,3})\s+(.*)$/))) { fecha(); out.push(['H1', 'H2', 'H3'][m[1].length - 1] + ': ' + limpa(m[2])); continue; }
     if ((m = l.match(/^[-*+]\s+(.*)$/))) { fecha(); out.push('LI: ' + limpa(m[1])); continue; }
+    if (/^\|.*\|$/.test(l)) { fecha(); if (!/^[|\s:-]+$/.test(l)) out.push('TAB: ' + limpa(l)); continue; } // tabela
     if (/^!\[/.test(l)) { fecha(); continue; }
     par.push(l);
   }
@@ -462,7 +477,7 @@ function lePost(arq) {
   const bl = []; const meta = {};
   const bruto = fs.readFileSync(arq, 'utf8');
   for (const l of (arq.endsWith('.md') ? mdParaLinhas(bruto) : bruto).split('\n')) {
-    const m = l.match(/^(H1|H2|H3|P|LI|IMG|CAPA|DATA): (.*)$/); if (!m) continue;
+    const m = l.match(/^(H1|H2|H3|P|LI|TAB|IMG|CAPA|DATA): (.*)$/); if (!m) continue;
     if (m[1] === 'CAPA' || m[1] === 'DATA') { meta[m[1]] = m[2]; continue; }
     if (m[1] === 'IMG') continue;
     bl.push({ t: m[1], x: m[2] });

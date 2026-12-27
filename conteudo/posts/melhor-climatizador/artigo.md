@@ -128,7 +128,7 @@ Escolha pelo cômodo e pelo jeito de usar.
 
 Vale se você mora em lugar de ar seco, não pode instalar ar-condicionado e quer um vento mais fresco do que o do ventilador. Também ajuda quem sofre com o ar ressecado, porque ele umidifica.
 
-Não vale se a sua cidade é úmida o ano todo, se o quarto não tem janela ou se você espera sentir frio. Nesses casos, um bom ventilador custa menos e resolve parecido. Veja o nosso guia com o melhor ventilador para cada ambiente.
+Não vale se a sua cidade é úmida o ano todo, se o quarto não tem janela ou se você espera sentir frio. Nesses casos, um bom ventilador custa menos e resolve parecido. Veja o nosso guia com o melhor ventilador para cada ambiente. E, se a dúvida é entre refrescar e gelar, comparamos climatizador ou ar-condicionado portátil, com o gasto de luz de cada um.
 
 E, se for um presente para casa nova, confirme antes a voltagem e o clima da cidade da pessoa.
 

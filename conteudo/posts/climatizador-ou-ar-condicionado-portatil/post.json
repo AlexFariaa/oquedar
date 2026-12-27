@@ -1,0 +1,326 @@
+{
+  "slug": "climatizador-ou-ar-condicionado-portatil",
+  "status": "agendado",
+  "data": "2026-12-27",
+  "publicar": "2026-12-27T15:40:00-03:00",
+  "tipo": "guia",
+  "itens": "aparelhos",
+  "antes": 4,
+  "titulo": "Climatizador ou ar-condicionado portátil: qual comprar?",
+  "titleTagCompleto": "Climatizador ou ar-condicionado portátil: qual comprar?",
+  "desc": "Climatizador ou ar-condicionado portátil? Veja qual gela de verdade, quanto cada um gasta de luz, o barulho e 6 modelos com prós e contras.",
+  "palavraChave": "climatizador ou ar condicionado portátil",
+  "categorias": [
+    "interesse"
+  ],
+  "cat": "Interesse",
+  "trilha": "interesse",
+  "trilhaAtual": "Casa e decoração",
+  "cor": "lavanda",
+  "pre": "cap-",
+  "capa": {
+    "src": "imagens/capa-climatizador-ou-ar-condicionado-portatil.webp",
+    "alt": "Climatizador de ar de um lado e ar-condicionado portátil do outro para comparar qual vale mais a pena",
+    "largura": 1400,
+    "altura": 933
+  },
+  "cartao": {
+    "src": "imagens/capa-climatizador-ou-ar-condicionado-portatil.webp",
+    "alt": "Climatizador de ar de um lado e ar-condicionado portátil do outro para comparar qual vale mais a pena",
+    "largura": 1400,
+    "altura": 933
+  },
+  "fatos": [
+    [
+      "Umidade do ar",
+      "quando o climatizador funciona"
+    ],
+    [
+      "Conta de luz",
+      "quanto cada um gasta por mês e no verão"
+    ],
+    [
+      "6 aparelhos",
+      "três de cada tipo, com prós e contras"
+    ]
+  ],
+  "pouco": [
+    [
+      0,
+      "Para gelar o quarto",
+      "O portátil mais avaliado entre os que comparamos."
+    ],
+    [
+      1,
+      "Portátil mais barato",
+      "Gela rápido e é mais estreito."
+    ],
+    [
+      3,
+      "Para gastar pouco",
+      "Climatizador silencioso, bom em cidade de ar seco."
+    ]
+  ],
+  "posNemTodo": null,
+  "marcas": [],
+  "links": [
+    [
+      "melhor climatizador",
+      "melhor-climatizador.html"
+    ],
+    [
+      "melhor ventilador",
+      "melhor-ventilador.html"
+    ],
+    [
+      "presente para casa nova",
+      "presente-para-casa.html"
+    ]
+  ],
+  "resposta": {
+    "texto": "O ar-condicionado portátil é melhor para quem quer gelar o quarto: comece pelo {0|Hisense} ou pelo {1|Haier}, que custa menos. O climatizador é melhor para gastar pouco em cidade de ar seco, e o {3|Midea Digital} é o nosso preferido. Ele refresca, mas não baixa a temperatura do quarto.",
+    "orcamento": [
+      [
+        "Até R$ 600",
+        [
+          5,
+          3,
+          4
+        ]
+      ],
+      [
+        "De R$ 2.200 a R$ 2.600",
+        [
+          1,
+          2
+        ]
+      ],
+      [
+        "Acima de R$ 2.600",
+        [
+          0
+        ]
+      ]
+    ],
+    "situacoes": [
+      [
+        "Cidade úmida ou de praia",
+        "vá de portátil, ou de ventilador se o orçamento for curto."
+      ],
+      [
+        "Sono leve",
+        "{2|Midea Conectado}, o mais elogiado pelo som entre os portáteis."
+      ]
+    ]
+  },
+  "produtos": [
+    {
+      "nome": "Hisense portátil com Wi-Fi",
+      "img": "imagens/posts/climatizador-ou-ar-condicionado-portatil/hisense-ar-condicionado-portatil.webp",
+      "alt": "Ar-condicionado portátil Hisense de 12.000 BTUs branco com rodinhas",
+      "cheia": false,
+      "cor": "pessego",
+      "perfil": [
+        "Gela o quarto",
+        "Mais avaliado"
+      ],
+      "pros": [
+        "Resfria bem em dia muito quente",
+        "Liga pelo celular"
+      ],
+      "contras": [
+        "Barulho de ar-condicionado de janela",
+        "Pesado e grande"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0CRSZRJ9B?tag=oquedar09-20",
+          "preco": 2878.2,
+          "verificado": "2026-12-27",
+          "nota": 4.4,
+          "avaliacoes": 568
+        },
+        "ml": {
+          "url": "https://meli.la/1oD4oMi",
+          "preco": 2999,
+          "verificado": "2026-12-27"
+        },
+        "shopee": {
+          "url": "https://s.shopee.com.br/1gLHri3C4Z",
+          "preco": 3198,
+          "verificado": "2026-12-27"
+        }
+      }
+    },
+    {
+      "nome": "Haier portátil",
+      "img": "imagens/posts/climatizador-ou-ar-condicionado-portatil/haier-ar-condicionado-portatil.webp",
+      "alt": "Ar-condicionado portátil Haier de 12.000 BTUs branco em formato estreito",
+      "cheia": false,
+      "cor": "lavanda",
+      "perfil": [
+        "Gela o quarto",
+        "Menor preço"
+      ],
+      "pros": [
+        "Gela rápido",
+        "Mais estreito"
+      ],
+      "contras": [
+        "Opiniões divididas sobre o barulho",
+        "Demora alguns minutos para começar a gelar"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B07HHSYDH5?tag=oquedar09-20",
+          "preco": 2299,
+          "verificado": "2026-12-27",
+          "nota": 4.4,
+          "avaliacoes": 34
+        },
+        "shopee": {
+          "url": "https://s.shopee.com.br/2qXFFs2GcD",
+          "preco": 2499,
+          "verificado": "2026-12-27"
+        }
+      }
+    },
+    {
+      "nome": "Midea Conectado portátil",
+      "img": "imagens/posts/climatizador-ou-ar-condicionado-portatil/midea-ar-condicionado-portatil.webp",
+      "alt": "Ar-condicionado portátil Midea Conectado de 12.000 BTUs branco com rodinhas",
+      "cheia": false,
+      "cor": "rosa",
+      "perfil": [
+        "Gela o quarto",
+        "Sono leve"
+      ],
+      "pros": [
+        "O mais elogiado pelo som",
+        "Funciona pelo celular"
+      ],
+      "contras": [
+        "Mangueira curta, diz um comprador",
+        "Pode precisar de balde para a água"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0G1CG5KV4?tag=oquedar09-20",
+          "preco": 2490.93,
+          "verificado": "2026-12-27",
+          "nota": 4.7,
+          "avaliacoes": 18
+        },
+        "ml": {
+          "url": "https://meli.la/2sdSyc5",
+          "preco": 2903.57,
+          "verificado": "2026-12-27"
+        },
+        "shopee": {
+          "url": "https://s.shopee.com.br/30qfSB1dHG",
+          "preco": 2888,
+          "verificado": "2026-12-27"
+        }
+      }
+    },
+    {
+      "nome": "Midea Digital com controle remoto",
+      "img": "imagens/posts/climatizador-ou-ar-condicionado-portatil/midea-climatizador-digital.webp",
+      "alt": "Climatizador de ar Midea Digital branco ao lado das opções de ar-condicionado portátil",
+      "cheia": false,
+      "cor": "pessego",
+      "perfil": [
+        "Refresca",
+        "Para dormir"
+      ],
+      "pros": [
+        "Silencioso e estreito",
+        "Gasta pouca energia"
+      ],
+      "contras": [
+        "Não baixa a temperatura do quarto",
+        "Rende pouco em clima úmido"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0CCX6SBNC?tag=oquedar09-20",
+          "preco": 499,
+          "verificado": "2026-12-27",
+          "nota": 4.7,
+          "avaliacoes": 1704
+        }
+      }
+    },
+    {
+      "nome": "WAP Air Fresh de torre",
+      "img": "imagens/posts/climatizador-ou-ar-condicionado-portatil/wap-air-fresh-climatizador-torre.webp",
+      "alt": "Climatizador de torre WAP Air Fresh cinza para quarto pequeno",
+      "cheia": false,
+      "cor": "lavanda",
+      "perfil": [
+        "Refresca",
+        "Quarto pequeno"
+      ],
+      "pros": [
+        "Fino como uma torre",
+        "Perfuma o ambiente"
+      ],
+      "contras": [
+        "Dá para ouvir a água correndo",
+        "Não gela o quarto"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0DCK64CRH?tag=oquedar09-20",
+          "preco": 549,
+          "verificado": "2026-12-27",
+          "nota": 4.5,
+          "avaliacoes": 2162
+        },
+        "ml": {
+          "url": "https://meli.la/1XYL8tP",
+          "preco": 589,
+          "verificado": "2026-12-27"
+        },
+        "shopee": {
+          "url": "https://s.shopee.com.br/AUwgNpyed3",
+          "preco": 531,
+          "verificado": "2026-12-27"
+        }
+      }
+    },
+    {
+      "nome": "Ventisol de 16 litros",
+      "img": "imagens/posts/climatizador-ou-ar-condicionado-portatil/ventisol-climatizador-16-litros.webp",
+      "alt": "Climatizador de ar Ventisol de 16 litros com rodinhas para sala",
+      "cheia": false,
+      "cor": "rosa",
+      "perfil": [
+        "Refresca",
+        "Sala"
+      ],
+      "pros": [
+        "Muito vento pelo preço",
+        "Reservatório grande"
+      ],
+      "contras": [
+        "Barulhento para dormir",
+        "Precisa de janela aberta"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0CCBVWFTC?tag=oquedar09-20",
+          "preco": 417.92,
+          "verificado": "2026-12-27",
+          "nota": 4.4,
+          "avaliacoes": 1623
+        },
+        "shopee": {
+          "url": "https://s.shopee.com.br/1LiRT64SkT",
+          "preco": 500,
+          "verificado": "2026-12-27"
+        }
+      }
+    }
+  ]
+}
