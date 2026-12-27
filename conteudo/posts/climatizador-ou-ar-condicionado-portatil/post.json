@@ -6,10 +6,10 @@
   "tipo": "guia",
   "itens": "aparelhos",
   "antes": 4,
-  "titulo": "Climatizador ou ar-condicionado portátil: qual comprar?",
-  "titleTagCompleto": "Climatizador ou ar-condicionado portátil: qual comprar?",
-  "desc": "Climatizador ou ar-condicionado portátil? Veja qual gela de verdade, quanto cada um gasta de luz, o barulho e 6 modelos com prós e contras.",
-  "palavraChave": "climatizador ou ar condicionado portátil",
+  "titulo": "Climatizador ou ar-condicionado: qual comprar?",
+  "titleTagCompleto": "Climatizador ou ar-condicionado: diferença e qual comprar",
+  "desc": "Climatizador ou ar-condicionado? Veja a diferença, quanto gasta de luz e qual tipo compensa: portátil, janela ou split. São 12 modelos comparados.",
+  "palavraChave": "climatizador ou ar condicionado",
   "categorias": [
     "interesse"
   ],
@@ -40,23 +40,23 @@
       "quanto cada um gasta por mês e no verão"
     ],
     [
-      "6 aparelhos",
-      "três de cada tipo, com prós e contras"
+      "12 aparelhos",
+      "portátil, janela, split e climatizador"
     ]
   ],
   "pouco": [
     [
-      0,
-      "Para gelar o quarto",
-      "O portátil mais avaliado entre os que comparamos."
-    ],
-    [
-      1,
-      "Portátil mais barato",
-      "Gela rápido e é mais estreito."
+      6,
+      "Para gelar todo dia",
+      "Split econômico, para quem pode instalar."
     ],
     [
       3,
+      "Para gelar gastando menos",
+      "De janela, o mais barato que resfria o quarto."
+    ],
+    [
+      8,
       "Para gastar pouco",
       "Climatizador silencioso, bom em cidade de ar seco."
     ]
@@ -78,26 +78,32 @@
     ]
   ],
   "resposta": {
-    "texto": "O ar-condicionado portátil é melhor para quem quer gelar o quarto: comece pelo {0|Hisense} ou pelo {1|Haier}, que custa menos. O climatizador é melhor para gastar pouco em cidade de ar seco, e o {3|Midea Digital} é o nosso preferido. Ele refresca, mas não baixa a temperatura do quarto.",
+    "texto": "O ar-condicionado é melhor para gelar o quarto: {6|split Elgin} para quem pode instalar, {3|EOS de janela} para gastar menos ou {0|Hisense portátil} para não fazer obra. O climatizador é melhor para economizar em cidade de ar seco, e o {8|Midea Digital} é o nosso preferido. Ele refresca, mas não baixa a temperatura.",
     "orcamento": [
       [
         "Até R$ 600",
         [
-          5,
-          3,
-          4
+          11,
+          10,
+          8,
+          9
         ]
       ],
       [
-        "De R$ 2.200 a R$ 2.600",
+        "De R$ 1.400 a R$ 2.100",
+        [
+          3,
+          4,
+          6,
+          7,
+          5
+        ]
+      ],
+      [
+        "Acima de R$ 2.200",
         [
           1,
-          2
-        ]
-      ],
-      [
-        "Acima de R$ 2.600",
-        [
+          2,
           0
         ]
       ]
@@ -105,11 +111,11 @@
     "situacoes": [
       [
         "Cidade úmida ou de praia",
-        "vá de portátil, ou de ventilador se o orçamento for curto."
+        "vá de ar-condicionado, ou de ventilador se o orçamento for curto."
       ],
       [
-        "Sono leve",
-        "{2|Midea Conectado}, o mais elogiado pelo som entre os portáteis."
+        "Aluguel ou prédio com restrição",
+        "{2|Midea Conectado}, o portátil mais elogiado pelo som."
       ]
     ]
   },
@@ -160,7 +166,7 @@
       "cor": "lavanda",
       "perfil": [
         "Gela o quarto",
-        "Menor preço"
+        "Portátil mais barato"
       ],
       "pros": [
         "Gela rápido",
@@ -224,11 +230,191 @@
       }
     },
     {
+      "nome": "EOS de janela",
+      "img": "imagens/posts/climatizador-ou-ar-condicionado-portatil/eos-ar-condicionado-janela.webp",
+      "alt": "Ar-condicionado de janela EOS de 7.500 BTUs branco com dois botões",
+      "cheia": false,
+      "cor": "pessego",
+      "perfil": [
+        "Gela o quarto",
+        "Menor preço"
+      ],
+      "pros": [
+        "O mais barato que gela",
+        "Instalação simples no vão pronto"
+      ],
+      "contras": [
+        "Precisa de abertura na parede ou janela",
+        "Ventilador um pouco alto, diz um comprador"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0F412BYQ5?tag=oquedar09-20",
+          "preco": 1443.16,
+          "verificado": "2026-12-27",
+          "nota": 4.7,
+          "avaliacoes": 35
+        }
+      }
+    },
+    {
+      "nome": "Consul de janela",
+      "img": "imagens/posts/climatizador-ou-ar-condicionado-portatil/consul-ar-condicionado-janela.webp",
+      "alt": "Ar-condicionado de janela Consul de 7.500 BTUs branco para quarto pequeno",
+      "cheia": false,
+      "cor": "lavanda",
+      "perfil": [
+        "Gela o quarto",
+        "Quarto pequeno"
+      ],
+      "pros": [
+        "Painel simples de girar",
+        "Marca conhecida"
+      ],
+      "contras": [
+        "Barulho divide opiniões",
+        "Precisa de abertura na parede ou janela"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0H1N6PZCB?tag=oquedar09-20",
+          "preco": 1748.99,
+          "verificado": "2026-12-27",
+          "nota": 4.5,
+          "avaliacoes": 42
+        },
+        "ml": {
+          "url": "https://meli.la/22WaDzN",
+          "preco": 1975.77,
+          "verificado": "2026-12-27"
+        },
+        "shopee": {
+          "url": "https://s.shopee.com.br/7VJ4qaAr9M",
+          "preco": 2009,
+          "verificado": "2026-12-27"
+        }
+      }
+    },
+    {
+      "nome": "Hisense de janela com Wi-Fi",
+      "img": "imagens/posts/climatizador-ou-ar-condicionado-portatil/hisense-ar-condicionado-janela.webp",
+      "alt": "Ar-condicionado de janela Hisense de 10.000 BTUs com painel digital",
+      "cheia": false,
+      "cor": "rosa",
+      "perfil": [
+        "Gela o quarto",
+        "Mais potente de janela"
+      ],
+      "pros": [
+        "Gela rápido",
+        "Liga pelo celular"
+      ],
+      "contras": [
+        "Montagem um pouco mais trabalhosa",
+        "Consumo maior que o de um split"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0F19CK9PK?tag=oquedar09-20",
+          "preco": 2089.05,
+          "verificado": "2026-12-27",
+          "nota": 4.5,
+          "avaliacoes": 258
+        },
+        "ml": {
+          "url": "https://meli.la/1tutZVC",
+          "preco": 2048,
+          "verificado": "2026-12-27"
+        },
+        "shopee": {
+          "url": "https://s.shopee.com.br/7KzeeHBUUL",
+          "preco": 2048,
+          "verificado": "2026-12-27"
+        }
+      }
+    },
+    {
+      "nome": "Elgin Eco Inverter split",
+      "img": "imagens/posts/climatizador-ou-ar-condicionado-portatil/elgin-ar-condicionado-split.webp",
+      "alt": "Ar-condicionado split Elgin Eco Inverter de 9.000 BTUs com unidade externa e controle",
+      "cheia": false,
+      "cor": "pessego",
+      "perfil": [
+        "Gela o quarto",
+        "Uso diário"
+      ],
+      "pros": [
+        "Menor consumo informado da lista",
+        "Funciona pelo celular"
+      ],
+      "contras": [
+        "Instalação paga à parte",
+        "Só em 220 volts"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0GNZRSP66?tag=oquedar09-20",
+          "preco": 1790.9,
+          "verificado": "2026-12-27",
+          "nota": 4.7,
+          "avaliacoes": 329
+        },
+        "ml": {
+          "url": "https://meli.la/1MBEHB9",
+          "preco": 1985.25,
+          "verificado": "2026-12-27"
+        },
+        "shopee": {
+          "url": "https://s.shopee.com.br/7pvvFC9aTS",
+          "preco": 1986,
+          "verificado": "2026-12-27"
+        }
+      }
+    },
+    {
+      "nome": "Electrolux MaxComfort split",
+      "img": "imagens/posts/climatizador-ou-ar-condicionado-portatil/electrolux-ar-condicionado-split.webp",
+      "alt": "Ar-condicionado split Electrolux MaxComfort de 9.000 BTUs com unidade externa",
+      "cheia": false,
+      "cor": "lavanda",
+      "perfil": [
+        "Gela o quarto",
+        "Uso diário"
+      ],
+      "pros": [
+        "Gela muito bem o quarto",
+        "Modo para dormir"
+      ],
+      "contras": [
+        "Instalação paga à parte",
+        "Cabo elétrico curto, diz um comprador"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0H5CSX7ZS?tag=oquedar09-20",
+          "preco": 1845.53,
+          "verificado": "2026-12-27",
+          "nota": 4.7,
+          "avaliacoes": 52
+        },
+        "ml": {
+          "url": "https://meli.la/1p6dN2m",
+          "preco": 2119.25,
+          "verificado": "2026-12-27"
+        },
+        "shopee": {
+          "url": "https://s.shopee.com.br/7fcV2tADoR",
+          "preco": 2088,
+          "verificado": "2026-12-27"
+        }
+      }
+    },
+    {
       "nome": "Midea Digital com controle remoto",
       "img": "imagens/posts/climatizador-ou-ar-condicionado-portatil/midea-climatizador-digital.webp",
       "alt": "Climatizador de ar Midea Digital branco ao lado das opções de ar-condicionado portátil",
       "cheia": false,
-      "cor": "pessego",
+      "cor": "rosa",
       "perfil": [
         "Refresca",
         "Para dormir"
@@ -256,7 +442,7 @@
       "img": "imagens/posts/climatizador-ou-ar-condicionado-portatil/wap-air-fresh-climatizador-torre.webp",
       "alt": "Climatizador de torre WAP Air Fresh cinza para quarto pequeno",
       "cheia": false,
-      "cor": "lavanda",
+      "cor": "pessego",
       "perfil": [
         "Refresca",
         "Quarto pequeno"
@@ -294,7 +480,7 @@
       "img": "imagens/posts/climatizador-ou-ar-condicionado-portatil/ventisol-climatizador-16-litros.webp",
       "alt": "Climatizador de ar Ventisol de 16 litros com rodinhas para sala",
       "cheia": false,
-      "cor": "rosa",
+      "cor": "lavanda",
       "perfil": [
         "Refresca",
         "Sala"
@@ -318,6 +504,38 @@
         "shopee": {
           "url": "https://s.shopee.com.br/1LiRT64SkT",
           "preco": 500,
+          "verificado": "2026-12-27"
+        }
+      }
+    },
+    {
+      "nome": "Mondial Flash Air",
+      "img": "imagens/posts/climatizador-ou-ar-condicionado-portatil/mondial-flash-air-climatizador.webp",
+      "alt": "Climatizador de ar Mondial Flash Air, a opção mais barata para refrescar o quarto",
+      "cheia": false,
+      "cor": "rosa",
+      "perfil": [
+        "Refresca",
+        "Menor preço"
+      ],
+      "pros": [
+        "Leve e com timer",
+        "Preço mais acessível"
+      ],
+      "contras": [
+        "Vento mais fraco que o de um ventilador"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B07XQR2WNZ?tag=oquedar09-20",
+          "preco": 318.35,
+          "verificado": "2026-12-27",
+          "nota": 4.2,
+          "avaliacoes": 2565
+        },
+        "shopee": {
+          "url": "https://s.shopee.com.br/A00Pmv0Ydy",
+          "preco": 378,
           "verificado": "2026-12-27"
         }
       }
