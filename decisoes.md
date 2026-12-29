@@ -617,3 +617,9 @@ Decisões da A.G.: fotos da Amazon podem ter o fundo retirado; preços atualizad
 - Regra de segurança: idade do anúncio até 12 meses, sem ímã, peça miúda, fio comprido nem andador de sentar ou suspenso (só o de empurrar).
 - Mercado Livre em 19 dos 30 (`pesquisa-crianca-1-ano-ml.js`) e Shopee em 20 (`pesquisa-crianca-1-ano-shopee.js`). Motivos dos ausentes anotados nos arquivos.
 - Trilha Idade, "1 ano". `monta-crianca-1-ano.js` pode ser rodado de novo.
+
+## Post "Presente para quem gosta de cozinhar" (agendado para 15/01/2027, 7h)
+- 30 ideias aprovadas pela A.G. Texto escrito pelo Claude, capa Magnific indicada por ela (foto de senivpetro, gratuita com crédito).
+- Foco em quem cozinha por prazer: nada de item de limpeza ou obrigação da casa, nem ingrediente.
+- Mercado Livre em 17 dos 30 (`pesquisa-cozinhar-ml.js`) e Shopee em 14 (`pesquisa-cozinhar-shopee.js`). Motivos dos ausentes anotados nos arquivos.
+- Categoria Interesse, filtro "Cozinha". `monta-cozinhar.js` pode ser rodado de novo, mas regrava `cozinhar-recorte-v2.json`: guardar antes os ajustes de recorte.
