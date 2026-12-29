@@ -1,0 +1,1015 @@
+{
+  "slug": "lembrancinha-para-professores-volta-as-aulas",
+  "status": "agendado",
+  "data": "2027-01-11",
+  "publicar": "2027-01-11T07:00:00-03:00",
+  "titulo": "Lembrancinha para professores volta às aulas: 30 ideias",
+  "titleTagCompleto": "Lembrancinha para professores volta às aulas: 30 ideias",
+  "desc": "Lembrancinha para professores volta às aulas: 30 mimos úteis e bonitos, com kits para presentear a equipe toda, a partir de R$ 22,90.",
+  "palavraChave": "lembrancinha para professores volta às aulas",
+  "categorias": [
+    "profissao",
+    "ocasiao",
+    "preco"
+  ],
+  "cat": "Profissão",
+  "trilha": "profissao",
+  "trilhaAtual": "Professor",
+  "cor": "pessego",
+  "pre": "vol-",
+  "capa": {
+    "src": "imagens/capa-lembrancinha-para-professores-volta-as-aulas.webp",
+    "alt": "Mulher de óculos acompanha a leitura de uma menina, cena de volta às aulas com a professora",
+    "largura": 1400,
+    "altura": 933,
+    "credito": "Magnific"
+  },
+  "cartao": {
+    "src": "imagens/capa-lembrancinha-para-professores-volta-as-aulas.webp",
+    "alt": "Mulher de óculos acompanha a leitura de uma menina, cena de volta às aulas com a professora",
+    "largura": 1400,
+    "altura": 933,
+    "credito": "Magnific"
+  },
+  "fatos": [
+    [
+      "30 ideias",
+      "de mimos para professores e professoras"
+    ],
+    [
+      "3 faixas de preço",
+      "até R$ 40, de R$ 40 a R$ 60 e acima de R$ 60"
+    ],
+    [
+      "3 lojas comparadas",
+      "Amazon, Mercado Livre e Shopee"
+    ]
+  ],
+  "pouco": [
+    [
+      0,
+      "Melhor para dividir",
+      "Uma caixa vira oito lembrancinhas."
+    ],
+    [
+      1,
+      "Melhor custo",
+      "Caderneta útil e em conta."
+    ],
+    [
+      22,
+      "Mais caprichado",
+      "Caneca com infusor para o chá do intervalo."
+    ]
+  ],
+  "posNemTodo": null,
+  "marcas": [
+    "um bilhete escrito à mão, com um desenho da criança",
+    "Só não transforme em obrigação"
+  ],
+  "links": [
+    [
+      "ideias de presente para professor",
+      "presente-para-professor.html"
+    ],
+    [
+      "lista de presente barato",
+      "presente-barato.html"
+    ],
+    [
+      "presente para quem gosta de ler",
+      "presente-para-quem-gosta-de-ler.html"
+    ],
+    [
+      "amigo secreto criativo",
+      "presente-para-amigo-secreto-criativo.html"
+    ]
+  ],
+  "produtos": [
+    {
+      "nome": "Caixa com 8 sabonetes Phebo",
+      "img": "imagens/posts/lembrancinha-para-professores-volta-as-aulas/caixa-com-8-sabonetes-phebo.webp",
+      "alt": "Caixa Phebo com oito sabonetes coloridos para dividir em lembrancinhas",
+      "cheia": false,
+      "cor": "pessego",
+      "perfil": [
+        "Para dividir",
+        "Banho"
+      ],
+      "pros": [
+        "Rende várias lembranças",
+        "Marca querida"
+      ],
+      "contras": [
+        "Precisa separar e embrulhar"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0F8KD3YGQ?tag=oquedar09-20",
+          "preco": 39.9,
+          "verificado": "2026-12-28",
+          "nota": 4.9,
+          "avaliacoes": 2769
+        },
+        "ml": {
+          "url": "https://meli.la/2d4cEt6",
+          "preco": 49.9,
+          "verificado": "2026-12-29"
+        },
+        "shopee": {
+          "url": "https://s.shopee.com.br/20yBd4nA1Q",
+          "preco": 50,
+          "verificado": "2026-12-29"
+        }
+      }
+    },
+    {
+      "nome": "Caderneta de capa dura com elástico",
+      "img": "imagens/posts/lembrancinha-para-professores-volta-as-aulas/caderneta-capa-dura-com-elastico.webp",
+      "alt": "Caderneta de capa dura marrom com elástico, lembrancinha para professor",
+      "cheia": false,
+      "cor": "lavanda",
+      "perfil": [
+        "Papelaria",
+        "Anotações"
+      ],
+      "pros": [
+        "Barata",
+        "Resiste na bolsa"
+      ],
+      "contras": [
+        "Presente simples sozinho"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0CSVQ1WH8?tag=oquedar09-20",
+          "preco": 22.9,
+          "verificado": "2026-12-28",
+          "nota": 4.8,
+          "avaliacoes": 322
+        }
+      }
+    },
+    {
+      "nome": "Canecas de vidro LYOR “Saiba Florir”",
+      "img": "imagens/posts/lembrancinha-para-professores-volta-as-aulas/canecas-de-vidro-lyor-saiba-florir.webp",
+      "alt": "Duas canecas de vidro LYOR com a frase Saiba Florir, lembrancinha para professores",
+      "cheia": false,
+      "cor": "rosa",
+      "perfil": [
+        "Café",
+        "Para dividir"
+      ],
+      "pros": [
+        "Vêm duas",
+        "Frase bonita"
+      ],
+      "contras": [
+        "Vidro pede cuidado"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0DKQXSHJT?tag=oquedar09-20",
+          "preco": 23.27,
+          "verificado": "2026-12-28",
+          "nota": 4.8,
+          "avaliacoes": 533
+        },
+        "shopee": {
+          "url": "https://s.shopee.com.br/2Lb21gltLW",
+          "preco": 32,
+          "verificado": "2026-12-29"
+        }
+      }
+    },
+    {
+      "nome": "Luminária bola de cristal 3D",
+      "img": "imagens/posts/lembrancinha-para-professores-volta-as-aulas/luminaria-bola-de-cristal-3d.webp",
+      "alt": "Luminária bola de cristal com galáxia e base de madeira",
+      "cheia": false,
+      "cor": "pessego",
+      "perfil": [
+        "Mesa",
+        "Diferente"
+      ],
+      "pros": [
+        "Efeito bonito",
+        "Em conta"
+      ],
+      "contras": [
+        "Ilumina pouco"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0CFST9GMH?tag=oquedar09-20",
+          "preco": 23.04,
+          "verificado": "2026-12-28",
+          "nota": 4.4,
+          "avaliacoes": 704
+        },
+        "ml": {
+          "url": "https://meli.la/2qBp9PV",
+          "preco": 29.94,
+          "verificado": "2026-12-29"
+        },
+        "shopee": {
+          "url": "https://s.shopee.com.br/5frTzpyqw6",
+          "preco": 19.99,
+          "verificado": "2026-12-29"
+        }
+      }
+    },
+    {
+      "nome": "Kit Giovanna Baby com nécessaire",
+      "img": "imagens/posts/lembrancinha-para-professores-volta-as-aulas/kit-giovanna-baby-com-necessaire.webp",
+      "alt": "Nécessaire Giovanna Baby com loção e sabonetes",
+      "cheia": false,
+      "cor": "lavanda",
+      "perfil": [
+        "Banho",
+        "Pronto para dar"
+      ],
+      "pros": [
+        "Vem montado",
+        "Nécessaire reutilizável"
+      ],
+      "contras": [
+        "Perfume infantil não agrada a todos"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0BPTKYF7Z?tag=oquedar09-20",
+          "preco": 29.51,
+          "verificado": "2026-12-28",
+          "nota": 4.8,
+          "avaliacoes": 171
+        }
+      }
+    },
+    {
+      "nome": "Porta-canetas de gato",
+      "img": "imagens/posts/lembrancinha-para-professores-volta-as-aulas/porta-canetas-gato.webp",
+      "alt": "Porta-canetas preto em formato de gato para mesa de professor",
+      "cheia": false,
+      "cor": "rosa",
+      "perfil": [
+        "Mesa",
+        "Fofo"
+      ],
+      "pros": [
+        "Fica na mesa o ano todo",
+        "Divertido"
+      ],
+      "contras": [
+        "Cabe pouca coisa"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0DNTYZ1P4?tag=oquedar09-20",
+          "preco": 35.94,
+          "verificado": "2026-12-28",
+          "nota": 4.9,
+          "avaliacoes": 84
+        },
+        "ml": {
+          "url": "https://meli.la/2onv3Wo",
+          "preco": 36.56,
+          "verificado": "2026-12-29"
+        }
+      }
+    },
+    {
+      "nome": "Copo térmico com canudo",
+      "img": "imagens/posts/lembrancinha-para-professores-volta-as-aulas/copo-termico-com-canudo.webp",
+      "alt": "Copo térmico com tampa e canudo para professora",
+      "cheia": false,
+      "cor": "pessego",
+      "perfil": [
+        "Água",
+        "Útil"
+      ],
+      "pros": [
+        "Água sempre por perto",
+        "Tem tampa"
+      ],
+      "contras": [
+        "Marque o nome"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0DTT2ZMRN?tag=oquedar09-20",
+          "preco": 34.99,
+          "verificado": "2026-12-28",
+          "nota": 4.8,
+          "avaliacoes": 627
+        },
+        "shopee": {
+          "url": "https://s.shopee.com.br/2VuSDzlG0Z",
+          "preco": 39.99,
+          "verificado": "2026-12-29"
+        }
+      }
+    },
+    {
+      "nome": "Porta-retrato Wolff prateado",
+      "img": "imagens/posts/lembrancinha-para-professores-volta-as-aulas/porta-retrato-wolff-aco-e-bambu.webp",
+      "alt": "Porta-retrato Wolff prateado para foto da turma",
+      "cheia": false,
+      "cor": "lavanda",
+      "perfil": [
+        "Casa",
+        "Memória"
+      ],
+      "pros": [
+        "Delicado",
+        "Guarda a foto da turma"
+      ],
+      "contras": [
+        "A foto é por sua conta"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B079T3663G?tag=oquedar09-20",
+          "preco": 38.98,
+          "verificado": "2026-12-28",
+          "nota": 4.8,
+          "avaliacoes": 327
+        },
+        "shopee": {
+          "url": "https://s.shopee.com.br/AUwjkigS7z",
+          "preco": 40.3,
+          "verificado": "2026-12-29"
+        }
+      }
+    },
+    {
+      "nome": "5 marcadores de página com animais",
+      "img": "imagens/posts/lembrancinha-para-professores-volta-as-aulas/marcadores-de-pagina-com-animais.webp",
+      "alt": "Cinco marcadores de página com animais e livros",
+      "cheia": false,
+      "cor": "rosa",
+      "perfil": [
+        "Leitura",
+        "Para dividir"
+      ],
+      "pros": [
+        "Dá para separar",
+        "Com ímã"
+      ],
+      "contras": [
+        "Entrega mais demorada"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0CJPQ6K77?tag=oquedar09-20",
+          "preco": 34.9,
+          "verificado": "2026-12-28",
+          "nota": 4.5,
+          "avaliacoes": 101
+        }
+      }
+    },
+    {
+      "nome": "Kit Granado de glicerina",
+      "img": "imagens/posts/lembrancinha-para-professores-volta-as-aulas/kit-granado-glicerina-rosa.webp",
+      "alt": "Kit Granado de glicerina rosa com sabonetes em barra e líquido",
+      "cheia": false,
+      "cor": "pessego",
+      "perfil": [
+        "Banho",
+        "Clássico"
+      ],
+      "pros": [
+        "Suave",
+        "Marca tradicional"
+      ],
+      "contras": [
+        "Sem muita novidade"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0FNQZC41Q?tag=oquedar09-20",
+          "preco": 34,
+          "verificado": "2026-12-28",
+          "nota": 4.8,
+          "avaliacoes": 135
+        },
+        "ml": {
+          "url": "https://meli.la/2f187PE",
+          "preco": 39.49,
+          "verificado": "2026-12-29"
+        },
+        "shopee": {
+          "url": "https://s.shopee.com.br/5qAuC8yDb9",
+          "preco": 44.9,
+          "verificado": "2026-12-29"
+        }
+      }
+    },
+    {
+      "nome": "Porta-crachá retrátil de capivara",
+      "img": "imagens/posts/lembrancinha-para-professores-volta-as-aulas/porta-cracha-retratil-capivara.webp",
+      "alt": "Porta-crachá retrátil de capivara com cordão",
+      "cheia": false,
+      "cor": "lavanda",
+      "perfil": [
+        "Escola",
+        "Fofo"
+      ],
+      "pros": [
+        "Usa todo dia",
+        "Barato"
+      ],
+      "contras": [
+        "Só faz sentido com crachá"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0G8QZ7GB8?tag=oquedar09-20",
+          "preco": 23.74,
+          "verificado": "2026-12-28",
+          "nota": 4.9,
+          "avaliacoes": 13
+        }
+      }
+    },
+    {
+      "nome": "Caneca “Lágrimas dos meus alunos”",
+      "img": "imagens/posts/lembrancinha-para-professores-volta-as-aulas/caneca-lagrimas-dos-meus-alunos.webp",
+      "alt": "Caneca branca com a frase Lágrimas dos meus alunos, mentira é café",
+      "cheia": false,
+      "cor": "rosa",
+      "perfil": [
+        "Humor",
+        "Café"
+      ],
+      "pros": [
+        "Arranca risada",
+        "Em conta"
+      ],
+      "contras": [
+        "Não combina com todo mundo"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B08HDF7MCF?tag=oquedar09-20",
+          "preco": 33.15,
+          "verificado": "2026-12-28",
+          "nota": 4.6,
+          "avaliacoes": 245
+        }
+      }
+    },
+    {
+      "nome": "Kit Fiorucci sabonete e loção",
+      "img": "imagens/posts/lembrancinha-para-professores-volta-as-aulas/kit-fiorucci-sabonete-e-locao.webp",
+      "alt": "Kit Fiorucci com sabonete líquido e loção de maracujá",
+      "cheia": false,
+      "cor": "pessego",
+      "perfil": [
+        "Banho",
+        "Em conta"
+      ],
+      "pros": [
+        "Parece presente",
+        "Dupla que combina"
+      ],
+      "contras": [
+        "Perfume marcante"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B09JLJGDNH?tag=oquedar09-20",
+          "preco": 34.99,
+          "verificado": "2026-12-28",
+          "nota": 4.5,
+          "avaliacoes": 177
+        },
+        "ml": {
+          "url": "https://meli.la/1KiTH7T",
+          "preco": 40.7,
+          "verificado": "2026-12-29"
+        }
+      }
+    },
+    {
+      "nome": "Estojo de tecido com zíper",
+      "img": "imagens/posts/lembrancinha-para-professores-volta-as-aulas/estojo-de-tecido-com-ziper.webp",
+      "alt": "Estojo de tecido verde com zíper para material do professor",
+      "cheia": false,
+      "cor": "lavanda",
+      "perfil": [
+        "Material",
+        "Útil"
+      ],
+      "pros": [
+        "Bolso externo",
+        "Leve"
+      ],
+      "contras": [
+        "Poucas unidades no estoque"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0G66LKNCJ?tag=oquedar09-20",
+          "preco": 23.9,
+          "verificado": "2026-12-28",
+          "nota": 4.8,
+          "avaliacoes": 271
+        }
+      }
+    },
+    {
+      "nome": "Livro Pais brilhantes, professores fascinantes",
+      "img": "imagens/posts/lembrancinha-para-professores-volta-as-aulas/livro-pais-brilhantes-professores-fascinantes.webp",
+      "alt": "Capa do livro Pais brilhantes, professores fascinantes, de Augusto Cury",
+      "cheia": false,
+      "cor": "rosa",
+      "perfil": [
+        "Leitura",
+        "Inspiração"
+      ],
+      "pros": [
+        "Fala da profissão",
+        "Cabe dedicatória"
+      ],
+      "contras": [
+        "Quem já leu pode repetir"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/8543102723?tag=oquedar09-20",
+          "preco": 40.72,
+          "verificado": "2026-12-28",
+          "nota": 4.8,
+          "avaliacoes": 2078
+        },
+        "ml": {
+          "url": "https://meli.la/1PYmrnX",
+          "preco": 41.03,
+          "verificado": "2026-12-29"
+        }
+      }
+    },
+    {
+      "nome": "4 xícaras Wolff com pires de coração",
+      "img": "imagens/posts/lembrancinha-para-professores-volta-as-aulas/xicaras-de-cristal-wolff-com-pires-coracao.webp",
+      "alt": "Quatro xícaras de cristal Wolff com pires de coração",
+      "cheia": false,
+      "cor": "pessego",
+      "perfil": [
+        "Café",
+        "Para dividir"
+      ],
+      "pros": [
+        "Dá para dividir em quatro",
+        "Delicadas"
+      ],
+      "contras": [
+        "Frágeis no transporte"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B08WLKJ48S?tag=oquedar09-20",
+          "preco": 44.72,
+          "verificado": "2026-12-28",
+          "nota": 4.9,
+          "avaliacoes": 1674
+        },
+        "ml": {
+          "url": "https://meli.la/215H6Aq",
+          "preco": 41,
+          "verificado": "2026-12-29"
+        },
+        "shopee": {
+          "url": "https://s.shopee.com.br/5VY3nWzUH3",
+          "preco": 52.99,
+          "verificado": "2026-12-29"
+        }
+      }
+    },
+    {
+      "nome": "Bolsa térmica Jacki Design",
+      "img": "imagens/posts/lembrancinha-para-professores-volta-as-aulas/bolsa-termica-jacki-design.webp",
+      "alt": "Bolsa térmica rosa Jacki Design com dois compartimentos",
+      "cheia": false,
+      "cor": "lavanda",
+      "perfil": [
+        "Almoço",
+        "Útil"
+      ],
+      "pros": [
+        "Dois andares",
+        "Bonita para o dia a dia"
+      ],
+      "contras": [
+        "Só serve a quem leva lanche"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B091FZJZLQ?tag=oquedar09-20",
+          "preco": 55.91,
+          "verificado": "2026-12-28",
+          "nota": 4.8,
+          "avaliacoes": 1728
+        }
+      }
+    },
+    {
+      "nome": "Difusor de ambiente com pingente",
+      "img": "imagens/posts/lembrancinha-para-professores-volta-as-aulas/difusor-de-ambiente-com-pingente.webp",
+      "alt": "Difusor de ambiente branco com varetas e pingente prateado",
+      "cheia": false,
+      "cor": "rosa",
+      "perfil": [
+        "Casa",
+        "Perfume"
+      ],
+      "pros": [
+        "Já decora",
+        "Visual elegante"
+      ],
+      "contras": [
+        "Perfume é gosto pessoal"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0BPR41DC2?tag=oquedar09-20",
+          "preco": 47.4,
+          "verificado": "2026-12-28",
+          "nota": 4.6,
+          "avaliacoes": 90
+        }
+      }
+    },
+    {
+      "nome": "Organizador de mesa Acrimet",
+      "img": "imagens/posts/lembrancinha-para-professores-volta-as-aulas/organizador-de-mesa-acrimet.webp",
+      "alt": "Organizador de mesa preto Acrimet com porta-canetas",
+      "cheia": false,
+      "cor": "pessego",
+      "perfil": [
+        "Mesa",
+        "Coletivo"
+      ],
+      "pros": [
+        "Vários espaços",
+        "Discreto"
+      ],
+      "contras": [
+        "Visual simples"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B08J8H9TKW?tag=oquedar09-20",
+          "preco": 42.56,
+          "verificado": "2026-12-28",
+          "nota": 4.8,
+          "avaliacoes": 3573
+        },
+        "ml": {
+          "url": "https://meli.la/32wYTJ4",
+          "preco": 38.97,
+          "verificado": "2026-12-29"
+        },
+        "shopee": {
+          "url": "https://s.shopee.com.br/6AnkamEYZL",
+          "preco": 42.97,
+          "verificado": "2026-12-29"
+        }
+      }
+    },
+    {
+      "nome": "Mini nécessaire Océane",
+      "img": "imagens/posts/lembrancinha-para-professores-volta-as-aulas/mini-necessaire-oceane-crystal-case.webp",
+      "alt": "Mini nécessaire Océane nude com janela transparente",
+      "cheia": false,
+      "cor": "lavanda",
+      "perfil": [
+        "Bolsa",
+        "Marca"
+      ],
+      "pros": [
+        "Leve e bonita",
+        "Dá para ver o que tem dentro"
+      ],
+      "contras": [
+        "É bem pequena"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0DD8SP4X7?tag=oquedar09-20",
+          "preco": 52.5,
+          "verificado": "2026-12-28",
+          "nota": 4.6,
+          "avaliacoes": 208
+        },
+        "ml": {
+          "url": "https://meli.la/2VHBySn",
+          "preco": 52.9,
+          "verificado": "2026-12-29"
+        },
+        "shopee": {
+          "url": "https://s.shopee.com.br/1LiUpqphNM",
+          "preco": 46.26,
+          "verificado": "2026-12-29"
+        }
+      }
+    },
+    {
+      "nome": "Caneca térmica Contigo Street",
+      "img": "imagens/posts/lembrancinha-para-professores-volta-as-aulas/caneca-termica-contigo-street.webp",
+      "alt": "Caneca térmica Contigo Street rosa com alça",
+      "cheia": false,
+      "cor": "rosa",
+      "perfil": [
+        "Café",
+        "Marca"
+      ],
+      "pros": [
+        "Segura a temperatura",
+        "Tem tampa"
+      ],
+      "contras": [
+        "Custa mais que caneca comum"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B098ZK78ZX?tag=oquedar09-20",
+          "preco": 58.02,
+          "verificado": "2026-12-28",
+          "nota": 4.5,
+          "avaliacoes": 755
+        }
+      }
+    },
+    {
+      "nome": "2 velas de baunilha e lavanda",
+      "img": "imagens/posts/lembrancinha-para-professores-volta-as-aulas/velas-aromaticas-baunilha-e-lavanda.webp",
+      "alt": "Duas velas aromáticas de baunilha e lavanda",
+      "cheia": false,
+      "cor": "pessego",
+      "perfil": [
+        "Casa",
+        "Descanso"
+      ],
+      "pros": [
+        "Vêm duas",
+        "Dá para separar"
+      ],
+      "contras": [
+        "Não é para acender na escola"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0DYL3JXQY?tag=oquedar09-20",
+          "preco": 58.8,
+          "verificado": "2026-12-28",
+          "nota": 4.7,
+          "avaliacoes": 110
+        }
+      }
+    },
+    {
+      "nome": "Caneca Wolff com infusor e tampa",
+      "img": "imagens/posts/lembrancinha-para-professores-volta-as-aulas/caneca-wolff-com-infusor-e-tampa.webp",
+      "alt": "Caneca de porcelana Wolff Birds com infusor e tampa",
+      "cheia": false,
+      "cor": "lavanda",
+      "perfil": [
+        "Chá",
+        "Delicada"
+      ],
+      "pros": [
+        "Já vem com infusor",
+        "Visual de presente"
+      ],
+      "contras": [
+        "Lavar com cuidado"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B07QNZK1T9?tag=oquedar09-20",
+          "preco": 62.69,
+          "verificado": "2026-12-28",
+          "nota": 4.5,
+          "avaliacoes": 161
+        },
+        "ml": {
+          "url": "https://meli.la/2ZVbMXZ",
+          "preco": 76.9,
+          "verificado": "2026-12-29"
+        },
+        "shopee": {
+          "url": "https://s.shopee.com.br/2BHbpNmWgT",
+          "preco": 79.8,
+          "verificado": "2026-12-29"
+        }
+      }
+    },
+    {
+      "nome": "12 cremes para as mãos",
+      "img": "imagens/posts/lembrancinha-para-professores-volta-as-aulas/kit-12-cremes-para-as-maos.webp",
+      "alt": "Kit com 12 cremes para as mãos para presentear vários professores",
+      "cheia": false,
+      "cor": "rosa",
+      "perfil": [
+        "Para dividir",
+        "Equipe toda"
+      ],
+      "pros": [
+        "Doze de uma vez",
+        "Saquinhos inclusos"
+      ],
+      "contras": [
+        "Etiquetas podem vir em inglês"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0DF2SCN6S?tag=oquedar09-20",
+          "preco": 93.11,
+          "verificado": "2026-12-28",
+          "nota": 4.6,
+          "avaliacoes": 168
+        }
+      }
+    },
+    {
+      "nome": "Planner semanal permanente Cicero",
+      "img": "imagens/posts/lembrancinha-para-professores-volta-as-aulas/planner-semanal-permanente-cicero.webp",
+      "alt": "Planner semanal permanente Cicero de capa marrom",
+      "cheia": false,
+      "cor": "pessego",
+      "perfil": [
+        "Planejamento",
+        "Papelaria"
+      ],
+      "pros": [
+        "Sem data para vencer",
+        "Capa bonita"
+      ],
+      "contras": [
+        "Para quem gosta de papel"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B09T3SV9W8?tag=oquedar09-20",
+          "preco": 63.1,
+          "verificado": "2026-12-28",
+          "nota": 4.8,
+          "avaliacoes": 200
+        }
+      }
+    },
+    {
+      "nome": "Kit Granado Terrapeutics para as mãos",
+      "img": "imagens/posts/lembrancinha-para-professores-volta-as-aulas/kit-granado-terrapeutics-maos-e-colonia.webp",
+      "alt": "Kit Granado Terrapeutics com creme de mãos e colônia",
+      "cheia": false,
+      "cor": "lavanda",
+      "perfil": [
+        "Cuidado",
+        "Marca"
+      ],
+      "pros": [
+        "Creme e colônia",
+        "Cabe na bolsa"
+      ],
+      "contras": [
+        "Poucas unidades no estoque"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0GYQBRQTM?tag=oquedar09-20",
+          "preco": 69.39,
+          "verificado": "2026-12-28",
+          "nota": 4.9,
+          "avaliacoes": 23
+        }
+      }
+    },
+    {
+      "nome": "Porta-joias SONGMICS",
+      "img": "imagens/posts/lembrancinha-para-professores-volta-as-aulas/porta-joias-songmics-2-camadas.webp",
+      "alt": "Porta-joias rosa SONGMICS de duas camadas",
+      "cheia": false,
+      "cor": "rosa",
+      "perfil": [
+        "Pessoal",
+        "Organização"
+      ],
+      "pros": [
+        "Compacto",
+        "Duas camadas"
+      ],
+      "contras": [
+        "Presente mais pessoal"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0D12L74P8?tag=oquedar09-20",
+          "preco": 77.09,
+          "verificado": "2026-12-28",
+          "nota": 4.6,
+          "avaliacoes": 1599
+        }
+      }
+    },
+    {
+      "nome": "Kit O Boticário Pessegura",
+      "img": "imagens/posts/lembrancinha-para-professores-volta-as-aulas/kit-boticario-pessegura.webp",
+      "alt": "Kit O Boticário Pessegura com body splash e creme de mãos",
+      "cheia": false,
+      "cor": "pessego",
+      "perfil": [
+        "Cuidado",
+        "Marca"
+      ],
+      "pros": [
+        "Vem em caixa",
+        "Marca conhecida"
+      ],
+      "contras": [
+        "Poucas unidades no estoque"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0HL76VMSX?tag=oquedar09-20",
+          "preco": 63.55,
+          "verificado": "2026-12-28",
+          "nota": 4.8,
+          "avaliacoes": 9
+        },
+        "ml": {
+          "url": "https://meli.la/2sU18ER",
+          "preco": 59.9,
+          "verificado": "2026-12-29"
+        },
+        "shopee": {
+          "url": "https://s.shopee.com.br/5LEdbE07c0",
+          "preco": 69.99,
+          "verificado": "2026-12-29"
+        }
+      }
+    },
+    {
+      "nome": "Kit para 4 professores",
+      "img": "imagens/posts/lembrancinha-para-professores-volta-as-aulas/kit-presente-para-4-professores.webp",
+      "alt": "Kit com nécessaires, canetas, blocos e marcadores para quatro professores",
+      "cheia": false,
+      "cor": "lavanda",
+      "perfil": [
+        "Para dividir",
+        "Equipe toda"
+      ],
+      "pros": [
+        "Quatro presentes iguais",
+        "Símbolo de maçã"
+      ],
+      "contras": [
+        "Textos em inglês"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0DFGFPNJL?tag=oquedar09-20",
+          "preco": 125.79,
+          "verificado": "2026-12-28",
+          "nota": 4.7,
+          "avaliacoes": 271
+        }
+      }
+    },
+    {
+      "nome": "Kit de banho chá branco e gengibre",
+      "img": "imagens/posts/lembrancinha-para-professores-volta-as-aulas/kit-banho-cha-branco-e-gengibre.webp",
+      "alt": "Kit de banho chá branco e gengibre em caixa de madeira",
+      "cheia": false,
+      "cor": "rosa",
+      "perfil": [
+        "Autocuidado",
+        "Caprichado"
+      ],
+      "pros": [
+        "Caixa de madeira",
+        "Kit completo"
+      ],
+      "contras": [
+        "Melhor dividido entre famílias"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B07FFKS5KH?tag=oquedar09-20",
+          "preco": 75.99,
+          "verificado": "2026-12-28",
+          "nota": 4.9,
+          "avaliacoes": 675
+        },
+        "ml": {
+          "url": "https://meli.la/1zjL2Up",
+          "preco": 89.9,
+          "verificado": "2026-12-29"
+        }
+      }
+    }
+  ]
+}

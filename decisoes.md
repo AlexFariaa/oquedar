@@ -623,3 +623,9 @@ Decisões da A.G.: fotos da Amazon podem ter o fundo retirado; preços atualizad
 - Foco em quem cozinha por prazer: nada de item de limpeza ou obrigação da casa, nem ingrediente.
 - Mercado Livre em 17 dos 30 (`pesquisa-cozinhar-ml.js`) e Shopee em 14 (`pesquisa-cozinhar-shopee.js`). Motivos dos ausentes anotados nos arquivos.
 - Categoria Interesse, filtro "Cozinha". `monta-cozinhar.js` pode ser rodado de novo, mas regrava `cozinhar-recorte-v2.json`: guardar antes os ajustes de recorte.
+
+## Post "Lembrancinha para professores volta às aulas" (agendado para 11/01/2027, 7h)
+- 30 ideias aprovadas pela A.G., com cara de presente (ela trocou os itens simples de papelaria). Texto escrito pelo Claude, capa Magnific indicada por ela (gratuita com crédito).
+- Mercado Livre em 12 dos 30 (`pesquisa-professores-volta-ml.js`) e Shopee em 11 (`pesquisa-professores-volta-shopee.js`). Motivos dos ausentes anotados nos arquivos.
+- Categoria Profissão, trilha "Professor". `monta-professores-volta.js` pode ser rodado de novo; os ajustes de foto estão no `AJUSTE` do próprio script.
+- Pendência: depois de 11/01, pôr no post `presente-para-professor` um link para este (antes ficaria quebrado).
