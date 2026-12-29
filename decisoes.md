@@ -611,3 +611,9 @@ Decisões da A.G.: fotos da Amazon podem ter o fundo retirado; preços atualizad
 - O Kindle do post é o modelo novo ("30% mais rápido que o anterior"); os da Shopee com vendas são o de 2024, por isso ficaram fora.
 - Categoria Interesse ganhou o filtro "Viagem".
 - No recorte da Instax, a sombra do chão foi pintada de branco no original antes de recortar.
+
+## Post "Sugestão de presente para criança de 1 ano" (agendado para 14/01/2027, 7h)
+- 30 ideias aprovadas pela A.G. Texto escrito pelo Claude, capa Magnific indicada por ela (foto de rawpixel.com, gratuita com crédito).
+- Regra de segurança: idade do anúncio até 12 meses, sem ímã, peça miúda, fio comprido nem andador de sentar ou suspenso (só o de empurrar).
+- Mercado Livre em 19 dos 30 (`pesquisa-crianca-1-ano-ml.js`) e Shopee em 20 (`pesquisa-crianca-1-ano-shopee.js`). Motivos dos ausentes anotados nos arquivos.
+- Trilha Idade, "1 ano". `monta-crianca-1-ano.js` pode ser rodado de novo.
