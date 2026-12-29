@@ -43,3 +43,4 @@ Fotos do Magnific baixadas com a conta da A.G. em 19/11/2026 (licença gratuita:
 | capa-presente-para-ficante.webp | magnific (Magnific), licença gratuita com crédito | https://www.magnific.com/br/fotos-gratis/close-up-casal-fofo-com-flor_14121021.htm |
 | capa-presente-para-quem-vai-viajar.webp | magnific (Magnific), imagem de IA, licença gratuita com crédito | https://www.magnific.com/br/imagem-ia-gratis/mulher-jovem-a-viajar-com-uma-mala_412501485.htm |
 | capa-presente-para-crianca-de-1-ano.webp | magnific (rawpixel.com), licença gratuita com crédito | https://www.magnific.com/br/fotos-gratis/bebe-brincando-com-um-carro-de-madeira_3679530.htm |
+| capa-presente-de-um-ano-de-namoro.webp | magnific (equipe Magnific), licença gratuita com crédito | https://www.magnific.com/br/fotos-gratis/casal-de-tiro-medio-comemorando-aniversario_40133174.htm |
