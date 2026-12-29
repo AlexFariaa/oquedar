@@ -193,7 +193,7 @@ ${cab('')}
         <h1 class="gigante">${esc(D.h1)}</h1>
         <div class="autoria">
           <span class="quem"><figure class="avatar foto-av"><img src="imagens/autora.jpg" alt="Foto de A.G."></figure>Por A.G.</span>
-          <span class="meta">${D.dataTxt} · ${D.leitura} min de leitura</span>
+          <span class="meta">${D.atualTxt ? 'Atualizado em ' + D.atualTxt : D.dataTxt} · ${D.leitura} min de leitura</span>
           <button class="btn btn-sec btn-peq fav-artigo" type="button" data-fav-tipo="artigos" data-fav-id="${a0.id}" data-fav-nome="${esc(a0.t)}" data-fav-url="${D.arquivo}" data-fav-cor="${a0.cor}" aria-pressed="false">${CORACAO}<span class="fav-txt">Salvar artigo</span></button>
           <span class="aviso"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/></svg>Este artigo tem links de afiliados. Se você comprar por eles, podemos receber uma comissão, sem custo a mais para você.</span>
         </div>
@@ -431,7 +431,7 @@ ${rodape}
   ];
   // artigo: título, imagem, datas (publicação e última conferência de preços) e quem publica. Sem autor pessoa, a pedido da A.G.
   const ORG = { '@type': 'Organization', name: 'O que dar?', url: SITE + '/', logo: { '@type': 'ImageObject', url: SITE + '/imagens/icone.png' } };
-  const ultima = P.map(p => ofertasDe(p).verificado).filter(Boolean).sort().pop();
+  const ultima = P.map(p => ofertasDe(p).verificado).concat(D.atualIso).filter(Boolean).sort().pop();
   if (D.dataIso) ld.push({ '@context': 'https://schema.org', '@type': 'Article', headline: D.h1.slice(0, 110), description: D.desc, mainEntityOfPage: urlPost, inLanguage: 'pt-BR',
     ...(D.palavraChave ? { keywords: D.palavraChave } : {}), ...(D.secao ? { articleSection: D.secao } : {}),
     ...(D.capa && D.capa.src ? { image: [abs(D.capa.src)] } : {}), datePublished: D.dataIso, dateModified: ultima && ultima.slice(0, 10) > D.dataIso.slice(0, 10) ? ultima.slice(0, 10) : D.dataIso, author: ORG, publisher: ORG });

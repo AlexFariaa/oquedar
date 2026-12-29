@@ -46,7 +46,8 @@ const testes = {
     if (soAmz) continue;
     if (p.capa && !fs.existsSync(path.join(raiz, p.capa.src))) console.log(`CAPA FALTANDO | ${s} | ${p.capa.src}`);
     const ligados = (p.links || []).map(l => '/' + String(l[1]).replace(/^\/|\/$|\.html$/g, '') + '/');
-    const md = fs.readFileSync(path.join(raiz, 'conteudo/posts', s, 'artigo.md'), 'utf8') + JSON.stringify(p);
+    const arqTexto = ['artigo.md', 'texto.txt'].map(a => path.join(raiz, 'conteudo/posts', s, a)).find(a => fs.existsSync(a));
+    const md = fs.readFileSync(arqTexto, 'utf8') + JSON.stringify(p);
     const int = new Set([...md.matchAll(/(?:\]\(|href=\\?["'])(?:https:\/\/oquedar\.com)?(\/[a-z0-9-]+\/)/g)].map(m => m[1]).concat(ligados));
     for (const i of int) {
       const alvo = agenda[i.slice(1, -1)];
