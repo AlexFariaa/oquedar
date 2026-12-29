@@ -1,0 +1,977 @@
+{
+  "slug": "presente-de-um-ano-de-namoro",
+  "status": "rascunho",
+  "data": "2027-01-12",
+  "publicar": "2027-01-12T07:00:00-03:00",
+  "titulo": "Presente de um ano de namoro: 30 ideias que marcam a data",
+  "titleTagCompleto": "Presente de um ano de namoro: 30 ideias que marcam a data",
+  "desc": "Presente de um ano de namoro para ela, para ele e para o casal: fotos, joias e programas a dois, de cerca de R$ 35 a R$ 830.",
+  "palavraChave": "presente de um ano de namoro",
+  "categorias": [
+    "namoro",
+    "relacionamento"
+  ],
+  "cat": "Namoro · Relacionamento",
+  "trilha": "namoro",
+  "trilhaAtual": "1 ano de namoro",
+  "cor": "rosa",
+  "pre": "um-ano-",
+  "capa": {
+    "src": "imagens/capa-presente-de-um-ano-de-namoro.webp",
+    "alt": "Casal comemorando aniversário, ideias de presente de um ano de namoro",
+    "largura": 1400,
+    "altura": 933,
+    "credito": "Magnific"
+  },
+  "cartao": {
+    "src": "imagens/capa-presente-de-um-ano-de-namoro.webp",
+    "alt": "Casal comemorando aniversário, ideias de presente de um ano de namoro",
+    "largura": 1400,
+    "altura": 933,
+    "credito": "Magnific"
+  },
+  "fatos": [
+    [
+      "30 ideias",
+      "de presente de um ano de namoro, para ela, para ele e para o casal"
+    ],
+    [
+      "4 estilos",
+      "de quem guarda tudo a quem namora à distância"
+    ],
+    [
+      "Preços da Amazon",
+      "conferidos em 28/12/2026"
+    ]
+  ],
+  "pouco": [
+    [
+      0,
+      "Para guardar a história",
+      "O primeiro ano em um só lugar."
+    ],
+    [
+      9,
+      "Melhor custo",
+      "Emociona e pesa pouco no bolso."
+    ],
+    [
+      4,
+      "Para viver a dois",
+      "Encontros para o ano inteiro."
+    ]
+  ],
+  "posNemTodo": null,
+  "marcas": [
+    "mostrar que você lembra do que viveram",
+    "qual foi o melhor dia de vocês neste ano"
+  ],
+  "links": [
+    [
+      "presente para 1 mês de namoro",
+      "presente-1-mes-de-namoro.html"
+    ],
+    [
+      "presente para o Dia dos Namorados",
+      "presente-dia-dos-namorados.html"
+    ],
+    [
+      "presente de Natal para namorado",
+      "presente-de-natal-para-namorado.html"
+    ],
+    [
+      "presente para ficante",
+      "presente-para-ficante.html"
+    ]
+  ],
+  "produtos": [
+    {
+      "nome": "Álbum Our Adventure Book",
+      "img": "imagens/posts/presente-de-um-ano-de-namoro/album-our-adventure-book.webp",
+      "alt": "Álbum Our Adventure Book, presente de um ano de namoro para guardar fotos",
+      "cheia": false,
+      "cor": "rosa",
+      "perfil": [
+        "Memórias",
+        "Romântico"
+      ],
+      "pros": [
+        "Reúne o primeiro ano",
+        "Continua sendo preenchido"
+      ],
+      "contras": [
+        "Pede fotos impressas"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B081SNX9YG?tag=oquedar09-20",
+          "preco": 105.28,
+          "verificado": "2026-12-28",
+          "nota": 4.6,
+          "avaliacoes": 9146
+        },
+        "ml": {
+          "url": "https://meli.la/1fzrgpt",
+          "preco": 99,
+          "verificado": "2026-12-29"
+        }
+      }
+    },
+    {
+      "nome": "Aliança Life Forever, Vivara",
+      "img": "imagens/posts/presente-de-um-ano-de-namoro/alianca-vivara-life-forever.webp",
+      "alt": "Aliança Vivara Life Forever em prata",
+      "cheia": false,
+      "cor": "lavanda",
+      "perfil": [
+        "Joia",
+        "Compromisso"
+      ],
+      "pros": [
+        "Marca conhecida",
+        "Desenho delicado"
+      ],
+      "contras": [
+        "Precisa saber o número do dedo"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0HTCVT843?tag=oquedar09-20",
+          "preco": 279.3,
+          "verificado": "2026-12-28"
+        }
+      }
+    },
+    {
+      "nome": "Telescópio Uranum Pegasus-1",
+      "img": "imagens/posts/presente-de-um-ano-de-namoro/telescopio-uranum-pegasus-1.webp",
+      "alt": "Telescópio astronômico Uranum Pegasus-1 com tripé e bolsa",
+      "cheia": false,
+      "cor": "pessego",
+      "perfil": [
+        "Experiência",
+        "Céu"
+      ],
+      "pros": [
+        "Noites diferentes a dois",
+        "Vem com tripé"
+      ],
+      "contras": [
+        "Valor alto"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B09Y9K73SK?tag=oquedar09-20",
+          "preco": 831.7,
+          "verificado": "2026-12-28",
+          "nota": 4.5,
+          "avaliacoes": 104
+        }
+      }
+    },
+    {
+      "nome": "Perfume La Vie est Belle",
+      "img": "imagens/posts/presente-de-um-ano-de-namoro/perfume-lancome-la-vie-est-belle.webp",
+      "alt": "Perfume feminino Lancôme La Vie est Belle",
+      "cheia": false,
+      "cor": "rosa",
+      "perfil": [
+        "Perfume",
+        "Para ela"
+      ],
+      "pros": [
+        "Clássico marcante",
+        "Vira memória"
+      ],
+      "contras": [
+        "É um cheiro doce"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B008SBKTZ4?tag=oquedar09-20",
+          "preco": 298.83,
+          "verificado": "2026-12-28",
+          "nota": 4.6,
+          "avaliacoes": 29543
+        },
+        "ml": {
+          "url": "https://meli.la/29QAJ68",
+          "preco": 298.83,
+          "verificado": "2026-12-29"
+        }
+      }
+    },
+    {
+      "nome": "Mapa de raspar com 150 encontros",
+      "img": "imagens/posts/presente-de-um-ano-de-namoro/mapa-de-raspar-150-encontros.webp",
+      "alt": "Mapa de raspar com 150 encontros para casais",
+      "cheia": false,
+      "cor": "lavanda",
+      "perfil": [
+        "Encontros",
+        "Parede"
+      ],
+      "pros": [
+        "Programas para o ano todo",
+        "Divertido de usar"
+      ],
+      "contras": [
+        "Moldura à parte"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0B2FF47R5?tag=oquedar09-20",
+          "preco": 94.05,
+          "verificado": "2026-12-28",
+          "nota": 4.7,
+          "avaliacoes": 33
+        }
+      }
+    },
+    {
+      "nome": "Câmera Instax Mini 12",
+      "img": "imagens/posts/presente-de-um-ano-de-namoro/camera-instax-mini-12.webp",
+      "alt": "Câmera instantânea Fujifilm Instax Mini 12 branca",
+      "cheia": false,
+      "cor": "pessego",
+      "perfil": [
+        "Fotos",
+        "Passeios"
+      ],
+      "pros": [
+        "Foto na mão na hora",
+        "Fácil de usar"
+      ],
+      "contras": [
+        "Filme comprado à parte"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0BX8XKNYK?tag=oquedar09-20",
+          "preco": 452.2,
+          "verificado": "2026-12-28",
+          "nota": 4.8,
+          "avaliacoes": 7976
+        },
+        "ml": {
+          "url": "https://meli.la/23DgD7A",
+          "preco": 462.28,
+          "verificado": "2026-12-29"
+        }
+      }
+    },
+    {
+      "nome": "Relógio Technos masculino",
+      "img": "imagens/posts/presente-de-um-ano-de-namoro/relogio-technos-masculino-couro.webp",
+      "alt": "Relógio masculino Technos com pulseira de couro marrom",
+      "cheia": false,
+      "cor": "rosa",
+      "perfil": [
+        "Relógio",
+        "Para ele"
+      ],
+      "pros": [
+        "Visual clássico",
+        "Pulseira de couro"
+      ],
+      "contras": [
+        "Estilo sóbrio"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B07P8VWZ9Y?tag=oquedar09-20",
+          "preco": 293.55,
+          "verificado": "2026-12-28",
+          "nota": 4.8,
+          "avaliacoes": 538
+        },
+        "ml": {
+          "url": "https://meli.la/2wAZiMt",
+          "preco": 273,
+          "verificado": "2026-12-29"
+        }
+      }
+    },
+    {
+      "nome": "Pijama de cetim para casal",
+      "img": "imagens/posts/presente-de-um-ano-de-namoro/pijama-de-cetim-casal.webp",
+      "alt": "Casal usando pijama de cetim preto combinando",
+      "cheia": false,
+      "cor": "lavanda",
+      "perfil": [
+        "Casal",
+        "Aconchego"
+      ],
+      "pros": [
+        "Combina sem exagero",
+        "Cara arrumada"
+      ],
+      "contras": [
+        "Precisa acertar os tamanhos"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0DTHZQWKC?tag=oquedar09-20",
+          "preco": 147.47,
+          "verificado": "2026-12-28",
+          "nota": 4.5,
+          "avaliacoes": 58
+        }
+      }
+    },
+    {
+      "nome": "Par de taças Wolff",
+      "img": "imagens/posts/presente-de-um-ano-de-namoro/wolff-par-de-tacas-de-cristal.webp",
+      "alt": "Par de taças de cristal Wolff para vinho",
+      "cheia": false,
+      "cor": "pessego",
+      "perfil": [
+        "Jantar a dois",
+        "Brinde"
+      ],
+      "pros": [
+        "Elegantes",
+        "Servem para muitos brindes"
+      ],
+      "contras": [
+        "Grandes para armário pequeno"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0C67RMG3R?tag=oquedar09-20",
+          "preco": 135.85,
+          "verificado": "2026-12-28",
+          "nota": 4.8,
+          "avaliacoes": 111
+        }
+      }
+    },
+    {
+      "nome": "Livro Escrevi um livro sobre nós",
+      "img": "imagens/posts/presente-de-um-ano-de-namoro/livro-escrevi-um-livro-sobre-nos.webp",
+      "alt": "Livro Escrevi um livro sobre nós para preencher a dois",
+      "cheia": false,
+      "cor": "rosa",
+      "perfil": [
+        "Livro",
+        "Personalizado"
+      ],
+      "pros": [
+        "Muito pessoal",
+        "Em conta"
+      ],
+      "contras": [
+        "Pede tempo para preencher"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/8550704253?tag=oquedar09-20",
+          "preco": 35.53,
+          "verificado": "2026-12-28",
+          "nota": 4.8,
+          "avaliacoes": 417
+        },
+        "ml": {
+          "url": "https://meli.la/1MkpRX5",
+          "preco": 32.41,
+          "verificado": "2026-12-29"
+        }
+      }
+    },
+    {
+      "nome": "Argolas Rommanel",
+      "img": "imagens/posts/presente-de-um-ano-de-namoro/brinco-argola-rommanel.webp",
+      "alt": "Brinco de argola Rommanel banhado a ouro",
+      "cheia": false,
+      "cor": "lavanda",
+      "perfil": [
+        "Joia",
+        "Para ela"
+      ],
+      "pros": [
+        "Delicadas",
+        "Sem número para acertar"
+      ],
+      "contras": [
+        "São pequenas"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B07XYD8NYS?tag=oquedar09-20",
+          "preco": 151.05,
+          "verificado": "2026-12-28",
+          "nota": 4.9,
+          "avaliacoes": 24
+        },
+        "ml": {
+          "url": "https://meli.la/2UpSnXT",
+          "preco": 173.15,
+          "verificado": "2026-12-29"
+        }
+      }
+    },
+    {
+      "nome": "Vitrola Chrome com Bluetooth",
+      "img": "imagens/posts/presente-de-um-ano-de-namoro/vitrola-chrome-bluetooth.webp",
+      "alt": "Vitrola retrô Chrome marrom com Bluetooth",
+      "cheia": false,
+      "cor": "pessego",
+      "perfil": [
+        "Música",
+        "Casa"
+      ],
+      "pros": [
+        "Visual retrô",
+        "Toca pelo celular"
+      ],
+      "contras": [
+        "Discos à parte"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B081ZB6XRB?tag=oquedar09-20",
+          "preco": 448.03,
+          "verificado": "2026-12-28",
+          "nota": 4.7,
+          "avaliacoes": 4529
+        },
+        "ml": {
+          "url": "https://meli.la/2YWrA1G",
+          "preco": 448,
+          "verificado": "2026-12-29"
+        }
+      }
+    },
+    {
+      "nome": "Jogo Quem do Casal?",
+      "img": "imagens/posts/presente-de-um-ano-de-namoro/jogo-quem-do-casal.webp",
+      "alt": "Jogo de cartas Quem do Casal, presente de um ano de namoro divertido",
+      "cheia": false,
+      "cor": "rosa",
+      "perfil": [
+        "Jogo",
+        "Diversão"
+      ],
+      "pros": [
+        "Rende risada",
+        "Serve com amigos"
+      ],
+      "contras": [
+        "Precisa de gente animada"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0F4DWJKT4?tag=oquedar09-20",
+          "preco": 123.4,
+          "verificado": "2026-12-28",
+          "nota": 4.7,
+          "avaliacoes": 53
+        },
+        "ml": {
+          "url": "https://meli.la/2nfMT5M",
+          "preco": 129.9,
+          "verificado": "2026-12-29"
+        }
+      }
+    },
+    {
+      "nome": "Porta-retrato duplo",
+      "img": "imagens/posts/presente-de-um-ano-de-namoro/porta-retrato-duplo-amo-muito.webp",
+      "alt": "Porta-retrato duplo com a frase amo muito",
+      "cheia": false,
+      "cor": "lavanda",
+      "perfil": [
+        "Fotos",
+        "Decoração"
+      ],
+      "pros": [
+        "Duas fases lado a lado",
+        "Base de madeira"
+      ],
+      "contras": [
+        "Só comporta duas fotos"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0CHTJPKW1?tag=oquedar09-20",
+          "preco": 96.23,
+          "verificado": "2026-12-28",
+          "nota": 4.8,
+          "avaliacoes": 32
+        },
+        "ml": {
+          "url": "https://meli.la/13WwvCQ",
+          "preco": 76.46,
+          "verificado": "2026-12-29"
+        }
+      }
+    },
+    {
+      "nome": "Perfume Azzaro Pour Homme",
+      "img": "imagens/posts/presente-de-um-ano-de-namoro/perfume-azzaro-pour-homme.webp",
+      "alt": "Perfume masculino Azzaro Pour Homme",
+      "cheia": false,
+      "cor": "pessego",
+      "perfil": [
+        "Perfume",
+        "Para ele"
+      ],
+      "pros": [
+        "Clássico",
+        "Bom para noite e dia"
+      ],
+      "contras": [
+        "Perfume é gosto pessoal"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B09532P5P4?tag=oquedar09-20",
+          "preco": 310.5,
+          "verificado": "2026-12-28",
+          "nota": 4.5,
+          "avaliacoes": 6739
+        },
+        "ml": {
+          "url": "https://meli.la/2x1Tp2N",
+          "preco": 260,
+          "verificado": "2026-12-29"
+        }
+      }
+    },
+    {
+      "nome": "LEGO Art LOVE",
+      "img": "imagens/posts/presente-de-um-ano-de-namoro/lego-art-love-31214.webp",
+      "alt": "LEGO Art LOVE 31214 montado ao lado da caixa",
+      "cheia": false,
+      "cor": "rosa",
+      "perfil": [
+        "LEGO",
+        "Decoração"
+      ],
+      "pros": [
+        "Programa para montar a dois",
+        "Enfeita a casa"
+      ],
+      "contras": [
+        "Valor alto"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0DHLHBGSF?tag=oquedar09-20",
+          "preco": 519.56,
+          "verificado": "2026-12-28",
+          "nota": 4.9,
+          "avaliacoes": 1542
+        },
+        "ml": {
+          "url": "https://meli.la/1aLAF7s",
+          "preco": 519.56,
+          "verificado": "2026-12-29"
+        }
+      }
+    },
+    {
+      "nome": "Par de relógios para casal",
+      "img": "imagens/posts/presente-de-um-ano-de-namoro/par-de-relogios-para-casal.webp",
+      "alt": "Par de relógios para casal dourados com mostrador azul",
+      "cheia": false,
+      "cor": "lavanda",
+      "perfil": [
+        "Relógio",
+        "Casal"
+      ],
+      "pros": [
+        "Um para cada",
+        "Visual combinando"
+      ],
+      "contras": [
+        "Marca pouco conhecida"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0D73BLCG1?tag=oquedar09-20",
+          "preco": 229.98,
+          "verificado": "2026-12-28",
+          "nota": 4.4,
+          "avaliacoes": 186
+        }
+      }
+    },
+    {
+      "nome": "Canecas de porcelana Oxford",
+      "img": "imagens/posts/presente-de-um-ano-de-namoro/oxford-kit-2-canecas-porcelana.webp",
+      "alt": "Kit com duas canecas de porcelana Oxford",
+      "cheia": false,
+      "cor": "pessego",
+      "perfil": [
+        "Café",
+        "Casal"
+      ],
+      "pros": [
+        "Sem frase pronta",
+        "Uso diário"
+      ],
+      "contras": [
+        "É um presente simples"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0FNC31G81?tag=oquedar09-20",
+          "preco": 68.4,
+          "verificado": "2026-12-28",
+          "nota": 4.8,
+          "avaliacoes": 40
+        },
+        "ml": {
+          "url": "https://meli.la/2csZCiD",
+          "preco": 74,
+          "verificado": "2026-12-29"
+        }
+      }
+    },
+    {
+      "nome": "Caixa explosiva de fotos",
+      "img": "imagens/posts/presente-de-um-ano-de-namoro/caixa-explosiva-de-fotos.webp",
+      "alt": "Caixa explosiva de fotos aberta em camadas, presente de um ano de namoro feito à mão",
+      "cheia": false,
+      "cor": "rosa",
+      "perfil": [
+        "Feito à mão",
+        "Surpresa"
+      ],
+      "pros": [
+        "Surpreende ao abrir",
+        "Cabe muita lembrança"
+      ],
+      "contras": [
+        "Dá trabalho para montar"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B08TWPJJRX?tag=oquedar09-20",
+          "preco": 206.3,
+          "verificado": "2026-12-28",
+          "nota": 4.5,
+          "avaliacoes": 4330
+        }
+      }
+    },
+    {
+      "nome": "Colar medalhão com foto",
+      "img": "imagens/posts/presente-de-um-ano-de-namoro/colar-medalhao-com-foto.webp",
+      "alt": "Colar com medalhão de coração que guarda foto",
+      "cheia": false,
+      "cor": "lavanda",
+      "perfil": [
+        "Joia",
+        "Personalizado"
+      ],
+      "pros": [
+        "Leva a foto do casal",
+        "Cheio de significado"
+      ],
+      "contras": [
+        "Acabamento simples"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0CHWHZW74?tag=oquedar09-20",
+          "preco": 119.94,
+          "verificado": "2026-12-28",
+          "nota": 4.4,
+          "avaliacoes": 226
+        }
+      }
+    },
+    {
+      "nome": "Kit de pintura para casal",
+      "img": "imagens/posts/presente-de-um-ano-de-namoro/kit-de-pintura-para-casal.webp",
+      "alt": "Kit de pintura para casal com telas, tintas e cavaletes",
+      "cheia": false,
+      "cor": "pessego",
+      "perfil": [
+        "Encontro",
+        "Criativo"
+      ],
+      "pros": [
+        "Tudo para os dois",
+        "Vira lembrança"
+      ],
+      "contras": [
+        "Faz um pouco de bagunça"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0D2NQK7LT?tag=oquedar09-20",
+          "preco": 179.88,
+          "verificado": "2026-12-28",
+          "nota": 4.6,
+          "avaliacoes": 203
+        }
+      }
+    },
+    {
+      "nome": "Relógio Technos feminino",
+      "img": "imagens/posts/presente-de-um-ano-de-namoro/relogio-technos-feminino-dourado.webp",
+      "alt": "Relógio feminino Technos dourado com pulseira de malha",
+      "cheia": false,
+      "cor": "rosa",
+      "perfil": [
+        "Relógio",
+        "Para ela"
+      ],
+      "pros": [
+        "Delicado",
+        "Marca conhecida"
+      ],
+      "contras": [
+        "Só na cor dourada"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B07FRVLGPH?tag=oquedar09-20",
+          "preco": 293.55,
+          "verificado": "2026-12-28",
+          "nota": 4.6,
+          "avaliacoes": 235
+        },
+        "ml": {
+          "url": "https://meli.la/2FsDanE",
+          "preco": 299.39,
+          "verificado": "2026-12-29"
+        }
+      }
+    },
+    {
+      "nome": "Kit para fazer velas",
+      "img": "imagens/posts/presente-de-um-ano-de-namoro/kit-para-fazer-velas-aromaticas.webp",
+      "alt": "Kit para fazer velas aromáticas em casa",
+      "cheia": false,
+      "cor": "lavanda",
+      "perfil": [
+        "Experiência",
+        "Criativo"
+      ],
+      "pros": [
+        "Programa calmo a dois",
+        "Deixa lembrança"
+      ],
+      "contras": [
+        "Pede atenção com o calor"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0BX2NXZCN?tag=oquedar09-20",
+          "preco": 220.76,
+          "verificado": "2026-12-28",
+          "nota": 4.6,
+          "avaliacoes": 1789
+        }
+      }
+    },
+    {
+      "nome": "Tábua de frios Lumai",
+      "img": "imagens/posts/presente-de-um-ano-de-namoro/lumai-tabua-de-frios-coracao.webp",
+      "alt": "Tábua de frios Lumai em formato de coração com queijos e frutas",
+      "cheia": false,
+      "cor": "pessego",
+      "perfil": [
+        "Jantar a dois",
+        "Receber em casa"
+      ],
+      "pros": [
+        "Forma um coração",
+        "Serve os amigos também"
+      ],
+      "contras": [
+        "Ocupa a mesa"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0FDK26ZPV?tag=oquedar09-20",
+          "preco": 142.4,
+          "verificado": "2026-12-28",
+          "nota": 4.9,
+          "avaliacoes": 131
+        },
+        "ml": {
+          "url": "https://meli.la/2BeJNMG",
+          "preco": 149.9,
+          "verificado": "2026-12-29"
+        }
+      }
+    },
+    {
+      "nome": "Pulseira de couro ChainsHouse",
+      "img": "imagens/posts/presente-de-um-ano-de-namoro/pulseira-de-couro-chainshouse.webp",
+      "alt": "Pulseira masculina de couro trançado preto",
+      "cheia": false,
+      "cor": "rosa",
+      "perfil": [
+        "Acessório",
+        "Para ele"
+      ],
+      "pros": [
+        "Discreta",
+        "Combina com tudo"
+      ],
+      "contras": [
+        "Precisa medir o pulso"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B07TKVHZL8?tag=oquedar09-20",
+          "preco": 155.58,
+          "verificado": "2026-12-28",
+          "nota": 4.4,
+          "avaliacoes": 3429
+        }
+      }
+    },
+    {
+      "nome": "Quebra-cabeça Grow",
+      "img": "imagens/posts/presente-de-um-ano-de-namoro/quebra-cabeca-grow-recanto-dos-cisnes.webp",
+      "alt": "Quebra-cabeça Grow Recanto dos Cisnes de 1000 peças",
+      "cheia": false,
+      "cor": "lavanda",
+      "perfil": [
+        "Programa a dois",
+        "Em conta"
+      ],
+      "pros": [
+        "Várias noites juntos",
+        "Em conta"
+      ],
+      "contras": [
+        "Pede paciência"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B07D64P6RM?tag=oquedar09-20",
+          "preco": 43.54,
+          "verificado": "2026-12-28",
+          "nota": 4.8,
+          "avaliacoes": 1594
+        },
+        "ml": {
+          "url": "https://meli.la/1qdEsPi",
+          "preco": 49.08,
+          "verificado": "2026-12-29"
+        }
+      }
+    },
+    {
+      "nome": "Buquê de flores LEGO",
+      "img": "imagens/posts/presente-de-um-ano-de-namoro/lego-buque-flores-silvestres-10313.webp",
+      "alt": "LEGO Buquê de Flores Silvestres, presente de um ano de namoro com flores",
+      "cheia": false,
+      "cor": "pessego",
+      "perfil": [
+        "LEGO",
+        "Flores"
+      ],
+      "pros": [
+        "Não murcha",
+        "Montagem a dois"
+      ],
+      "contras": [
+        "Vaso não vem junto"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0BGQL5B3Q?tag=oquedar09-20",
+          "preco": 344.94,
+          "verificado": "2026-12-28",
+          "nota": 4.9,
+          "avaliacoes": 8098
+        }
+      }
+    },
+    {
+      "nome": "Porta-retrato digital Frameo",
+      "img": "imagens/posts/presente-de-um-ano-de-namoro/porta-retrato-digital-frameo.webp",
+      "alt": "Porta-retrato digital Frameo exibindo foto de família",
+      "cheia": false,
+      "cor": "rosa",
+      "perfil": [
+        "Fotos",
+        "Distância"
+      ],
+      "pros": [
+        "Recebe fotos pelo celular",
+        "Bom para quem mora longe"
+      ],
+      "contras": [
+        "Precisa de wi-fi"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0FC5S16YM?tag=oquedar09-20",
+          "preco": 598.56,
+          "verificado": "2026-12-28",
+          "nota": 4.7,
+          "avaliacoes": 533
+        }
+      }
+    },
+    {
+      "nome": "Cesta de piquenique para dois",
+      "img": "imagens/posts/presente-de-um-ano-de-namoro/cesta-de-piquenique-para-dois.webp",
+      "alt": "Cesta de piquenique de vime para duas pessoas com mesa e manta",
+      "cheia": false,
+      "cor": "lavanda",
+      "perfil": [
+        "Passeio",
+        "Casal"
+      ],
+      "pros": [
+        "Vem com mesa e manta",
+        "Já vira programa"
+      ],
+      "contras": [
+        "Valor alto"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0GVN24DBL?tag=oquedar09-20",
+          "preco": 663.33,
+          "verificado": "2026-12-28",
+          "nota": 4.5,
+          "avaliacoes": 27
+        }
+      }
+    },
+    {
+      "nome": "Mala de bordo Santino",
+      "img": "imagens/posts/presente-de-um-ano-de-namoro/mala-de-bordo-santino.webp",
+      "alt": "Mala de bordo Santino cinza com detalhes caramelo",
+      "cheia": false,
+      "cor": "pessego",
+      "perfil": [
+        "Viagem",
+        "Útil"
+      ],
+      "pros": [
+        "Quatro rodinhas",
+        "Anima a próxima viagem"
+      ],
+      "contras": [
+        "Precisa de espaço para guardar"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B07QN1H9TK?tag=oquedar09-20",
+          "preco": 379.05,
+          "verificado": "2026-12-28",
+          "nota": 4.7,
+          "avaliacoes": 1154
+        },
+        "ml": {
+          "url": "https://meli.la/2Z2cy4D",
+          "preco": 430,
+          "verificado": "2026-12-29"
+        }
+      }
+    }
+  ]
+}
