@@ -1,0 +1,1003 @@
+{
+  "slug": "lembrancinha-dia-da-mulher",
+  "status": "agendado",
+  "data": "2027-01-18",
+  "publicar": "2027-01-18T07:00:00-03:00",
+  "titulo": "Lembrancinha Dia da Mulher: 30 ideias que ela vai amar",
+  "titleTagCompleto": "Lembrancinha Dia da Mulher: 30 ideias que ela vai amar",
+  "desc": "Lembrancinha Dia da Mulher com cara de presente: 30 ideias, de joias e perfumes a chocolate e flores, para mãe, amigas e colegas.",
+  "palavraChave": "lembrancinha dia da mulher",
+  "categorias": [
+    "ocasiao",
+    "preco"
+  ],
+  "cat": "Ocasião",
+  "trilha": "ocasiao",
+  "trilhaAtual": "Dia da Mulher",
+  "cor": "rosa",
+  "pre": "mulher8m-",
+  "capa": {
+    "src": "imagens/capa-lembrancinha-dia-da-mulher.webp",
+    "alt": "Mulher de rosa sorrindo com flores, lembrancinha Dia da Mulher",
+    "largura": 1400,
+    "altura": 933,
+    "credito": "Magnific"
+  },
+  "cartao": {
+    "src": "imagens/capa-lembrancinha-dia-da-mulher.webp",
+    "alt": "Mulher de rosa sorrindo com flores, lembrancinha Dia da Mulher",
+    "largura": 1400,
+    "altura": 933,
+    "credito": "Magnific"
+  },
+  "fatos": [
+    [
+      "30 ideias",
+      "de lembrancinha para mãe, amigas, colegas e clientes"
+    ],
+    [
+      "3 faixas de preço",
+      "até R$ 40, de R$ 40 a R$ 60 e acima de R$ 60"
+    ],
+    [
+      "3 lojas comparadas",
+      "Amazon, Mercado Livre e Shopee"
+    ]
+  ],
+  "pouco": [
+    [
+      12,
+      "Melhor no geral",
+      "Chocolate de marca agrada quase toda mulher."
+    ],
+    [
+      3,
+      "Melhor custo",
+      "Delicada e em conta, sem precisar saber a medida."
+    ],
+    [
+      21,
+      "Presente especial",
+      "Joia em caixa para quem merece mais."
+    ]
+  ],
+  "posNemTodo": null,
+  "marcas": [
+    "Mulher percebe quando o presente foi pensado",
+    "E escreva à mão, mesmo que seja uma linha"
+  ],
+  "links": [
+    [
+      "presente para mulheres",
+      "presente-para-mulheres.html"
+    ],
+    [
+      "presente para sogra",
+      "presente-para-sogra.html"
+    ],
+    [
+      "presente barato",
+      "presente-barato.html"
+    ],
+    [
+      "chocolate para presentear",
+      "chocolate-para-presentear.html"
+    ],
+    [
+      "lembrancinha para professores",
+      "lembrancinha-para-professores-volta-as-aulas.html"
+    ]
+  ],
+  "produtos": [
+    {
+      "nome": "Caneca literária Clarice Lispector",
+      "img": "imagens/posts/lembrancinha-dia-da-mulher/caneca-literaria-clarice-lispector.webp",
+      "alt": "Caneca literária branca com frase de Clarice Lispector, lembrancinha Dia da Mulher",
+      "cheia": false,
+      "cor": "pessego",
+      "perfil": [
+        "Canecas",
+        "Leitora"
+      ],
+      "pros": [
+        "Tem frase e história",
+        "Boa para amiga e professora"
+      ],
+      "contras": [
+        "Pede cuidado para não lascar"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0FFH5Z39W?tag=oquedar09-20",
+          "preco": 27.97,
+          "verificado": "2026-12-29",
+          "nota": 4.5,
+          "avaliacoes": 42
+        }
+      }
+    },
+    {
+      "nome": "Rosa eterna em caixa de presente",
+      "img": "imagens/posts/lembrancinha-dia-da-mulher/rosa-eterna-em-caixa-de-presente.webp",
+      "alt": "Rosa eterna vermelha em caixa de presente transparente",
+      "cheia": false,
+      "cor": "lavanda",
+      "perfil": [
+        "Flores",
+        "Romântico"
+      ],
+      "pros": [
+        "Não precisa de água",
+        "Já chega pronta"
+      ],
+      "contras": [
+        "A caixa é voltada ao tema romântico"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0G4PMKXT1?tag=oquedar09-20",
+          "preco": 34.18,
+          "verificado": "2026-12-29",
+          "nota": 4.8,
+          "avaliacoes": 57
+        }
+      }
+    },
+    {
+      "nome": "Kit Giovanna Baby body splash e sabonetes",
+      "img": "imagens/posts/lembrancinha-dia-da-mulher/kit-giovanna-baby-body-splash-e-sabonetes.webp",
+      "alt": "Kit Giovanna Baby azul com body splash e dois sabonetes",
+      "cheia": false,
+      "cor": "rosa",
+      "perfil": [
+        "Perfumaria",
+        "Amigas"
+      ],
+      "pros": [
+        "Cheiro que traz lembrança",
+        "Dá para dividir"
+      ],
+      "contras": [
+        "Perfume bem suave"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0BPTT88CM?tag=oquedar09-20",
+          "preco": 32.19,
+          "verificado": "2026-12-29",
+          "nota": 4.8,
+          "avaliacoes": 69
+        }
+      }
+    },
+    {
+      "nome": "Pulseira de coração ajustável",
+      "img": "imagens/posts/lembrancinha-dia-da-mulher/pulseira-de-coracao-ajustavel.webp",
+      "alt": "Pulseira prateada de coração ajustável, lembrancinha para o Dia da Mulher",
+      "cheia": false,
+      "cor": "pessego",
+      "perfil": [
+        "Joias",
+        "Amigas"
+      ],
+      "pros": [
+        "Fecho ajustável",
+        "Fácil de repetir"
+      ],
+      "contras": [
+        "Peça bem fina"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0DT4TPJRH?tag=oquedar09-20",
+          "preco": 29.96,
+          "verificado": "2026-12-29",
+          "nota": 4.6,
+          "avaliacoes": 116
+        }
+      }
+    },
+    {
+      "nome": "Livro Minutos de sabedoria",
+      "img": "imagens/posts/lembrancinha-dia-da-mulher/livro-minutos-de-sabedoria.webp",
+      "alt": "Capa do livro Minutos de sabedoria",
+      "cheia": false,
+      "cor": "lavanda",
+      "perfil": [
+        "Livros",
+        "Igreja"
+      ],
+      "pros": [
+        "Mensagens curtas",
+        "Cabe na bolsa"
+      ],
+      "contras": [
+        "Melhor para quem gosta de reflexão"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B00JEFIUJK?tag=oquedar09-20",
+          "preco": 19.58,
+          "verificado": "2026-12-29",
+          "nota": 4.9,
+          "avaliacoes": 964
+        }
+      }
+    },
+    {
+      "nome": "Copo térmico rosa com canudo",
+      "img": "imagens/posts/lembrancinha-dia-da-mulher/copo-termico-rosa-com-canudo.webp",
+      "alt": "Copo térmico rosa claro com canudo, tampa e alça",
+      "cheia": false,
+      "cor": "rosa",
+      "perfil": [
+        "Canecas",
+        "Útil"
+      ],
+      "pros": [
+        "Alça e canudo",
+        "Vai para todo lugar"
+      ],
+      "contras": [
+        "É grande para bolsa pequena"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0HDS63VGP?tag=oquedar09-20",
+          "preco": 39.99,
+          "verificado": "2026-12-29",
+          "nota": 4.7,
+          "avaliacoes": 189
+        }
+      }
+    },
+    {
+      "nome": "Brinco argola tripla dourada",
+      "img": "imagens/posts/lembrancinha-dia-da-mulher/brinco-argola-tripla-dourada.webp",
+      "alt": "Brinco de argola tripla dourada",
+      "cheia": false,
+      "cor": "pessego",
+      "perfil": [
+        "Joias",
+        "Colegas"
+      ],
+      "pros": [
+        "Antialérgico",
+        "Visual de várias peças"
+      ],
+      "contras": [
+        "Só serve para quem tem orelha furada"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0CW3T7MBW?tag=oquedar09-20",
+          "preco": 39,
+          "verificado": "2026-12-29",
+          "nota": 4.7,
+          "avaliacoes": 80
+        }
+      }
+    },
+    {
+      "nome": "Kit Granado de sabonetes de glicerina",
+      "img": "imagens/posts/lembrancinha-dia-da-mulher/kit-granado-glicerina-sabonetes.webp",
+      "alt": "Kit Granado com sabonetes em barra e sabonete líquido de glicerina",
+      "cheia": false,
+      "cor": "lavanda",
+      "perfil": [
+        "Cuidados",
+        "Trabalho"
+      ],
+      "pros": [
+        "Marca querida",
+        "Agrada quase todo mundo"
+      ],
+      "contras": [
+        "Perfume tradicional, sem novidade"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0FNRV1Z13?tag=oquedar09-20",
+          "preco": 34,
+          "verificado": "2026-12-29",
+          "nota": 4.9,
+          "avaliacoes": 85
+        },
+        "ml": {
+          "url": "https://meli.la/2jjokxp",
+          "preco": 39.9,
+          "verificado": "2026-12-29"
+        }
+      }
+    },
+    {
+      "nome": "Caneca de vidro com coração 3D",
+      "img": "imagens/posts/lembrancinha-dia-da-mulher/caneca-de-vidro-com-coracao-3d.webp",
+      "alt": "Caneca de vidro com coração azul em relevo no interior",
+      "cheia": false,
+      "cor": "rosa",
+      "perfil": [
+        "Canecas",
+        "Colegas"
+      ],
+      "pros": [
+        "Detalhe divertido",
+        "Dá para rechear"
+      ],
+      "contras": [
+        "É de vidro, embale com cuidado"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0HTCMMZQG?tag=oquedar09-20",
+          "preco": 32.9,
+          "verificado": "2026-12-29",
+          "nota": 4.7,
+          "avaliacoes": 32
+        },
+        "ml": {
+          "url": "https://meli.la/1SYZozF",
+          "preco": 39.53,
+          "verificado": "2026-12-29"
+        },
+        "shopee": {
+          "url": "https://s.shopee.com.br/8poW1evfT3",
+          "preco": 36.99,
+          "verificado": "2026-12-29"
+        }
+      }
+    },
+    {
+      "nome": "Porta-joias borboleta LYOR",
+      "img": "imagens/posts/lembrancinha-dia-da-mulher/porta-joias-borboleta-lyor.webp",
+      "alt": "Porta-joias de cristal LYOR com borboleta na tampa",
+      "cheia": false,
+      "cor": "pessego",
+      "perfil": [
+        "Acessórios",
+        "Mãe"
+      ],
+      "pros": [
+        "Enfeita a cabeceira",
+        "Delicado"
+      ],
+      "contras": [
+        "Guarda poucas peças"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0FXXVYGH4?tag=oquedar09-20",
+          "preco": 24.68,
+          "verificado": "2026-12-29",
+          "nota": 4.8,
+          "avaliacoes": 46
+        }
+      }
+    },
+    {
+      "nome": "Body splash Hello Hello Nah Cardoso",
+      "img": "imagens/posts/lembrancinha-dia-da-mulher/body-splash-hello-hello-nah-cardoso.webp",
+      "alt": "Body splash Hello Hello by Nah Cardoso",
+      "cheia": false,
+      "cor": "lavanda",
+      "perfil": [
+        "Perfumaria",
+        "Jovem"
+      ],
+      "pros": [
+        "Leve para usar de dia",
+        "Frasco generoso"
+      ],
+      "contras": [
+        "Fragrância é gosto pessoal"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0DJC467R6?tag=oquedar09-20",
+          "preco": 38.9,
+          "verificado": "2026-12-29",
+          "nota": 4.7,
+          "avaliacoes": 1834
+        },
+        "ml": {
+          "url": "https://meli.la/2hAHSme",
+          "preco": 41.99,
+          "verificado": "2026-12-29"
+        },
+        "shopee": {
+          "url": "https://s.shopee.com.br/907wDxv286",
+          "preco": 45.91,
+          "verificado": "2026-12-29"
+        }
+      }
+    },
+    {
+      "nome": "Livro Para minha querida amiga",
+      "img": "imagens/posts/lembrancinha-dia-da-mulher/livro-para-minha-querida-amiga.webp",
+      "alt": "Capa do livro Para minha querida amiga, um livro sobre nós",
+      "cheia": false,
+      "cor": "rosa",
+      "perfil": [
+        "Livros",
+        "Amizade"
+      ],
+      "pros": [
+        "Vira lembrança de vocês",
+        "Muito afetivo"
+      ],
+      "contras": [
+        "Precisa de tempo para preencher"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/6555648805?tag=oquedar09-20",
+          "preco": 39.9,
+          "verificado": "2026-12-29",
+          "nota": 4.8,
+          "avaliacoes": 92
+        },
+        "ml": {
+          "url": "https://meli.la/1jct4QU",
+          "preco": 40.2,
+          "verificado": "2026-12-29"
+        }
+      }
+    },
+    {
+      "nome": "Kopenhagen Língua de Gato minitrufas",
+      "img": "imagens/posts/lembrancinha-dia-da-mulher/kopenhagen-lingua-de-gato-minitrufas.webp",
+      "alt": "Caixa de minitrufas Kopenhagen Língua de Gato",
+      "cheia": false,
+      "cor": "pessego",
+      "perfil": [
+        "Chocolate",
+        "Clientes"
+      ],
+      "pros": [
+        "Marca de presente",
+        "Pequeno e gostoso"
+      ],
+      "contras": [
+        "Sofre com o calor"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0HHG5G4NZ?tag=oquedar09-20",
+          "preco": 49.9,
+          "verificado": "2026-12-29",
+          "nota": 4.7,
+          "avaliacoes": 39
+        }
+      }
+    },
+    {
+      "nome": "Kit com 2 velas aromáticas",
+      "img": "imagens/posts/lembrancinha-dia-da-mulher/kit-2-velas-aromaticas.webp",
+      "alt": "Duas velas aromáticas em pote de vidro com tampa de madeira",
+      "cheia": false,
+      "cor": "lavanda",
+      "perfil": [
+        "Velas",
+        "Casa"
+      ],
+      "pros": [
+        "Dá para dividir",
+        "Potes bonitos"
+      ],
+      "contras": [
+        "Vela pede atenção com fogo"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0FSYCY5TL?tag=oquedar09-20",
+          "preco": 43.69,
+          "verificado": "2026-12-29",
+          "nota": 4.4,
+          "avaliacoes": 125
+        }
+      }
+    },
+    {
+      "nome": "Brinco de argola com ponto de luz",
+      "img": "imagens/posts/lembrancinha-dia-da-mulher/brinco-argola-dourado-ponto-de-luz.webp",
+      "alt": "Brinco de argola dourado com ponto de luz",
+      "cheia": false,
+      "cor": "rosa",
+      "perfil": [
+        "Joias",
+        "Clássico"
+      ],
+      "pros": [
+        "Combina com tudo",
+        "Brilho discreto"
+      ],
+      "contras": [
+        "Não é peça de ouro maciço"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0C51F91B9?tag=oquedar09-20",
+          "preco": 54.05,
+          "verificado": "2026-12-29",
+          "nota": 4.6,
+          "avaliacoes": 30
+        }
+      }
+    },
+    {
+      "nome": "Kit de sabonetes Giorno Bagno",
+      "img": "imagens/posts/lembrancinha-dia-da-mulher/kit-sabonetes-giorno-bagno.webp",
+      "alt": "Kit Giorno Bagno com sabonetes de flor de laranjeira",
+      "cheia": false,
+      "cor": "pessego",
+      "perfil": [
+        "Cuidados",
+        "Mãe"
+      ],
+      "pros": [
+        "Embalagem elegante",
+        "Perfume floral"
+      ],
+      "contras": [
+        "Os três têm o mesmo cheiro"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B09HD3BYWV?tag=oquedar09-20",
+          "preco": 44.9,
+          "verificado": "2026-12-29",
+          "nota": 4.9,
+          "avaliacoes": 1995
+        },
+        "ml": {
+          "url": "https://meli.la/32Po8kh",
+          "preco": 55.96,
+          "verificado": "2026-12-29"
+        },
+        "shopee": {
+          "url": "https://s.shopee.com.br/9ARMQGuOn9",
+          "preco": 42.99,
+          "verificado": "2026-12-29"
+        }
+      }
+    },
+    {
+      "nome": "Jogo de 6 xícaras Budamix",
+      "img": "imagens/posts/lembrancinha-dia-da-mulher/jogo-de-6-xicaras-budamix.webp",
+      "alt": "Jogo de xícaras de porcelana coloridas Budamix, lembrancinha Dia da Mulher para a equipe",
+      "cheia": false,
+      "cor": "lavanda",
+      "perfil": [
+        "Canecas",
+        "Equipe"
+      ],
+      "pros": [
+        "Seis mimos de uma vez",
+        "Cores alegres"
+      ],
+      "contras": [
+        "São xícaras pequenas"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0GGTRYN4Q?tag=oquedar09-20",
+          "preco": 59.75,
+          "verificado": "2026-12-29",
+          "nota": 4.6,
+          "avaliacoes": 57
+        }
+      }
+    },
+    {
+      "nome": "Kit gloss e lápis labial Fran",
+      "img": "imagens/posts/lembrancinha-dia-da-mulher/kit-gloss-e-lapis-fran.webp",
+      "alt": "Kit Fran by Franciny Ehlke com gloss e lápis labial rosa",
+      "cheia": false,
+      "cor": "rosa",
+      "perfil": [
+        "Beleza",
+        "Jovem"
+      ],
+      "pros": [
+        "Marca do momento",
+        "Tom fácil de usar"
+      ],
+      "contras": [
+        "Cor é gosto pessoal"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0FBSLDV6Y?tag=oquedar09-20",
+          "preco": 49.99,
+          "verificado": "2026-12-29",
+          "nota": 4.6,
+          "avaliacoes": 893
+        },
+        "ml": {
+          "url": "https://meli.la/1zpoqs6",
+          "preco": 48.9,
+          "verificado": "2026-12-29"
+        },
+        "shopee": {
+          "url": "https://s.shopee.com.br/5AvDewzx0h",
+          "preco": 46,
+          "verificado": "2026-12-29"
+        }
+      }
+    },
+    {
+      "nome": "Trio de velas Italian Gelato",
+      "img": "imagens/posts/lembrancinha-dia-da-mulher/trio-de-velas-italian-gelato.webp",
+      "alt": "Trio de mini velas aromáticas Italian Gelato",
+      "cheia": false,
+      "cor": "pessego",
+      "perfil": [
+        "Velas",
+        "Decoração"
+      ],
+      "pros": [
+        "Cheiros divertidos",
+        "Embalagem de presente"
+      ],
+      "contras": [
+        "São velas pequenas"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0FXTPDFBF?tag=oquedar09-20",
+          "preco": 56.9,
+          "verificado": "2026-12-29",
+          "nota": 5,
+          "avaliacoes": 14
+        }
+      }
+    },
+    {
+      "nome": "Granado creme de mãos e colônia",
+      "img": "imagens/posts/lembrancinha-dia-da-mulher/granado-creme-de-maos-e-colonia.webp",
+      "alt": "Kit Granado Terrapeutics com creme de mãos e colônia",
+      "cheia": false,
+      "cor": "lavanda",
+      "perfil": [
+        "Cuidados",
+        "Profissional"
+      ],
+      "pros": [
+        "Cabe na bolsa",
+        "Perfume diferente"
+      ],
+      "contras": [
+        "Estoque costuma ser curto"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0GYQ6NYPN?tag=oquedar09-20",
+          "preco": 56.99,
+          "verificado": "2026-12-29",
+          "nota": 4.7,
+          "avaliacoes": 28
+        },
+        "ml": {
+          "url": "https://meli.la/1wXmry7",
+          "preco": 57.09,
+          "verificado": "2026-12-29"
+        }
+      }
+    },
+    {
+      "nome": "Kit gloss, balm e óleo labial",
+      "img": "imagens/posts/lembrancinha-dia-da-mulher/kit-gloss-balm-e-oleo-labial.webp",
+      "alt": "Kit com gloss, balm e óleo labial cor de rosa",
+      "cheia": false,
+      "cor": "rosa",
+      "perfil": [
+        "Beleza",
+        "Amigas"
+      ],
+      "pros": [
+        "Três itens em um",
+        "Dá para separar"
+      ],
+      "contras": [
+        "Cor bem suave"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0H2CR62M1?tag=oquedar09-20",
+          "preco": 46.07,
+          "verificado": "2026-12-29",
+          "nota": 4.5,
+          "avaliacoes": 60
+        }
+      }
+    },
+    {
+      "nome": "Colar e brincos ponto de luz",
+      "img": "imagens/posts/lembrancinha-dia-da-mulher/colar-e-brincos-ponto-de-luz.webp",
+      "alt": "Conjunto de colar e brincos ponto de luz em caixa de presente",
+      "cheia": false,
+      "cor": "pessego",
+      "perfil": [
+        "Joias",
+        "Mãe"
+      ],
+      "pros": [
+        "Vem com caixa",
+        "Elegante"
+      ],
+      "contras": [
+        "Passa do valor de lembrancinha"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0GL4H337K?tag=oquedar09-20",
+          "preco": 80.75,
+          "verificado": "2026-12-29",
+          "nota": 4.9,
+          "avaliacoes": 37
+        },
+        "ml": {
+          "url": "https://meli.la/2gSiRWB",
+          "preco": 79.69,
+          "verificado": "2026-12-29"
+        },
+        "shopee": {
+          "url": "https://s.shopee.com.br/8VBfd2ww8x",
+          "preco": 94.5,
+          "verificado": "2026-12-29"
+        }
+      }
+    },
+    {
+      "nome": "10 sachês perfumados Via Aroma",
+      "img": "imagens/posts/lembrancinha-dia-da-mulher/kit-10-saches-perfumados-via-aroma.webp",
+      "alt": "Sachês perfumados Via Aroma, lembrancinha Dia da Mulher em quantidade",
+      "cheia": false,
+      "cor": "lavanda",
+      "perfil": [
+        "Aromas",
+        "Quantidade"
+      ],
+      "pros": [
+        "Rende dez lembranças",
+        "Cheiros variados"
+      ],
+      "contras": [
+        "A entrega pode demorar mais"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0B61RX5WS?tag=oquedar09-20",
+          "preco": 78.75,
+          "verificado": "2026-12-29",
+          "nota": 4.6,
+          "avaliacoes": 158
+        },
+        "ml": {
+          "url": "https://meli.la/33weSLS",
+          "preco": 77.9,
+          "verificado": "2026-12-29"
+        },
+        "shopee": {
+          "url": "https://s.shopee.com.br/8fV5pLwIo0",
+          "preco": 99,
+          "verificado": "2026-12-29"
+        }
+      }
+    },
+    {
+      "nome": "LEGO Girassóis",
+      "img": "imagens/posts/lembrancinha-dia-da-mulher/lego-girassois.webp",
+      "alt": "Girassóis de montar LEGO",
+      "cheia": false,
+      "cor": "rosa",
+      "perfil": [
+        "Flores",
+        "Criativo"
+      ],
+      "pros": [
+        "Programa para fazer junto",
+        "Fica de enfeite"
+      ],
+      "contras": [
+        "Custa mais que uma lembrança comum"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0FNRXHL41?tag=oquedar09-20",
+          "preco": 98.69,
+          "verificado": "2026-12-29",
+          "nota": 4.9,
+          "avaliacoes": 452
+        },
+        "ml": {
+          "url": "https://meli.la/2EfbmvR",
+          "preco": 98.69,
+          "verificado": "2026-12-29"
+        }
+      }
+    },
+    {
+      "nome": "Granado Terrapeutics Lavanda",
+      "img": "imagens/posts/lembrancinha-dia-da-mulher/granado-terrapeutics-lavanda.webp",
+      "alt": "Kit Granado Terrapeutics lavanda com manteiga e esfoliante",
+      "cheia": false,
+      "cor": "pessego",
+      "perfil": [
+        "Cuidados",
+        "Mãe"
+      ],
+      "pros": [
+        "Ritual de descanso",
+        "Perfume calmante"
+      ],
+      "contras": [
+        "Não serve para quem evita lavanda"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0F2GWLXP5?tag=oquedar09-20",
+          "preco": 71.9,
+          "verificado": "2026-12-29",
+          "nota": 4.8,
+          "avaliacoes": 30
+        },
+        "ml": {
+          "url": "https://meli.la/1159T1o",
+          "preco": 84.69,
+          "verificado": "2026-12-29"
+        },
+        "shopee": {
+          "url": "https://s.shopee.com.br/50bnSe0aLe",
+          "preco": 79.99,
+          "verificado": "2026-12-29"
+        }
+      }
+    },
+    {
+      "nome": "Kit com 10 lembrancinhas de creme e protetor labial",
+      "img": "imagens/posts/lembrancinha-dia-da-mulher/kit-10-lembrancinhas-creme-e-protetor.webp",
+      "alt": "Kit de lembrancinhas com creme para as mãos, protetor labial e saquinho de organza",
+      "cheia": false,
+      "cor": "lavanda",
+      "perfil": [
+        "Quantidade",
+        "Empresa"
+      ],
+      "pros": [
+        "Vem com saquinho e cartão",
+        "Monta rápido"
+      ],
+      "contras": [
+        "A entrega é mais demorada"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0FKH3JXN1?tag=oquedar09-20",
+          "preco": 121.52,
+          "verificado": "2026-12-29",
+          "nota": 4.7,
+          "avaliacoes": 193
+        }
+      }
+    },
+    {
+      "nome": "Difusor de varetas cítrico Amsterdã",
+      "img": "imagens/posts/lembrancinha-dia-da-mulher/difusor-de-varetas-citrico-amsterda.webp",
+      "alt": "Difusor de varetas com aroma cítrico Amsterdã",
+      "cheia": false,
+      "cor": "rosa",
+      "perfil": [
+        "Aromas",
+        "Chefe"
+      ],
+      "pros": [
+        "Perfuma sem fogo",
+        "Visual limpo"
+      ],
+      "contras": [
+        "Preço mais alto"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0CBG2BPX1?tag=oquedar09-20",
+          "preco": 75.05,
+          "verificado": "2026-12-29",
+          "nota": 4.7,
+          "avaliacoes": 31
+        }
+      }
+    },
+    {
+      "nome": "Kit spa para os pés Granado Pink",
+      "img": "imagens/posts/lembrancinha-dia-da-mulher/kit-spa-para-os-pes-granado-pink.webp",
+      "alt": "Kit Granado Pink de spa para os pés",
+      "cheia": false,
+      "cor": "pessego",
+      "perfil": [
+        "Cuidados",
+        "Caprichado"
+      ],
+      "pros": [
+        "Completo",
+        "Bom para quem fica em pé"
+      ],
+      "contras": [
+        "Pede um tempinho para usar"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B00RIZHZEE?tag=oquedar09-20",
+          "preco": 94.83,
+          "verificado": "2026-12-29",
+          "nota": 4.9,
+          "avaliacoes": 541
+        },
+        "ml": {
+          "url": "https://meli.la/1WLKScf",
+          "preco": 99.9,
+          "verificado": "2026-12-29"
+        },
+        "shopee": {
+          "url": "https://s.shopee.com.br/4qINGL1Dgb",
+          "preco": 99.99,
+          "verificado": "2026-12-29"
+        }
+      }
+    },
+    {
+      "nome": "Kit spa com vela e escalda-pés",
+      "img": "imagens/posts/lembrancinha-dia-da-mulher/kit-spa-com-vela-e-escalda-pes.webp",
+      "alt": "Kit spa com vela, escalda-pés e sabonete massageador",
+      "cheia": false,
+      "cor": "lavanda",
+      "perfil": [
+        "Autocuidado",
+        "Descanso"
+      ],
+      "pros": [
+        "Tudo em uma caixa",
+        "Convida a parar"
+      ],
+      "contras": [
+        "Os itens são pequenos"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B0FWZ2LHDZ?tag=oquedar09-20",
+          "preco": 65.2,
+          "verificado": "2026-12-29",
+          "nota": 4.8,
+          "avaliacoes": 22
+        }
+      }
+    },
+    {
+      "nome": "Creme para mãos L'Occitane Rosas",
+      "img": "imagens/posts/lembrancinha-dia-da-mulher/creme-para-maos-loccitane-rosas.webp",
+      "alt": "Creme para mãos L'Occitane com perfume de rosas",
+      "cheia": false,
+      "cor": "rosa",
+      "perfil": [
+        "Cuidados",
+        "Especial"
+      ],
+      "pros": [
+        "Marca desejada",
+        "Vai na bolsa"
+      ],
+      "contras": [
+        "Tubo pequeno"
+      ],
+      "lojas": {
+        "amazon": {
+          "url": "https://www.amazon.com.br/dp/B07JBY9NCS?tag=oquedar09-20",
+          "preco": 69,
+          "verificado": "2026-12-29",
+          "nota": 4.6,
+          "avaliacoes": 1388
+        }
+      }
+    }
+  ]
+}

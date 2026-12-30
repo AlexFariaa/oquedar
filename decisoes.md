@@ -636,3 +636,9 @@ Decisões da A.G.: fotos da Amazon podem ter o fundo retirado; preços atualizad
 - Mercado Livre em 16 dos 30 (`pesquisa-aniversario-namorada-ml.js`) e Shopee em 10 (`pesquisa-aniversario-namorada-shopee.js`). Nos demais não achamos o mesmo produto com venda e preço até 40% acima da Amazon.
 - A foto do colar ponto de luz é a do anúncio do Mercado Livre (mesmo produto): na da Amazon o fio não aparecia.
 - Categorias Namoro e Relacionamento.
+
+## Post "Lembrancinha Dia da Mulher" (agendado para 18/01/2027, 7h)
+- 30 ideias aprovadas pela A.G. (trocou 16 da primeira lista: nada de papelaria, chaveiro ou marcador). Creme de mãos L'Occitane no fim, a pedido dela.
+- Capa Magnific indicada por ela (equipe Magnific, gratuita com crédito). Texto escrito pelo Claude.
+- Mercado Livre em 12 dos 30 e Shopee em 8 (`pesquisa-dia-da-mulher-ml.js` e `-shopee.js`). Porta-joias LYOR recusado pelo programa do Mercado Livre.
+- Categorias Ocasião e Preço. `monta-dia-da-mulher.js` pode ser rodado de novo.
