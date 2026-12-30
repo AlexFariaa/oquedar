@@ -48,3 +48,4 @@ Fotos do Magnific baixadas com a conta da A.G. em 19/11/2026 (licença gratuita:
 | capa-lembrancinha-para-professores-volta-as-aulas.webp | magnific (equipe Magnific), licença gratuita com crédito | https://www.magnific.com/br/fotos-gratis/familia-lgtbiq-curtindo-a-vida-junta_20255633.htm |
 | capa-presente-de-aniversario-para-namorada.webp | magnific (equipe Magnific), licença gratuita com crédito | https://www.magnific.com/br/fotos-gratis/casal-de-tiro-medio-comemorando-aniversario_40133168.htm |
 | capa-lembrancinha-dia-da-mulher.webp | magnific (equipe Magnific), imagem gerada com IA, licença gratuita com crédito | https://www.magnific.com/br/imagem-ia-gratis/mulher-de-rosa-com-flores_413053735.htm |
+| capa-presente-para-menina-de-15-anos.webp | magnific (equipe Magnific), licença gratuita com crédito | https://www.magnific.com/br/fotos-gratis/adolescente-feliz-segurando-um-buque-de-flores_7310624.htm |

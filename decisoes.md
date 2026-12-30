@@ -642,3 +642,9 @@ Decisões da A.G.: fotos da Amazon podem ter o fundo retirado; preços atualizad
 - Capa Magnific indicada por ela (equipe Magnific, gratuita com crédito). Texto escrito pelo Claude.
 - Mercado Livre em 12 dos 30 e Shopee em 8 (`pesquisa-dia-da-mulher-ml.js` e `-shopee.js`). Porta-joias LYOR recusado pelo programa do Mercado Livre.
 - Categorias Ocasião e Preço. `monta-dia-da-mulher.js` pode ser rodado de novo.
+
+## Post "Presente para menina de 15 anos" (agendado para 21/01/2027, 7h)
+- 30 ideias aprovadas pela A.G. (trocou 6 da primeira lista). Faixas: até R$ 100, R$ 100 a 200 e acima de R$ 200. Itens que servem para menino citados no texto.
+- Capa Magnific indicada por ela (equipe Magnific, gratuita com crédito). Texto escrito pelo Claude.
+- Mercado Livre em 21 dos 30 e Shopee em 10 (`pesquisa-menina-15-anos-ml.js` e `-shopee.js`).
+- Categoria Idade. `monta-menina-15-anos.js` pode ser rodado de novo. A B0HL8Y6Z52 é impressora de etiquetas, não de fotos.
