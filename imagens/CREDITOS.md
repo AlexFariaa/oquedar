@@ -46,3 +46,4 @@ Fotos do Magnific baixadas com a conta da A.G. em 19/11/2026 (licença gratuita:
 | capa-presente-de-um-ano-de-namoro.webp | magnific (equipe Magnific), licença gratuita com crédito | https://www.magnific.com/br/fotos-gratis/casal-de-tiro-medio-comemorando-aniversario_40133174.htm |
 | capa-presente-para-quem-gosta-de-cozinhar.webp | magnific (senivpetro), licença gratuita com crédito | https://www.magnific.com/br/fotos-gratis/mulher-cozinhando-na-cozinha_3962550.htm |
 | capa-lembrancinha-para-professores-volta-as-aulas.webp | magnific (equipe Magnific), licença gratuita com crédito | https://www.magnific.com/br/fotos-gratis/familia-lgtbiq-curtindo-a-vida-junta_20255633.htm |
+| capa-presente-de-aniversario-para-namorada.webp | magnific (equipe Magnific), licença gratuita com crédito | https://www.magnific.com/br/fotos-gratis/casal-de-tiro-medio-comemorando-aniversario_40133168.htm |

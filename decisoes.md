@@ -629,3 +629,10 @@ Decisões da A.G.: fotos da Amazon podem ter o fundo retirado; preços atualizad
 - Mercado Livre em 12 dos 30 (`pesquisa-professores-volta-ml.js`) e Shopee em 11 (`pesquisa-professores-volta-shopee.js`). Motivos dos ausentes anotados nos arquivos.
 - Categoria Profissão, trilha "Professor". `monta-professores-volta.js` pode ser rodado de novo; os ajustes de foto estão no `AJUSTE` do próprio script.
 - Pendência: depois de 11/01, pôr no post `presente-para-professor` um link para este (antes ficaria quebrado).
+
+## Post "Presente de aniversário para namorada" (agendado para 19/01/2027, 7h)
+- 30 ideias aprovadas pela A.G. (ela trocou dois itens), texto escrito pelo Claude, capa Magnific indicada por ela (gratuita com crédito).
+- O foco é o aniversário dela, para não competir com os posts de aniversário de namoro.
+- Mercado Livre em 16 dos 30 (`pesquisa-aniversario-namorada-ml.js`) e Shopee em 10 (`pesquisa-aniversario-namorada-shopee.js`). Nos demais não achamos o mesmo produto com venda e preço até 40% acima da Amazon.
+- A foto do colar ponto de luz é a do anúncio do Mercado Livre (mesmo produto): na da Amazon o fio não aparecia.
+- Categorias Namoro e Relacionamento.
