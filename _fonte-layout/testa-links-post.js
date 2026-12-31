@@ -11,7 +11,9 @@ const pega = (u, o = {}) => fetch(u, { headers: { 'user-agent': o.ua || UA }, re
 const testes = {
   async amazon(u) {
     if (!u.includes('tag=oquedar09-20')) return 'SEM A TAG oquedar09-20';
-    const r = await curl(u), h = r.h; if (r.status === 404) return 'QUEBRADO 404';
+    // Abre sem a tag: com ela, cada teste conta como clique na conta de afiliada.
+    const s = new URL(u); s.searchParams.delete('tag');
+    const r = await curl(s.href), h = r.h; if (r.status === 404) return 'QUEBRADO 404';
     if (!h.includes('productTitle')) return 'nao li (' + r.status + ')';
     if (/id="(add-to-cart-button|buy-now-button)"/.test(h)) return 'ok';
     if (/id="outOfStock"|N(ã|&atilde;)o dispon(í|&iacute;)vel/.test(h)) return 'ESGOTADO';
